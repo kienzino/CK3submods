@@ -1,0 +1,12 @@
+﻿l_spanish:
+# ==============================================================================
+# BATCH 001 - Progetto: Love Marriage Family - Categoria: DA_TRADURRE (1 stringhe)
+# [REGOLA ZERO CUSTOM_LOC]: Per accordi di genere usa ESCLUSIVAMENTE [Select_CString(scope.IsFemale, 'a', 'o')] con apostrofo ’ negli apici (per oggetti/titoli/animali/luoghi usa apposizione neutra, mai Select_CString). VIETATE Custom('DE_*'), Custom('IT_NAM_COL*'), Custom('IT_COU_COL*'), Custom('REL_TO_ME*'), Custom('FR_RelationToMe_OnA*'), Custom('DE_DELLA_RELIGION'), macro ITA_ legacy, slash (il/la, del/la) e parentesi pigre (il(la)). Unica eccezione consentita (92 comandi, Gioco Base e Sub-Mod): ITA_{il,del,al,dal,sul}_Char{,_L,_P,_Pi}, ITA_il_Char_U_{P,Pi} (attaccati ][ davanti ai nomi con titolo, mai GetFirstName* o vocativi), ITA_{te,di_te,a_te,da_te,su_te}_{ShortUIName,UIName}{,NoTooltip}, Custom2('ITA_del_{My,Your,HerHis}CharacterIntroduction{,NoComma}|CharacterIntroductionSupportNoComma', ...) e Custom2('ITA_RelationToMe{,Short}_{MioMia,TuoTua,SuoSua,VostroVostra,il}' / varianti preposizionali attive '{del,al,dal,nel,sul}_{MioMia,...}|del|al|dal', ...; mai di/a/da/in/su/il/del davanti a ITA_RelationToMe*, mai alcuna prep davanti ai preposizionali).
+# [REGOLA MOD / SUB-MOD]: Anche per le mod sono attive le 92 macro ITA_* sopra elencate (fornite a runtime dalla mod traduzione principale via Custom_Loc_Articoli) insieme a [Select_CString(scope.IsFemale, 'a', 'o')]. NON usare Custom('DE_*') né macro legacy.
+# ==============================================================================
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [EN]: "@lmf_icon! Love Marriage Family"
+# [VINCOLO UI]: UI_BREVE (visibili: 20 car.; max consigliato: ~30 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: marriage = Matrimonio
+ game_rule_category_lmf:0 "@lmf_icon! Love Marriage Family"
+

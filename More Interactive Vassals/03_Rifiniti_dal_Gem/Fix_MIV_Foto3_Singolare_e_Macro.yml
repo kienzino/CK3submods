@@ -1,0 +1,736 @@
+﻿l_spanish:
+# ==============================================================================
+# FIX MORE INTERACTIVE VASSALS FOTO 3 (244 chiavi: macro + singolare)
+# ==============================================================================
+# [EN]: "$MIV_RESPONSE_RELUCTANT$ toward"
+ MIV_HOVER_RESPONSE_6:0 "$MIV_RESPONSE_RELUCTANT$ verso"
+
+# [EN]: "$MIV_RESPONSE_REFUSE$ toward"
+ MIV_HOVER_RESPONSE_8:0 "$MIV_RESPONSE_REFUSE$ verso"
+
+# [EN]: "$You$"
+ MIV_HOVER_YOU:0 "di te"
+
+# [EN]: "#E Loyal#!"
+ MIV_RESPONSE_PROMPT:0 "#E Leale#!"
+
+# [EN]: "#E Loyal#! to $You$"
+ MIV_RESPONSE_PROMPT_YOU:0 "#E Leale#! verso di te"
+
+# [EN]: "#E Loyal#! to [Character.GetLiege.GetShortUIName]"
+ MIV_RESPONSE_PROMPT_OTHER:0 "#E Leale#! verso [Character.GetLiege.Custom('ITA_te_ShortUIName')]"
+
+# [EN]: "#E Hesitant#!"
+ MIV_RESPONSE_RELUCTANT:0 "#E Esitante#!"
+
+# [EN]: "#E Hesitant#! toward $You$"
+ MIV_RESPONSE_RELUCTANT_YOU:0 "#E Esitante#! verso di te"
+
+# [EN]: "#E Hesitant#! toward [Character.GetLiege.GetShortUIName]"
+ MIV_RESPONSE_RELUCTANT_OTHER:0 "#E Esitante#! verso [Character.GetLiege.Custom('ITA_te_ShortUIName')]"
+
+# [EN]: "#E Disgruntled#!"
+ MIV_RESPONSE_GRUDGING:0 "#E Scontento#!"
+
+# [EN]: "#E Disgruntled#! with $You$"
+ MIV_RESPONSE_GRUDGING_YOU:0 "#E Scontento#! con te"
+
+# [EN]: "#E Disgruntled#! with [Character.GetLiege.GetShortUIName]"
+ MIV_RESPONSE_GRUDGING_OTHER:0 "#E Scontento#! con [Character.GetLiege.Custom('ITA_te_ShortUIName')]"
+
+# [EN]: "#E Defiant#!"
+ MIV_RESPONSE_REFUSE:0 "#E Ribelle#!"
+
+# [EN]: "#E Defiant#! toward $You$"
+ MIV_RESPONSE_REFUSE_YOU:0 "#E Ribelle#! verso di te"
+
+# [EN]: "#E Defiant#! toward [Character.GetLiege.GetShortUIName]"
+ MIV_RESPONSE_REFUSE_OTHER:0 "#E Ribelle#! verso [Character.GetLiege.Custom('ITA_te_ShortUIName')]"
+
+# [EN]: "#E Treacherous#!"
+ MIV_RESPONSE_BETRAY:0 "#E Infido#!"
+
+# [EN]: "#E Treacherous#! to $You$"
+ MIV_RESPONSE_BETRAY_YOU:0 "#E Infido#! verso di te"
+
+# [EN]: "#E Treacherous#! to [Character.GetLiege.GetShortUIName]"
+ MIV_RESPONSE_BETRAY_OTHER:0 "#E Infido#! verso [Character.GetLiege.Custom('ITA_te_ShortUIName')]"
+
+# [EN]: "#E Open Rebellion#! against $You$"
+ MIV_RESPONSE_REBELLION_YOU:0 "#E Ribellione aperta#! contro di te"
+
+# [EN]: "#E Indisposed#!"
+ MIV_RESPONSE_UNAVAILABLE:0 "#E Indisposto#!"
+
+# [EN]: "their [liege|E]#E 's#!"
+ MIV_P_YOUR_L:0 "del #E suo#! [liege|E]"
+
+# [EN]: "Their [liege|E]#E 's#!"
+ MIV_P_YOUR_C_L:0 "del #E suo#! [liege|E]"
+
+# [EN]: "their [liege|E]"
+ MIV_P_YOURS_L:0 "quello del suo [liege|E]"
+
+# [EN]: "their [liege|E] is"
+ MIV_P_YOU_ARE_L:0 "il suo [liege|E] è"
+
+# [EN]: "Their [liege|E] is"
+ MIV_P_YOU_ARE_C_L:0 "Il suo [liege|E] è"
+
+# [EN]: "Their [liege|E]"
+ MIV_P_YOU_C_L:0 "Il suo [liege|E]"
+
+# [EN]: "Their [liege|E] does"
+ MIV_P_YOU_DO_C_L:0 "Il suo [liege|E]"
+
+# [EN]: "Their [liege|E] has"
+ MIV_P_YOU_HAVE_C_L:0 "Il suo [liege|E] ha"
+
+# [EN]: "Their [liege|E] shares"
+ MIV_P_YOU_SHARE_C_L:0 "Il suo [liege|E] condivide"
+
+# [EN]: "Their [liege|E] holds"
+ MIV_P_YOU_HOLD_C_L:0 "Il suo [liege|E] possiede"
+
+# [EN]: "Their [liege|E] was"
+ MIV_P_YOU_WERE_C_L:0 "Il suo [liege|E] era"
+
+# [EN]: "Their [liege|E] speaks"
+ MIV_P_YOU_SPEAK_C_L:0 "Il suo [liege|E] parla"
+
+# [EN]: "their [liege|E]"
+ MIV_P_YOU_L:0 "il suo [liege|E]"
+
+# [EN]: "They have a #E Devoted#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_devoted:0 "Ha un’[opinion|E] #E Devota#! di $MIV_P_YOU$"
+
+# [EN]: "They have a #E Very High#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_veryhigh:0 "Ha un’[opinion|E] #E Molto alta#! di $MIV_P_YOU$"
+
+# [EN]: "They have a #E High#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_high:0 "Ha un’[opinion|E] #E Alta#! di $MIV_P_YOU$"
+
+# [EN]: "They have a #E Good#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_good:0 "Ha un’[opinion|E] #E Buona#! di $MIV_P_YOU$"
+
+# [EN]: "They have a #E Fair#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_fair:0 "Ha un’[opinion|E] #E Discreta#! di $MIV_P_YOU$"
+
+# [EN]: "They have a #E Neutral#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_neutral:0 "Ha un’[opinion|E] #E Neutrale#! di $MIV_P_YOU$"
+
+# [EN]: "They have a #E Poor#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_poor:0 "Ha un’[opinion|E] #E Scarsa#! di $MIV_P_YOU$"
+
+# [EN]: "They have a #E Low#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_low:0 "Ha un’[opinion|E] #E Bassa#! di $MIV_P_YOU$"
+
+# [EN]: "They have a #E Very Low#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_verylow:0 "Ha un’[opinion|E] #E Molto bassa#! di $MIV_P_YOU$"
+
+# [EN]: "They have a #E Hateful#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_hateful:0 "Ha un’[opinion|E] #E Piena d’odio#! di $MIV_P_YOU$"
+
+# [EN]: "They have a #E Murderous#! [opinion|E] of $MIV_P_YOU$"
+ interactive_bannermen_desc_op_murderous:0 "Ha un’[opinion|E] #E Omicida#! di $MIV_P_YOU$"
+
+# [EN]: "They are the enemy's [puppet|E]"
+ interactive_bannermen_desc_enemy_puppet:0 "È un [puppet|E] del nemico"
+
+# [EN]: "Their [spouse|E] is the enemy's [prisoner|E]"
+ interactive_bannermen_desc_enemy_spouse_prisoner:0 "Il suo [spouse|E] è [prisoner|E] del nemico"
+
+# [EN]: "Their [close_family|E] is the enemy's [prisoner|E]"
+ interactive_bannermen_desc_enemy_kin_prisoner:0 "I suoi [Concept('close_family', 'parenti stretti')|E] sono [prisoner|E] del nemico"
+
+# [EN]: "They have a [strong_hook|E] on $MIV_P_YOU$"
+ interactive_bannermen_desc_their_hook_strong:0 "Ha un [Concept('strong_hook', 'gancio forte')|E] su $MIV_P_YOU$"
+
+# [EN]: "They have a [weak_hook|E] on $MIV_P_YOU$"
+ interactive_bannermen_desc_their_hook_weak:0 "Ha un [Concept('weak_hook', 'gancio debole')|E] su $MIV_P_YOU$"
+
+# [EN]: "Their [rite|E] calls [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [faith_evil|E]"
+ interactive_bannermen_desc_faith_evil:0 "Il suo [rite|E] considera [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [Concept('faith_evil', 'demoniaco')|E]"
+
+# [EN]: "Their [rite|E] calls [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [faith_hostile|E]"
+ interactive_bannermen_desc_faith_hostile:0 "Il suo [rite|E] considera [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [Concept('faith_hostile', 'ostile')|E]"
+
+# [EN]: "Their [rite|E] calls [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [faith_astray|E]"
+ interactive_bannermen_desc_faith_astray:0 "Il suo [rite|E] considera [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [Concept('faith_astray', 'deviato')|E]"
+
+# [EN]: "Their [royal_court|E] speaks another [language|E]"
+ interactive_bannermen_desc_court_language_alien:0 "La sua [Concept('royal_court', 'corte reale')|E] parla un’altra [language|E]"
+
+# [EN]: "They are at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_state_rebellion:0 "È in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "They are [imprisoned|E]"
+ interactive_bannermen_desc_state_prison:0 "È [Concept('imprisoned', 'imprigionati')|E]"
+
+# [EN]: "They are #TOOLTIP:trait_incapable_desc #E [GetTrait('incapable').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_state_incapable:0 "È #TOOLTIP:trait_incapable_desc #E [GetTrait('incapable').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are a [child|E]"
+ interactive_bannermen_desc_state_child:0 "È [child|E]"
+
+# [EN]: "They are in a [civil_war|E]"
+ interactive_bannermen_desc_state_civilwar:0 "È impegnati in una [Concept('civil_war', 'guerra civile')|E]"
+
+# [EN]: "They are busy fighting a [war|E] of their own"
+ interactive_bannermen_desc_own_war:0 "È impegnati in una propria [war|E]"
+
+# [EN]: "They were recently called to [war|E]"
+ interactive_bannermen_desc_recent_war:0 "È stati convocati di recente in [war|E]"
+
+# [EN]: "Their [rival|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_enemy_war_rival:0 "Il suo [rival|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [nemesis|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_enemy_war_nemesis:0 "La sua [nemesis|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [soulmate|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_soulmate:0 "La sua [Concept('soulmate', 'anima gemella')|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [lover|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_lover:0 "Il suo [lover|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [friend|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_friend:0 "Il suo [friend|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [blood_brother|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_blood_brother:0 "Il suo [Concept('blood_brother', 'fratello di sangue')|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [best_friend|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_best_friend:0 "Il suo [Concept('best_friend', 'miglior amico')|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "They are in another [house_bloc|E]"
+ interactive_bannermen_desc_bloc_other:0 "Appartiene a un’altra [Concept('house_bloc', 'coalizione di casate')|E]"
+
+# [EN]: "They are in the enemy's [house_bloc|E]"
+ interactive_bannermen_desc_bloc_enemy:0 "Appartiene alla [Concept('house_bloc', 'coalizione di casate')|E] del nemico"
+
+# [EN]: "Their [blood_brother|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_fam_blood_brother:0 "I [Concept('close_family', 'parenti stretti')|E] del #E suo#! [Concept('blood_brother', 'fratello di sangue')|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [best_friend|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_fam_best_friend:0 "I [Concept('close_family', 'parenti stretti')|E] del #E suo#! [Concept('best_friend', 'miglior amico')|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [lover|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_fam_lover:0 "I [Concept('close_family', 'parenti stretti')|E] del #E suo#! [lover|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [friend|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_fam_friend:0 "I [Concept('close_family', 'parenti stretti')|E] del #E suo#! [friend|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [rival|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_enemy_war_fam_rival:0 "I [Concept('close_family', 'parenti stretti')|E] del #E suo#! [rival|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "They are #TOOLTIP:trait_ambitious_desc #E [GetTrait('ambitious').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_ambitious:0 "È #TOOLTIP:trait_ambitious_desc #E [GetTrait('ambitious').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_arbitrary_desc #E [GetTrait('arbitrary').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_arbitrary:0 "È #TOOLTIP:trait_arbitrary_desc #E [GetTrait('arbitrary').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_calm_desc #E [GetTrait('calm').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_calm:0 "È #TOOLTIP:trait_calm_desc #E [GetTrait('calm').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_wrathful_desc #E [GetTrait('wrathful').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_wrathful:0 "È #TOOLTIP:trait_wrathful_desc #E [GetTrait('wrathful').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "Their [rite|E] calls [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [faith_astray|E] (#E $trait_zealous$#!)"
+ interactive_bannermen_desc_trait_zealous_astray:0 "Il suo [rite|E] considera [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [Concept('faith_astray', 'deviato')|E] (#E $trait_zealous$#!)"
+
+# [EN]: "Their [rite|E] calls [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [faith_hostile|E] (#E $trait_zealous$#!)"
+ interactive_bannermen_desc_trait_zealous_hostile:0 "Il suo [rite|E] considera [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [Concept('faith_hostile', 'ostile')|E] (#E $trait_zealous$#!)"
+
+# [EN]: "Their [rite|E] calls [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [faith_evil|E] (#E $trait_zealous$#!)"
+ interactive_bannermen_desc_trait_zealous_evil:0 "Il suo [rite|E] considera [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [Concept('faith_evil', 'demoniaco')|E] (#E $trait_zealous$#!)"
+
+# [EN]: "Their [rite|E] calls [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [faith_astray|E] (#E $trait_cynical$#!)"
+ interactive_bannermen_desc_trait_cynical_astray:0 "Il suo [rite|E] considera [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [Concept('faith_astray', 'deviato')|E] (#E $trait_cynical$#!)"
+
+# [EN]: "Their [rite|E] calls [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [faith_hostile|E] (#E $trait_cynical$#!)"
+ interactive_bannermen_desc_trait_cynical_hostile:0 "Il suo [rite|E] considera [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [Concept('faith_hostile', 'ostile')|E] (#E $trait_cynical$#!)"
+
+# [EN]: "Their [rite|E] calls [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [faith_evil|E] (#E $trait_cynical$#!)"
+ interactive_bannermen_desc_trait_cynical_evil:0 "Il suo [rite|E] considera [AddLocalizationIf( liege.IsLocalPlayer, 'MIV_P_YOURS_Y' )][AddLocalizationIf( Not( liege.IsLocalPlayer ), 'MIV_P_YOUR_L' )] [Concept('faith_evil', 'demoniaco')|E] (#E $trait_cynical$#!)"
+
+# [EN]: "They are #TOOLTIP:trait_generous_desc #E [GetTrait('generous').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_generous:0 "È #TOOLTIP:trait_generous_desc #E [GetTrait('generous').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_greedy_desc #E [GetTrait('greedy').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_greedy:0 "È #TOOLTIP:trait_greedy_desc #E [GetTrait('greedy').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_compassionate_desc #E [GetTrait('compassionate').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_compassionate:0 "È #TOOLTIP:trait_compassionate_desc #E [GetTrait('compassionate').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_callous_desc #E [GetTrait('callous').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_callous:0 "È #TOOLTIP:trait_callous_desc #E [GetTrait('callous').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_sadistic_desc #E [GetTrait('sadistic').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_sadistic:0 "È #TOOLTIP:trait_sadistic_desc #E [GetTrait('sadistic').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_stubborn_desc #E [GetTrait('stubborn').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_stubborn:0 "È #TOOLTIP:trait_stubborn_desc #E [GetTrait('stubborn').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_fickle_desc #E [GetTrait('fickle').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_fickle:0 "È #TOOLTIP:trait_fickle_desc #E [GetTrait('fickle').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_chaste_desc #E [GetTrait('chaste').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_chaste:0 "È #TOOLTIP:trait_chaste_desc #E [GetTrait('chaste').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_lustful_desc #E [GetTrait('lustful').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_lustful:0 "È #TOOLTIP:trait_lustful_desc #E [GetTrait('lustful').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_temperate_desc #E [GetTrait('temperate').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_temperate:0 "È #TOOLTIP:trait_temperate_desc #E [GetTrait('temperate').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_gluttonous_desc #E [GetTrait('gluttonous').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_gluttonous:0 "È #TOOLTIP:trait_gluttonous_desc #E [GetTrait('gluttonous').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_gregarious_desc #E [GetTrait('gregarious').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_gregarious:0 "È #TOOLTIP:trait_gregarious_desc #E [GetTrait('gregarious').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_shy_desc #E [GetTrait('shy').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_shy:0 "È #TOOLTIP:trait_shy_desc #E [GetTrait('shy').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_patient_desc #E [GetTrait('patient').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_patient:0 "È #TOOLTIP:trait_patient_desc #E [GetTrait('patient').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_impatient_desc #E [GetTrait('impatient').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_impatient:0 "È #TOOLTIP:trait_impatient_desc #E [GetTrait('impatient').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_eccentric_desc #E [GetTrait('eccentric').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_eccentric:0 "È #TOOLTIP:trait_eccentric_desc #E [GetTrait('eccentric').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_arrogant_desc #E [GetTrait('arrogant').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_arrogant:0 "È #TOOLTIP:trait_arrogant_desc #E [GetTrait('arrogant').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_content_desc #E [GetTrait('content').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_content:0 "È #TOOLTIP:trait_content_desc #E [GetTrait('content').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_deceitful_desc #E [GetTrait('deceitful').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_deceitful:0 "È #TOOLTIP:trait_deceitful_desc #E [GetTrait('deceitful').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_depressed_1_desc #E [GetTrait('depressed_1').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_depressed:0 "È #TOOLTIP:trait_depressed_1_desc #E [GetTrait('depressed_1').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_diligent_desc #E [GetTrait('diligent').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_diligent:0 "È #TOOLTIP:trait_diligent_desc #E [GetTrait('diligent').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_disloyal_desc #E [GetTrait('disloyal').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_disloyal:0 "È #TOOLTIP:trait_disloyal_desc #E [GetTrait('disloyal').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_forgiving_desc #E [GetTrait('forgiving').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_forgiving:0 "È #TOOLTIP:trait_forgiving_desc #E [GetTrait('forgiving').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_honest_desc #E [GetTrait('honest').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_honest:0 "È #TOOLTIP:trait_honest_desc #E [GetTrait('honest').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_humble_desc #E [GetTrait('humble').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_humble:0 "È #TOOLTIP:trait_humble_desc #E [GetTrait('humble').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_just_desc #E [GetTrait('just').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_just:0 "È #TOOLTIP:trait_just_desc #E [GetTrait('just').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_lazy_desc #E [GetTrait('lazy').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_lazy:0 "È #TOOLTIP:trait_lazy_desc #E [GetTrait('lazy').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_loyal_desc #E [GetTrait('loyal').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_loyal:0 "È #TOOLTIP:trait_loyal_desc #E [GetTrait('loyal').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_lunatic_1_desc #E [GetTrait('lunatic_1').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_lunatic:0 "È #TOOLTIP:trait_lunatic_1_desc #E [GetTrait('lunatic_1').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_paranoid_desc #E [GetTrait('paranoid').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_paranoid:0 "È #TOOLTIP:trait_paranoid_desc #E [GetTrait('paranoid').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_possessed_1_desc #E [GetTrait('possessed_1').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_possessed:0 "È #TOOLTIP:trait_possessed_1_desc #E [GetTrait('possessed_1').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_trusting_desc #E [GetTrait('trusting').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_trusting:0 "È #TOOLTIP:trait_trusting_desc #E [GetTrait('trusting').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_vengeful_desc #E [GetTrait('vengeful').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_vengeful:0 "È #TOOLTIP:trait_vengeful_desc #E [GetTrait('vengeful').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_brave_desc #E [GetTrait('brave').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_brave:0 "È #TOOLTIP:trait_brave_desc #E [GetTrait('brave').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "They are #TOOLTIP:trait_craven_desc #E [GetTrait('craven').GetNameNoTooltip( GetNullCharacter )]#!#!"
+ interactive_bannermen_desc_trait_craven:0 "È #TOOLTIP:trait_craven_desc #E [GetTrait('craven').GetNameNoTooltip( GetNullCharacter )]#!#!"
+
+# [EN]: "The enemy shares their [faith|E]"
+ interactive_bannermen_desc_enemy_same_faith:0 "Il nemico condivide la sua [faith|E]"
+
+# [EN]: "The enemy shares their [culture|E]"
+ interactive_bannermen_desc_enemy_same_culture:0 "Il nemico condivide la sua [culture|E]"
+
+# [EN]: "The enemy shares their [heritage|E]"
+ interactive_bannermen_desc_enemy_culture:0 "Il nemico condivide il suo [Concept('heritage', 'patrimonio culturale')|E]"
+
+# [EN]: "Their own [titles|E] are threatened"
+ interactive_bannermen_desc_claim_threatened:0 "I suoi [titles|E] sono minacciati"
+
+# [EN]: "Their [vassal|E]#E 's#! [titles|E] are threatened"
+ interactive_bannermen_desc_claim_vassal_threatened:0 "I [titles|E] del #E suo#! [vassal|E] sono minacciati"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ pressing their [close_family|E]#E 's#! [claim|E]"
+ interactive_bannermen_desc_claimant_kin:0 "$MIV_P_YOU_ARE_C$ rivendicando la [claim|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ pressing their [rival|E]#E 's#! [claim|E]"
+ interactive_bannermen_desc_claimant_foe:0 "$MIV_P_YOU_ARE_C$ rivendicando la [claim|E] del #E suo#! [rival|E]"
+
+# [EN]: "Their own [realm|E] borders the enemy"
+ interactive_bannermen_desc_border:0 "Il suo [realm|E] confina con il nemico"
+
+# [EN]: "Their [capital|E] is occupied"
+ interactive_bannermen_desc_capital_occupied:0 "La sua [capital|E] è occupata"
+
+# [EN]: "They are a [prince_elector|E]"
+ interactive_bannermen_desc_succession_prince_elector:0 "È un [Concept('prince_elector', 'principe elettore')|E]"
+
+# [EN]: "They are an [elector|E]"
+ interactive_bannermen_desc_succession_elector:0 "È un [elector|E]"
+
+# [EN]: "Their [tax_decree|E] is #E $iqta_special_rights_tax_collector$#!"
+ interactive_bannermen_desc_gov_clan_iqta:0 "Il suo [Concept('tax_decree', 'decreto fiscale')|E] è #E $iqta_special_rights_tax_collector$#!"
+
+# [EN]: "The enemy's [dread|E] has them [cowed|E]"
+ interactive_bannermen_desc_enemy_dread_terrified:0 "Il [dread|E] del nemico lo ha [Concept('cowed', 'terrorizzati')|E]"
+
+# [EN]: "The enemy's [dread|E] has them [intimidated|E]"
+ interactive_bannermen_desc_enemy_dread_intimidated:0 "Il [dread|E] del nemico lo ha [Concept('intimidated', 'intimiditi')|E]"
+
+# [EN]: "Their [ally|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_ally_war:0 "Il suo [ally|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "They hold a [truce|E] with the enemy [war_leader|E]"
+ interactive_bannermen_desc_truce_war_leader:0 "Ha una [truce|E] con il [Concept('war_leader', 'leader della guerra')|E] nemico"
+
+# [EN]: "They hold a [truce|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_truce_liege:0 "Ha una [truce|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_family_war:0 "I suoi [Concept('close_family', 'parenti stretti')|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [extended_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_extkin_war:0 "La sua [Concept('extended_family', 'famiglia allargata')|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [dynasty|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_dynasty_war:0 "La sua [dynasty|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ pressing their [spouse|E]#E 's#! [claim|E]"
+ interactive_bannermen_desc_claimant_spouse:0 "$MIV_P_YOU_ARE_C$ rivendicando la [claim|E] del #E suo#! [spouse|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ pressing their [heir|E]#E 's#! [claim|E]"
+ interactive_bannermen_desc_claimant_heir:0 "$MIV_P_YOU_ARE_C$ rivendicando la [claim|E] del #E suo#! [heir|E]"
+
+# [EN]: "Their [heir|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_heir_war:0 "Il suo [heir|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [title_tier|E] is [empire|E]"
+ interactive_bannermen_desc_tier_empire:0 "Il suo [Concept('title_tier', 'livello')|E] è [empire|E]"
+
+# [EN]: "Their [title_tier|E] is [kingdom|E]"
+ interactive_bannermen_desc_tier_kingdom:0 "Il suo [Concept('title_tier', 'livello')|E] è [kingdom|E]"
+
+# [EN]: "Their [title_tier|E] is [duchy|E]"
+ interactive_bannermen_desc_tier_duchy:0 "Il suo [Concept('title_tier', 'livello')|E] è [duchy|E]"
+
+# [EN]: "Their [house|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_house_war:0 "La sua [house|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [realm_size|E] is over #E 250#!"
+ interactive_bannermen_desc_vassal_realm_size_250:0 "La sua [Concept('realm_size', 'grandezza del regno')|E] supera #E 250#!"
+
+# [EN]: "Their [realm_size|E] is over #E 225#!"
+ interactive_bannermen_desc_vassal_realm_size_225:0 "La sua [Concept('realm_size', 'grandezza del regno')|E] supera #E 225#!"
+
+# [EN]: "Their [realm_size|E] is over #E 200#!"
+ interactive_bannermen_desc_vassal_realm_size_200:0 "La sua [Concept('realm_size', 'grandezza del regno')|E] supera #E 200#!"
+
+# [EN]: "Their [realm_size|E] is over #E 175#!"
+ interactive_bannermen_desc_vassal_realm_size_175:0 "La sua [Concept('realm_size', 'grandezza del regno')|E] supera #E 175#!"
+
+# [EN]: "Their [realm_size|E] is over #E 150#!"
+ interactive_bannermen_desc_vassal_realm_size_150:0 "La sua [Concept('realm_size', 'grandezza del regno')|E] supera #E 150#!"
+
+# [EN]: "Their [realm_size|E] is over #E 125#!"
+ interactive_bannermen_desc_vassal_realm_size_125:0 "La sua [Concept('realm_size', 'grandezza del regno')|E] supera #E 125#!"
+
+# [EN]: "Their [realm_size|E] is over #E 100#!"
+ interactive_bannermen_desc_vassal_realm_size_100:0 "La sua [Concept('realm_size', 'grandezza del regno')|E] supera #E 100#!"
+
+# [EN]: "Their [realm_size|E] is over #E 75#!"
+ interactive_bannermen_desc_vassal_realm_size_75:0 "La sua [Concept('realm_size', 'grandezza del regno')|E] supera #E 75#!"
+
+# [EN]: "Their [realm_size|E] is over #E 50#!"
+ interactive_bannermen_desc_vassal_realm_size_50:0 "La sua [Concept('realm_size', 'grandezza del regno')|E] supera #E 50#!"
+
+# [EN]: "Their [realm_size|E] is over #E 25#!"
+ interactive_bannermen_desc_vassal_realm_size_25:0 "La sua [Concept('realm_size', 'grandezza del regno')|E] supera #E 25#!"
+
+# [EN]: "They are an allied [powerful_vassal|E]"
+ interactive_bannermen_desc_gov_clan_allied:0 "È un [Concept('powerful_vassal', 'vassallo potente')|E] alleato"
+
+# [EN]: "They are a [clan|E] [vassal|E] without an [alliance|E]"
+ interactive_bannermen_desc_gov_clan_not_allied:0 "È un [vassal|E] di tipo [clan|E] privo di [alliance|E]"
+
+# [EN]: "Their [vassal_contract|E] is #E $feudal_levies_exempt$#!"
+ interactive_bannermen_desc_gov_feudal_levies_exempt:0 "Il suo [Concept('vassal_contract', 'contratto del vassallo')|E] è #E $feudal_levies_exempt$#!"
+
+# [EN]: "Their [vassal_contract|E] is #E $feudal_levies_low$#!"
+ interactive_bannermen_desc_gov_feudal_levies_low:0 "Il suo [Concept('vassal_contract', 'contratto del vassallo')|E] è #E $feudal_levies_low$#!"
+
+# [EN]: "Their [vassal_contract|E] is #E $feudal_levies_normal$#!"
+ interactive_bannermen_desc_gov_feudal_levies_normal:0 "Il suo [Concept('vassal_contract', 'contratto del vassallo')|E] è #E $feudal_levies_normal$#!"
+
+# [EN]: "Their [vassal_contract|E] is #E $feudal_levies_high$#!"
+ interactive_bannermen_desc_gov_feudal_levies_high:0 "Il suo [Concept('vassal_contract', 'contratto del vassallo')|E] è #E $feudal_levies_high$#!"
+
+# [EN]: "Their [vassal_contract|E] is #E $feudal_levies_extortionate$#!"
+ interactive_bannermen_desc_gov_feudal_levies_extortionate:0 "Il suo [Concept('vassal_contract', 'contratto del vassallo')|E] è #E $feudal_levies_extortionate$#!"
+
+# [EN]: "Their [vassal_contract|E] is #E $special_contract_march_short$#!"
+ interactive_bannermen_desc_gov_feudal_march:0 "Il suo [Concept('vassal_contract', 'contratto del vassallo')|E] è #E $special_contract_march_short$#!"
+
+# [EN]: "Their [vassal_contract|E] is #E $special_contract_castellan_short$#!"
+ interactive_bannermen_desc_gov_feudal_castellan:0 "Il suo [Concept('vassal_contract', 'contratto del vassallo')|E] è #E $special_contract_castellan_short$#!"
+
+# [EN]: "Their [vassal_contract|E] is #E $special_contract_palatinate_short$#!"
+ interactive_bannermen_desc_gov_feudal_palatinate:0 "Il suo [Concept('vassal_contract', 'contratto del vassallo')|E] è #E $special_contract_palatinate_short$#!"
+
+# [EN]: "Their [vassal_contract|E] is #E $special_contract_scutage_short$#!"
+ interactive_bannermen_desc_gov_feudal_scutage:0 "Il suo [Concept('vassal_contract', 'contratto del vassallo')|E] è #E $special_contract_scutage_short$#!"
+
+# [EN]: "They are [obedient|E] to $MIV_P_YOU$"
+ interactive_bannermen_desc_gov_nomad_obedient:0 "È [Concept('obedient', 'obbedienti')|E] verso $MIV_P_YOU$"
+
+# [EN]: "They are deep in [debt|E]"
+ interactive_bannermen_desc_debt_heavy:0 "È profondamente in [debt|E]"
+
+# [EN]: "They have #E $game_concept_tamed_dragons$#! and are not [allied|E] to $MIV_P_YOU$"
+ interactive_bannermen_desc_dragons_tamed:0 "Ha #E $game_concept_tamed_dragons$#! e non sono [Concept('allied', 'alleati')|E] con $MIV_P_YOU$"
+
+# [EN]: "They have #E $game_concept_owned_dragons$#! and are not [allied|E] to $MIV_P_YOU$"
+ interactive_bannermen_desc_dragons_owned:0 "Possiede #E $game_concept_owned_dragons$#! e non sono [Concept('allied', 'alleati')|E] con $MIV_P_YOU$"
+
+# [EN]: "They are in [debt|E]"
+ interactive_bannermen_desc_debt_any:0 "È in [debt|E]"
+
+# [EN]: "Their [spouse|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_spouse_war:0 "Il suo [spouse|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "They have #E much more#! [soldiers|E] than $MIV_P_YOU$"
+ interactive_bannermen_desc_strength_much_more:0 "Ha #E molti più#! [soldiers|E] di $MIV_P_YOU$"
+
+# [EN]: "They have more [soldiers|E] than $MIV_P_YOU$"
+ interactive_bannermen_desc_strength_more:0 "Ha più [soldiers|E] di $MIV_P_YOU$"
+
+# [EN]: "They are the #E Head#! of a [powerful_family|E]"
+ interactive_bannermen_desc_powerful_family_head:0 "È il #E capofamiglia#! di una [Concept('powerful_family', 'famiglia potente')|E]"
+
+# [EN]: "They are a #E Member#! of a [powerful_family|E]"
+ interactive_bannermen_desc_powerful_family_member:0 "È un #E membro#! di una [Concept('powerful_family', 'famiglia potente')|E]"
+
+# [EN]: "They are a #TOOLTIP:glory_hound_desc #E $glory_hound$#!#! and $MIV_P_YOU_ARE$ in a [civil_war|E]"
+ interactive_bannermen_desc_stance_glory_civil:0 "Ha l’atteggiamento #TOOLTIP:glory_hound_desc #E $glory_hound$#!#! e $MIV_P_YOU_ARE$ in una [Concept('civil_war', 'guerra civile')|E]"
+
+# [EN]: "They are #TOOLTIP:courtly_desc #E $courtly$#!#! and $MIV_P_YOU_ARE$ in a [civil_war|E]"
+ interactive_bannermen_desc_stance_courtly_civil:0 "È #TOOLTIP:courtly_desc #E $courtly$#!#! e $MIV_P_YOU_ARE$ in una [Concept('civil_war', 'guerra civile')|E]"
+
+# [EN]: "They are #TOOLTIP:courtly_desc #E $courtly$#!#! and $MIV_P_YOU_ARE$ in a foreign [war|E]"
+ interactive_bannermen_desc_stance_courtly_external:0 "È #TOOLTIP:courtly_desc #E $courtly$#!#! e $MIV_P_YOU_ARE$ in una [war|E] esterna"
+
+# [EN]: "They are #TOOLTIP:belligerent_desc #E $belligerent$#!#! and $MIV_P_YOU_ARE$ attacking"
+ interactive_bannermen_desc_stance_belligerent_offensive:0 "È #TOOLTIP:belligerent_desc #E $belligerent$#!#! e $MIV_P_YOU_ARE$ all’attacco"
+
+# [EN]: "They are #TOOLTIP:belligerent_desc #E $belligerent$#!#! and $MIV_P_YOU_ARE$ defending"
+ interactive_bannermen_desc_stance_belligerent_defensive:0 "È #TOOLTIP:belligerent_desc #E $belligerent$#!#! e $MIV_P_YOU_ARE$ in difesa"
+
+# [EN]: "They are #TOOLTIP:parochial_desc #E $parochial$#!#! and $MIV_P_YOU_ARE$ defending"
+ interactive_bannermen_desc_stance_parochial_defensive:0 "È #TOOLTIP:parochial_desc #E $parochial$#!#! e $MIV_P_YOU_ARE$ in difesa"
+
+# [EN]: "They are #TOOLTIP:parochial_desc #E $parochial$#!#! and $MIV_P_YOU_ARE$ attacking"
+ interactive_bannermen_desc_stance_parochial_offensive:0 "È #TOOLTIP:parochial_desc #E $parochial$#!#! e $MIV_P_YOU_ARE$ all’attacco"
+
+# [EN]: "They are a #TOOLTIP:minority_desc #E $minority$#!#! and the enemy shares their [culture|E]"
+ interactive_bannermen_desc_stance_minority_culture:0 "È #TOOLTIP:minority_desc #E $minority$#!#! e il nemico condivide la sua [culture|E]"
+
+# [EN]: "They are a #TOOLTIP:minority_desc #E $minority$#!#! and the enemy shares their [faith|E]"
+ interactive_bannermen_desc_stance_minority_faith:0 "È #TOOLTIP:minority_desc #E $minority$#!#! e il nemico condivide la sua [faith|E]"
+
+# [EN]: "They are a #TOOLTIP:minority_desc #E $minority$#!#! and $MIV_P_YOU_ARE$ in a [civil_war|E]"
+ interactive_bannermen_desc_stance_minority_civil:0 "È #TOOLTIP:minority_desc #E $minority$#!#! e $MIV_P_YOU_ARE$ in una [Concept('civil_war', 'guerra civile')|E]"
+
+# [EN]: "They are a #TOOLTIP:glory_hound_desc #E $glory_hound$#!#! and $MIV_P_YOU_ARE$ in a foreign [war|E]"
+ interactive_bannermen_desc_stance_glory_external:0 "Ha l’atteggiamento #TOOLTIP:glory_hound_desc #E $glory_hound$#!#! e $MIV_P_YOU_ARE$ in una [war|E] esterna"
+
+# [EN]: "They are a #TOOLTIP:zealot_desc #E $zealot$#!#! and the enemy shares their [faith|E]"
+ interactive_bannermen_desc_stance_zealot_kin:0 "È #TOOLTIP:zealot_desc #E $zealot$#!#! e il nemico condivide la sua [faith|E]"
+
+# [EN]: "They are a #TOOLTIP:zealot_desc #E $zealot$#!#! and the enemy is of another [faith|E]"
+ interactive_bannermen_desc_stance_zealot_infidel:0 "È #TOOLTIP:zealot_desc #E $zealot$#!#! e il nemico appartiene a un’altra [faith|E]"
+
+# [EN]: "They hold a [grudge|E] against $MIV_P_YOU$"
+ interactive_bannermen_desc_rel_grudge:0 "Nutre [grudge|E] verso $MIV_P_YOU$"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [nemesis|E]"
+ interactive_bannermen_desc_rel_vfam_nemesis:0 "$MIV_P_YOU_ARE_C$ [nemesis|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [rival|E]"
+ interactive_bannermen_desc_rel_vfam_rival:0 "$MIV_P_YOU_ARE_C$ [rival|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [blood_brother|E]"
+ interactive_bannermen_desc_rel_vfam_bloodbro:0 "$MIV_P_YOU_ARE_C$ [Concept('blood_brother', 'fratello di sangue')|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [soulmate|E]"
+ interactive_bannermen_desc_rel_vfam_soulmate:0 "$MIV_P_YOU_ARE_C$ [Concept('soulmate', 'anima gemella')|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [lover|E]"
+ interactive_bannermen_desc_rel_vfam_lover:0 "$MIV_P_YOU_ARE_C$ [lover|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [best_friend|E]"
+ interactive_bannermen_desc_rel_vfam_best_friend:0 "$MIV_P_YOU_ARE_C$ [Concept('best_friend', 'miglior amico')|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [friend|E]"
+ interactive_bannermen_desc_rel_vfam_friend:0 "$MIV_P_YOU_ARE_C$ [friend|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "Their [close_family|E] holds a [grudge|E] against $MIV_P_YOU$"
+ interactive_bannermen_desc_rel_vfam_grudge:0 "I suoi [Concept('close_family', 'parenti stretti')|E] nutrono [grudge|E] verso $MIV_P_YOU$"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [ward|E]"
+ interactive_bannermen_desc_rel_vfam_ward:0 "$MIV_P_YOU_ARE_C$ [ward|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [student|E]"
+ interactive_bannermen_desc_rel_vfam_student:0 "$MIV_P_YOU_ARE_C$ [student|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [victim|E]"
+ interactive_bannermen_desc_rel_vfam_victim:0 "$MIV_P_YOU_ARE_C$ [victim|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [guardian|E]"
+ interactive_bannermen_desc_rel_vfam_guardian:0 "$MIV_P_YOU_ARE_C$ [guardian|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [nemesis|E]"
+ interactive_bannermen_desc_rel_vheir_nemesis:0 "$MIV_P_YOU_ARE_C$ [nemesis|E] del #E suo#! [heir|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [spouse|E]#E 's#! [nemesis|E]"
+ interactive_bannermen_desc_rel_vspouse_nemesis:0 "$MIV_P_YOU_ARE_C$ [nemesis|E] del #E suo#! [spouse|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [rival|E]"
+ interactive_bannermen_desc_rel_vheir_rival:0 "$MIV_P_YOU_ARE_C$ [rival|E] del #E suo#! [heir|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [spouse|E]#E 's#! [rival|E]"
+ interactive_bannermen_desc_rel_vspouse_rival:0 "$MIV_P_YOU_ARE_C$ [rival|E] del #E suo#! [spouse|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [spouse|E]#E 's#! [lover|E]"
+ interactive_bannermen_desc_rel_vspouse_lover:0 "$MIV_P_YOU_ARE_C$ [lover|E] del #E suo#! [spouse|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [soulmate|E]"
+ interactive_bannermen_desc_rel_vheir_soulmate:0 "$MIV_P_YOU_ARE_C$ [Concept('soulmate', 'anima gemella')|E] del #E suo#! [heir|E]"
+
+# [EN]: "Their [heir|E] holds a [grudge|E] against $MIV_P_YOU$"
+ interactive_bannermen_desc_rel_vheir_grudge:0 "Il suo [heir|E] nutre [grudge|E] verso $MIV_P_YOU$"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [best_friend|E]"
+ interactive_bannermen_desc_rel_vheir_best_friend:0 "$MIV_P_YOU_ARE_C$ [Concept('best_friend', 'miglior amico')|E] del #E suo#! [heir|E]"
+
+# [EN]: "Their [spouse|E] holds a [grudge|E] against $MIV_P_YOU$"
+ interactive_bannermen_desc_rel_vspouse_grudge:0 "Il suo [spouse|E] nutre [grudge|E] verso $MIV_P_YOU$"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [spouse|E]#E 's#! [best_friend|E]"
+ interactive_bannermen_desc_rel_vspouse_best_friend:0 "$MIV_P_YOU_ARE_C$ [Concept('best_friend', 'miglior amico')|E] del #E suo#! [spouse|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [lover|E]"
+ interactive_bannermen_desc_rel_vheir_lover:0 "$MIV_P_YOU_ARE_C$ [lover|E] del #E suo#! [heir|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [friend|E]"
+ interactive_bannermen_desc_rel_vheir_friend:0 "$MIV_P_YOU_ARE_C$ [friend|E] del #E suo#! [heir|E]"
+
+# [EN]: "$MIV_P_YOU_ARE_C$ their [spouse|E]#E 's#! [friend|E]"
+ interactive_bannermen_desc_rel_vspouse_friend:0 "$MIV_P_YOU_ARE_C$ [friend|E] del #E suo#! [spouse|E]"
+
+# [EN]: "Their [guardian|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_guardian:0 "Il suo [guardian|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [guardian|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_fam_guardian:0 "I [Concept('close_family', 'parenti stretti')|E] del #E suo#! [guardian|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [ward|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_ward:0 "Il suo [ward|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [ward|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_fam_ward:0 "I [Concept('close_family', 'parenti stretti')|E] del #E suo#! [ward|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [mentor|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_mentor:0 "Il suo [mentor|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [mentor|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_fam_mentor:0 "I [Concept('close_family', 'parenti stretti')|E] del #E suo#! [mentor|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [student|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_student:0 "Il suo [student|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [student|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_fam_student:0 "I [Concept('close_family', 'parenti stretti')|E] del #E suo#! [student|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [elder|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_elder:0 "Il suo [elder|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [disciple|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_bond_war_disciple:0 "Il suo [disciple|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [victim|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_enemy_war_victim:0 "La sua [victim|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [bully|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_enemy_war_bully:0 "Il suo [bully|E] è in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [bully|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$"
+ interactive_bannermen_desc_enemy_war_fam_bully:0 "I [Concept('close_family', 'parenti stretti')|E] del #E suo#! [bully|E] sono in [war|E] con $MIV_P_YOU$"
+
+# [EN]: "Their [hostile_scheme|E] against $MIV_P_YOU$ is exposed"
+ interactive_bannermen_desc_scheme_exposed:0 "Il suo [Concept('hostile_scheme', 'complotto ostile')|E] contro $MIV_P_YOU$ è stato scoperto"
+
+# [EN]: "They are an $miv_oathbreaker$"
+ interactive_bannermen_desc_oathbreaker:0 "È un $miv_oathbreaker$"
+
+# [EN]: "They #E Pledged Loyalty#! to $MIV_P_YOU$"
+ interactive_bannermen_desc_pledged_loyalty:0 "Ha #E giurato fedeltà#! a $MIV_P_YOU$"
+
+# [EN]: "They #E Refused to Bow#! to $MIV_P_YOU$"
+ interactive_bannermen_desc_refused_pledge:0 "Ha #E rifiutato di inchinarsi#! a $MIV_P_YOU$"
+
+# [EN]: "$MIV_P_YOU_C$ forced them to resign as [governor|E]"
+ interactive_bannermen_desc_op_forced_resignation:0 "$MIV_P_YOU_C$ lo ha costretti a dimettersi da [governor|E]"
+
+# [EN]: "$MIV_P_YOU_C$ had them #E Blinded#!"
+ interactive_bannermen_desc_op_blinded:0 "$MIV_P_YOU_C$ lo ha fatti #E accecare#!"
+
+# [EN]: "They have a [sin|E] (#E $tenet_purgatory_name$#!)"
+ interactive_bannermen_desc_tenet_purgatory_sin:0 "Ha un [sin|E] (#E $tenet_purgatory_name$#!)"
+
+# [EN]: "They speak $MIV_P_YOUR$ [court_language|E]"
+ interactive_bannermen_desc_court_language_spoken:0 "Parla [liege.LocalPlayerString('la tua', 'la')] [Concept('court_language', 'lingua di corte')|E][liege.LocalPlayerString('', ' del suo [liege|E]')]"
+
+# [EN]: "Their [relation|E] claims $MIV_P_YOUR$ [titles|E]"
+ interactive_bannermen_desc_pretender_bond:0 "Una sua [Concept('relation', 'relazione speciale')|E] vanta pretese [liege.LocalPlayerString('sui tuoi', 'sui')] [titles|E][liege.LocalPlayerString('', ' del suo [liege|E]')]"
+
+# [EN]: "They know one of $MIV_P_YOUR$ [secrets|E]"
+ interactive_bannermen_desc_secret_known:0 "Conosce uno [liege.LocalPlayerString('dei tuoi', 'dei')] [secrets|E][liege.LocalPlayerString('', ' del suo [liege|E]')]"
+
+# [EN]: "They hold a [court_position|E] in $MIV_P_YOUR$ [court|E]"
+ interactive_bannermen_desc_courtpos:0 "Ricopre una [Concept('court_position', 'posizione di corte')|E] [liege.LocalPlayerString('nella tua', 'nella')] [court|E][liege.LocalPlayerString('', ' del suo [liege|E]')]"
+
+# [EN]: "They are $MIV_P_YOUR$ [close_family|E]"
+ interactive_bannermen_desc_closekin:0 "Fa parte [liege.LocalPlayerString('dei tuoi', 'dei')] [Concept('close_family', 'parenti stretti')|E][liege.LocalPlayerString('', ' del suo [liege|E]')]"
+
+# [EN]: "They are $MIV_P_YOUR$ [extended_family|E]"
+ interactive_bannermen_desc_extkin:0 "Fa parte [liege.LocalPlayerString('della tua', 'della')] [Concept('extended_family', 'famiglia allargata')|E][liege.LocalPlayerString('', ' del suo [liege|E]')]"
+
+# [EN]: "They are $MIV_P_YOUR$ [close_family|E] (#E $tradition_family_entrepreneurship_name$#!)"
+ interactive_bannermen_desc_tradition_family_entrepreneurship_close_family:0 "Fa parte [liege.LocalPlayerString('dei tuoi', 'dei')] [Concept('close_family', 'parenti stretti')|E][liege.LocalPlayerString('', ' del suo [liege|E]')] (#E $tradition_family_entrepreneurship_name$#!)"
+
+# [EN]: "They are $MIV_P_YOUR$ [close_family|E] (#E $tenet_ancestor_worship_name$#!)"
+ interactive_bannermen_desc_tenet_ancestor_worship_close_family:0 "Fa parte [liege.LocalPlayerString('dei tuoi', 'dei')] [Concept('close_family', 'parenti stretti')|E][liege.LocalPlayerString('', ' del suo [liege|E]')] (#E $tenet_ancestor_worship_name$#!)"
+

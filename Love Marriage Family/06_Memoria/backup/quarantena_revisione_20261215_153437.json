@@ -1,0 +1,28 @@
+{
+  "lmf_interaction.1000.desc": {
+    "en": "You have the #EMP A Game of Thrones#! mod loaded along with #EMP Love, Marriage, Family!#!\\n\\nUntil recently, that would have been fine. Now, however, LMF has been incorporated into AGOT... and the main LMF mod is no longer compatible with AGOT. Period.\\n\\nYou need to stop your game, go back to your Playset, and either disable or remove LMF entirely. If you don't, a world of errors awaits!",
+    "it_corrupted": "Hai caricato la mod #EMP A Game of Thrones#! insieme a #EMP Love, Marriage, Family!#!\\n\\nFino a poco tempo fa sarebbe andato bene. Ora, tuttavia, LMF è stata integrata in AGOT... e la mod principale LMF non è più compatibile con AGOT. Punto.\\n\\nDevi chiudere il gioco, tornare al tuo Playset e disattivare o rimuovere del tutto LMF. Altrimenti ti attende un mare di errori!",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_RELEASE_AUDIT_Rifinito.yaml",
+    "attempts": 2,
+    "ts": "2026-12-15T15:31:34"
+  },
+  "lmf_spouse.1240.desc.start": {
+    "en": "My [ROOT.Char.GetPrimarySpouse.GetWifeHusband] came to me today with a request: \\\"I wish to visit [ROOT.Char.GetPrimarySpouse.Custom2('direct_address_by_familiarity', SCOPE.sC('spouse_visit_target'))].\\\"\\n\\n\\\"[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('spouse_visit_target'))]? In ",
+    "it_corrupted": "[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'Mia', 'Mio')] [ROOT.Char.GetPrimarySpouse.GetWifeHusband] è venut[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'a', 'o')] da me oggi con una richiesta: Desidero andare a trovare [ROOT.Char.GetPrimarySpouse.Custom2('direct_address_by_familiarity', SCOPE.sC('spouse_visit_target'))].\\n\\n[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('spouse_visit_target'))|U]? In quel di ",
+    "errors": [
+      "Virgolette '\\\"' spaiate: parità diversa rispetto a EN (EN=3, IT=0)"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_RELEASE_AUDIT_Rifinito.yaml",
+    "attempts": 2,
+    "ts": "2026-12-15T15:31:34"
+  }
+}

@@ -1,0 +1,76 @@
+﻿l_spanish: # DA TRADURRE
+# l_spanish:
+# l_german:
+# l_french:
+# l_russian:
+# l_simp_chinese:
+# l_korean:
+mapuche_religion:0 "Feyentun"
+mapuche_religion_adj:0 "Feyentun" # Feyentuna(o) Nome proprio religioso mapuche
+mapuche_religion_adherent:0 "Seguace di Feyentun" #
+mapuche_religion_adherent_plural:0 "Seguaci di Feyentun" #
+mapuche_religion_desc:0 "Le credenze tradizionali dei popoli indigeni Mapuche e di lingua Mapuzungun, i Feyentun, ovvero le 'credenze', sono caratterizzate da una visione del mondo orientata a vivere in pace con il mondo materiale, come parte integrante dei cicli della natura, al fine di garantire una vita serena. Attraverso la venerazione e il rispetto verso gli Ngen, gli spiriti divini che governano il mondo, è possibile raggiungere la prosperità."
+mapuche_high_god_name:0 "Ngenechén"
+mapuche_high_god_name_possessive:0 "di Ngenechén"
+mapuche_high_god_shehe:0 "Lui" # (Lei) Egli, Ella
+mapuche_high_god_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+mapuche_high_god_herhis:0 "Suo" # (a)
+mapuche_high_god_name_alternate:0 "Ngünechén"
+mapuche_high_god_name_alternate_possessive:0 "di Ngünechén"
+mapuche_pantheon:0 "il Pillán"
+mapuche_devil_name:0 "il Wekufe"
+mapuche_devil_name_possessive:0 "del Wekufe"
+mapuche_devil_shehe:0 "Lui" # (Lei) Egli, Ella
+mapuche_devil_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+mapuche_house_of_worship:0 "il Nguillatuwe" #
+mapuche_house_of_worship_plural:0 "le Nguillatuwe" #
+mapuche_religious_symbol:0 "il Foye" #
+mapuche_religious_text:0 "l’Ad-Mapu" #
+mapuche_religious_head_title:1 "Toqui"
+mapuche_religious_head_title_name:0 "Toqui"
+mapuche_devotee:0 "Zugumachife"
+mapuche_devotee_plural:0 "Zugumachifes"
+mapuche_priest:0 "Machi"
+mapuche_priest_plural:0 "Machi"
+mapuche_priest_term_plural:0 "Machi"
+mapuche_bishop:0 "Butal machi"
+mapuche_bishop_plural:0 "Butal machis"
+mapuche_divine_realm:0 "il Wenu Mapu" #
+mapuche_positive_afterlife:0 "il Wenu Mapu" #
+mapuche_negative_afterlife:0 "il Miñche Mapu" # 
+mapuche_death_name:0 "Alwe"
+mapuche_death_name_possessive:0 "di Alwe"
+witchgodname_mapuche:0 "il Wekufe"
+mapuche_creator_god_name:0 "Pu-Am"
+mapuche_creator_god_name_possessive:0 "di Pu-Am"
+mapuche_health_god_name:0 "Ngenechén"
+mapuche_health_god_name_possessive:0 "di Ngenechén"
+mapuche_fertility_god_name:0 "Kuyén"
+mapuche_fertility_god_name_possessive:0 "di Kuyén"
+mapuche_wealth_god_name:0 "Ngenechén"
+mapuche_wealth_god_name_possessive:0 "di Ngenechén"
+mapuche_household_god_name:0 "Ngenechén"
+mapuche_household_god_name_possessive:0 "di Ngenechén"
+mapuche_fate_god_name:0 "Pu-am"
+mapuche_fate_god_name_possessive:0 "di Pu-Am"
+mapuche_knowledge_god_name:0 "Antu"
+mapuche_knowledge_god_name_possessive:0 "di Antu"
+mapuche_war_god_name:0 "Epunamun"
+mapuche_war_god_name_possessive:0 "di Epunamun"
+mapuche_trickster_god_name:0 "Laftrache"
+mapuche_trickster_god_name_possessive:0 "di Laftrache"
+mapuche_night_god_name:0 "Kuyén"
+mapuche_night_god_name_possessive:0 "di Kuyén"
+mapuche_water_god_name:0 "Kai Kai Filu"
+mapuche_water_god_name_possessive:0 "di Kai Kai Filu"
+masters:0 "Padroni"
+fathers:0 "Padri"
+mapuche_calcus:0 "il Kalkus"
+mapuche_chonchon:0 "Chonchon"
+mapuche_piulchen:0 "Piwicheñ"
+#Nguillatun
+nguillatun:0 "Nguillatun"
+nguillatun_adj:1 "Nguillatun" # Nguillatuno(a) Nome proprio di cerimonia/religione
+nguillatun_adherent:0 "Seguace di Nguillatun"
+nguillatun_adherent_plural:0 "Seguaci di Nguillatun"
+nguillatun_desc:0 "La fede tradizionale del popolo Mapuche. I suoi seguaci credono che, prima ancora che il mondo prendesse forma, diversi spiriti primordiali — chiamati Ngen, Pillan e Wangulén — siano emersi dal Pu-Am, l’anima universale, e abbiano dato forma all’intero creato attraverso i loro conflitti e le proprie storie. Ora gli spiriti riposano, continuando a influenzare il mondo, e Ngenechén, lo spirito sovrano dell’umanità, benedice coloro che li soddisfano con offerte durante le cerimonie Nguillatun, ovvero le 'cerimonie di supplica', e punisce coloro che non offrono dei degni doni. I fedeli del Nguillatun sono guidati dai Machi, per lo più donne, sagge guide spirituali che offrono consigli e officiano i riti Nguillatun e Machitun."

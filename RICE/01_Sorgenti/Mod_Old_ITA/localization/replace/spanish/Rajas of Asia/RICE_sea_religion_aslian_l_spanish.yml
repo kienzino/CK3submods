@@ -1,0 +1,113 @@
+﻿l_spanish:
+aslian_religion:0 "Aslianico"
+aslian_religion_adj:0 "Aslianica" # (a)
+aslian_religion_adherent:0 "Aslianista"
+aslian_religion_adherent_plural:0 "Aslianisti"
+aslian_religion_desc:0 "Nella visione del mondo delle tribù Orang Asli della Malesia, il mondo è pieno di oscurità e di spiriti pericolosi. In un universo così pericoloso, imporre la propria volontà agli altri o deridere altri esseri, anche insetti, significa andare incontro a disgrazie e lesioni."
+senoi_pagan:0 "Jnaangismo"
+senoi_pagan_adj:0 "Jnaangista"
+senoi_pagan_adherent:0 "Jnaangista"
+senoi_pagan_adherent_plural:0 "Jnaangisti"
+senoi_pagan_desc:0 "La forza primordiale senza fine, Jnaang, ha creato il mondo e tutti gli esseri umani e gli dei che lo popolano. Dobbiamo evitare di offendere o danneggiare chiunque o qualsiasi cosa, specialmente i numerosi spiriti di questo mondo, per non incorrere nella punizione del lento ma distruttivo dio del tuono Nkuu, che può essere placato solo con dei piccoli sacrifici di sangue. Tuttavia, gli spiriti amichevoli possono essere trasformati in [Glossary( 'gunigs', 'GUNIG_GLOSS' )], gli utili spiriti familiari."
+senoi_old_pagan:0 "Antico Jnaangismo"
+senoi_old_pagan_adj:0 "Antica Jnaangista" # (o)
+senoi_old_pagan_adherent:0 "Antico Jnaangista" # (a)
+senoi_old_pagan_adherent_plural:0 "Antichi Jnaangisti" # (e), (e)
+senoi_old_pagan_desc:0 "$senoi_pagan_desc$"
+semang_pagan:0 "Kareyismo"
+semang_pagan_adj:0 "Kareyista"
+semang_pagan_adherent:0 "Kareyista"
+semang_pagan_adherent_plural:0 "Kareyisti" # (e)
+semang_pagan_desc:0 "Esistono molti spiriti e divinità pericolosi, ma il più potente è Karey, dio del tuono, crudele e terrificante. Karey punisce coloro che violano i tabù o agiscono in modo immorale causando morte, ferite, malattie o persino temporali e inondazioni."
+semang_old_pagan:0 "Antico Kareyismo" #
+semang_old_pagan_adj:0 "Antico Kareyista" # (a)
+semang_old_pagan_adherent:0 "Antico Kareyista" # (a)
+semang_old_pagan_adherent_plural:0 "Antichi Kareyisti" # (e), (e)
+semang_old_pagan_desc:0 "$semang_pagan_desc$"
+senoi_pagan_high_god_name:0 "Nkuu"
+senoi_pagan_high_god_name_possessive:0 "di Nkuu"
+senoi_pagan_high_god_name_alternate:0 "il dio del tuono"
+senoi_pagan_high_god_name_alternate_possessive:0 "del dio del tuono"
+senoi_pagan_good_god_keloog_pias:0 "Keloog Pias" # Kəloog Pias, spirit of blessings
+senoi_pagan_good_god_keloog_kabul:0 "Keloog Kabul" # Kəloog Kabul, spirit who grants wishes
+senoi_pagan_good_god_keloog_mengkah:0 "Keloog Mengkah" # Kəloog Mengkah, spirit of the east and all goodness
+senoi_pagan_good_god:0 "gli Spiriti Amichevoli" # Benevoli
+senoi_pagan_good_god_possessive:0 "degli Spiriti Amichevoli" # Benevoli
+senoi_pagan_devil_name:0 "gli Spiriti Ostili"
+senoi_pagan_devil_name_possessive:0 "degli Spiriti Ostili"
+senoi_pagan_death_deity_name:0 "Krentsha" # Krentʃɑ, spirit of death
+senoi_pagan_death_deity_name_possessive:0 "di Krentsha"
+senoi_pagan_death_deity_herhis:0 "Suo" # (a)
+senoi_pagan_creator_god_name:0 "Jnaang"
+senoi_pagan_creator_god_name_possessive:0 "di Jnaang"
+senoi_pagan_health_god_name:0 "Keloog Ming Lot" # Kəloog Ming Lot, the Semai spiritually gifted Tiger God and first Halaaq
+senoi_pagan_health_god_name_possessive:0 "di Keloog Ming Lot"
+senoi_pagan_fertility_god_name:0 "$senoi_pagan_good_god$"
+senoi_pagan_fertility_god_name_possessive:0 "di $senoi_pagan_good_god$"
+senoi_pagan_wealth_god_name:0 "Keramat" # ĸerɑmat, dwellers of the land associated with landscape features
+senoi_pagan_wealth_god_name_possessive:0 "di Keramat"
+senoi_pagan_household_god_name:0 "$senoi_pagan_good_god$"
+senoi_pagan_household_god_name_possessive:0 "di $senoi_pagan_good_god$"
+senoi_pagan_fate_god_name:0 "Naga" # Naga, the wise and gentle teacher of the first Halaaq, brother of Nkuu
+senoi_pagan_fate_god_name_possessive:0 "di Naga"
+senoi_pagan_knowledge_god_name:0 "$senoi_pagan_fate_god_name$"
+senoi_pagan_knowledge_god_name_possessive:0 "di $senoi_pagan_fate_god_name$"
+senoi_pagan_war_god_name:0 "Ipoh Bernei" # Ipoh Bernei, spirit of the Ipoh plant used for blowdart guns
+senoi_pagan_war_god_name_possessive:0 "di Ipoh Bernei"
+senoi_pagan_trickster_god_name:0 "$senoi_pagan_devil_name$"
+senoi_pagan_trickster_god_name_possessive:0 "di $senoi_pagan_devil_name$"
+senoi_pagan_night_god_name:0 "Keloog Nhenlel" # Kəloog Ŋenlel, spirit of twilight
+senoi_pagan_night_god_name_possessive:0 "di Keloog Nhenlel"
+senoi_pagan_water_god_name:0 "$senoi_pagan_good_god$"
+senoi_pagan_water_god_name_possessive:0 "di $senoi_pagan_good_god$"
+senoi_pagan_house_of_worship:0 "lo Spirito della Casa" #
+senoi_pagan_house_of_worship_plural:0 "gli Spiriti delle Case" #
+senoi_pagan_religious_symbol:0 "le Foglie della Foresta" #
+senoi_pagan_religious_text:0 "le storie sacre" # i racconti sacri
+senoi_pagan_religious_head_title:0 "Sommo Halaaq"
+senoi_pagan_religious_head_title_name:0 "Gran Consiglio"
+senoi_pagan_devotee:0 "devoto" # (a)
+senoi_pagan_devotee_plural:0 "devoti" # (e)
+senoi_pagan_priest:0 "Halaaq" # halaaɂ (variously spelt as halaag, halaa, and halaak; the correct form is halaaˀ or halaaq) - I am using the q to indicate the glottal stop
+senoi_pagan_priest_plural:0 "Halaaq" #
+senoi_pagan_priest_term_plural:0 "Halaaq" # Halaaqi
+senoi_pagan_priest_alternate_plural:1 "Sciamani" # (e)
+senoi_pagan_divine_realm:0 "l’Oos Nyeng" # the Good Place
+senoi_pagan_positive_afterlife:0 "l’Oos Nyeng" # $senoi_pagan_divine_realm$
+senoi_pagan_negative_afterlife:0 "il Jenaloob" # the Bad Place
+senoi_pagan_bishop:0 "Capo Halaaq" # (a)
+senoi_pagan_bishop_plural:0 "Capi Halaaq" # (e)
+semang_pagan_high_god_name:0 "Karey"
+semang_pagan_high_god_name_possessive:0 "di Karey"
+semang_pagan_high_god_name_alternate:0 "il dio del tuono"
+semang_pagan_high_god_name_alternate_possessive:0 "del dio del tuono"
+semang_pagan_good_god_father_sky:0 "$semang_pagan_trickster_god_name$"
+semang_pagan_good_god:0 "gli Spiriti Amichevoli" # Benevoli
+semang_pagan_good_god_possessive:0 "degli Spiriti Amichevoli"
+semang_pagan_devil_name:0 "gli Spiriti Ostili"
+semang_pagan_devil_name_possessive:0 "degli Spiriti Ostili"
+semang_pagan_death_deity_name:0 "la Morte" #
+semang_pagan_death_deity_name_possessive:0 "della morte"
+semang_pagan_death_deity_herhis:0 "Suo" # (a)
+semang_pagan_creator_god_name:0 "Manoij" # Creator goddess, wife of Karey
+semang_pagan_creator_god_name_possessive:0 "di Manoij"
+semang_pagan_health_god_name:0 "$semang_pagan_creator_god_name$"
+semang_pagan_health_god_name_possessive:0 "di $semang_pagan_creator_god_name$"
+semang_pagan_fertility_god_name:0 "$semang_pagan_creator_god_name$"
+semang_pagan_fertility_god_name_possessive:0 "di $semang_pagan_creator_god_name$"
+semang_pagan_wealth_god_name:0 "Taped'n"
+semang_pagan_wealth_god_name_possessive:0 "di Taped'n"
+semang_pagan_household_god_name:0 "$semang_pagan_creator_god_name$"
+semang_pagan_household_god_name_possessive:0 "di $semang_pagan_creator_god_name$"
+semang_pagan_fate_god_name:0 "il Destino" # il Fato
+semang_pagan_fate_god_name_possessive:0 "del Destino" # del Fato
+semang_pagan_knowledge_god_name:0 "Taped'n" # Karey's brother
+semang_pagan_knowledge_god_name_possessive:0 "di Taped'n"
+semang_pagan_war_god_name:0 "$semang_pagan_high_god_name$"
+semang_pagan_war_god_name_possessive:0 "di $semang_pagan_high_god_name$"
+semang_pagan_trickster_god_name:0 "$semang_pagan_high_god_name$"
+semang_pagan_trickster_god_name_possessive:0 "di $semang_pagan_high_god_name$"
+semang_pagan_night_god_name:0 "$semang_pagan_trickster_god_name$"
+semang_pagan_night_god_name_possessive:0 "di $semang_pagan_trickster_god_name$"
+semang_pagan_water_god_name:0 "$semang_pagan_high_god_name$"
+semang_pagan_water_god_name_possessive:0 "di $semang_pagan_high_god_name$"

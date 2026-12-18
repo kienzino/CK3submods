@@ -1,0 +1,38 @@
+{
+  "total_unique": 3,
+  "tokens": [
+    {
+      "token": "InsultAdjective",
+      "kind": "custom",
+      "count": 1,
+      "reasons": {
+        "mixed_branches:bare+prep": 1
+      },
+      "examples": [
+        "court_ongoing.1120.desc"
+      ]
+    },
+    {
+      "token": "[CharWereWas(CHARACTER)]",
+      "kind": "bracket",
+      "count": 1,
+      "reasons": {
+        "unresolved_bracket:CharWereWas": 1
+      },
+      "examples": [
+        "waylaid_message_corresponding"
+      ]
+    },
+    {
+      "token": "[CharWereWas(TARGET_CHARACTER)]",
+      "kind": "bracket",
+      "count": 1,
+      "reasons": {
+        "unresolved_bracket:CharWereWas": 1
+      },
+      "examples": [
+        "waylaid_message"
+      ]
+    }
+  ]
+}

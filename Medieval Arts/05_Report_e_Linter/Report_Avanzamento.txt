@@ -1,0 +1,29 @@
+================================================================================
+REPORT AVANZAMENTO TRADUZIONE CK3 — Versione 4.0.1 (Progetto Mod: Medieval Arts)
+Data generazione: 2026-11-28 21:03:18
+================================================================================
+
+--- STATISTICHE GLOBALI ---
+Chiavi totali EN analizzate: 778
+Copertura Italiana effettiva: 778 / 778 (100.00%)
+
+--- DETTAGLIO SORGENTI MOD ---
+  - TWR / Mod_Old_ITA (Base valida):   440 (56.56%)
+  - MASTER_TWR (Ereditate da Base):    7 (0.90%)
+  - MEM (Memoria verificata):          331 (42.54%)
+  - MEM_STALE (Memoria EN obsoleto):   0 (0.00%)
+  - TWR_INVALID (TWR con errori):      0 (0.00%)
+  - TWR_EN_RESIDUO (Residui inglesi):  0 (0.00%)
+  - EN (Fallback originale):           0 (0.00%)
+
+--- PENDENTI E BATCH ---
+Numero batch generati in 02_Da_Rifinire_Gem/Giacimenti_Batch: 0
+Stringhe in quarantena: 0
+Voci con avvisi euristici: 6
+Righe non parsate: 0
+
+--- TOP 30 FILE CON STRINGHE PENDENTI ---
+File                                          | Totale   | Tradotte | %      | Pendenti
+-------------------------------------------------------------------------------------
+MA_localization_l_english.yml                 | 778      | 778      | 100.0% | 0       
+================================================================================

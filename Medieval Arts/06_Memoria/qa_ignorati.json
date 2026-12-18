@@ -1,0 +1,20 @@
+{
+  "building_type_MA_somnath_temple_desc::S08": {
+    "key": "building_type_MA_somnath_temple_desc",
+    "code": "S08",
+    "reason": "FP verificato audit finale: 'meta' (mèta di pellegrinaggio) non richiede accento, non è 'metà'",
+    "ts": "2026-11-26 11:47:30"
+  },
+  "MA_vimana_glossary::S06": {
+    "key": "MA_vimana_glossary",
+    "code": "S06",
+    "reason": "FP verificato audit finale: 'shikhara' è un prestito tecnico architettonico sanscrito in #italic",
+    "ts": "2026-11-26 11:47:30"
+  },
+  "building_type_MA_aetna::S06": {
+    "key": "building_type_MA_aetna",
+    "code": "S06",
+    "reason": "FP verificato audit finale: 'Etna' è il nome proprio del vulcano",
+    "ts": "2026-11-26 11:51:30"
+  }
+}

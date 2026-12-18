@@ -1,0 +1,11 @@
+{
+  "concepts": {
+    "pca_liege_of_liege": "Signore del signore",
+    "pca_liege_under_top_liege": "Signore del signore del signore"
+  },
+  "entities": {},
+  "plain_terms": {
+    "liege's liege": "Signore del signore",
+    "liege's liege's liege": "Signore del signore del signore"
+  }
+}

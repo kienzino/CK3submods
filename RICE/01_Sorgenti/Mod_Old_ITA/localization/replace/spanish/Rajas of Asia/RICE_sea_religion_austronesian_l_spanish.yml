@@ -1,0 +1,456 @@
+﻿l_spanish:
+austronesian_religion:0 "Malayica"
+austronesian_religion_adj:0 "Malayica" # (o)
+austronesian_religion_adherent:0 "Malayico" # (a) 
+austronesian_religion_adherent_plural:0 "Malayici" # (che)
+austronesian_religion_desc:0 "Commonly defined by a reverence for nature, ancestor worship, and a belief in spirits, many native faiths are considered to be various forms of paganism."
+austronesian_high_god_name:0 "Bathala"
+austronesian_high_god_name_possessive:0 "di Bathala"
+austronesian_high_god_name_alternate:0 "Laon"
+austronesian_high_god_name_alternate_possessive:0 "di Laon"
+austronesian_good_god_father_sky:0 "Makaptan"
+austronesian_good_god_ancestors:0 "l’alagad"
+austronesian_devil_name:0 "Bakunawa"
+austronesian_devil_name_possessive:0 "di Bakunawa"
+austronesian_devil_shehe:0 "Lui" # (Lei) Egli, Ella
+austronesian_devil_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+austronesian_devil_herhis:0 "Suo" # (a)
+austronesian_evil_god_decay:0 "Paalulong"
+austronesian_evil_god_decay_possessive:0 "di Paalulong"
+austronesian_evil_god_drought:0 "Lakapati"
+austronesian_death_deity_name:0 "Makaptan"
+austronesian_death_deity_name_possessive:0 "di Makaptan"
+austronesian_death_deity_herhis:0 "Suo" # (a)
+austronesian_mother_earth_father_sky:0 "Magwayen e Makaptan"
+austronesian_creator_god_name:0 "$austronesian_high_god_name$"
+austronesian_creator_god_name_possessive:0 "di $austronesian_high_god_name$"
+austronesian_health_god_name:0 "Bibit"
+austronesian_health_god_name_possessive:0 "di Bibit"
+austronesian_fertility_god_name:0 "Badadadam"
+austronesian_fertility_god_name_possessive:0 "di Badadadam"
+austronesian_wealth_god_name:0 "Badadadam"
+austronesian_wealth_god_name_possessive:0 "di Badadadam"
+austronesian_household_god_name:0 "Mangganghaw"
+austronesian_household_god_name_possessive:0 "di Mangganghaw"
+austronesian_fate_god_name:0 "Si Dapa"
+austronesian_fate_god_name_possessive:0 "di Si Dapa"
+austronesian_knowledge_god_name:0 "$austronesian_high_god_name$"
+austronesian_knowledge_god_name_possessive:0 "di $austronesian_high_god_name$"
+austronesian_war_god_name:0 "Barangaw"
+austronesian_war_god_name_possessive:0 "di Barangaw"
+austronesian_trickster_god_name:0 "il yawa"
+austronesian_trickster_god_name_possessive:0 "del yawa"
+austronesian_night_god_name:0 "Kulalaying"
+austronesian_night_god_name_possessive:0 "di Kulalaying"
+austronesian_water_god_name:0 "Sumalongsong"
+austronesian_water_god_name_possessive:0 "di Sumalongsong"
+austronesian_house_of_worship:0 "il Dambana"
+austronesian_house_of_worship_plural:0 "i Dambana"
+austronesian_religious_symbol:0 "il Tigmamanukan" #
+austronesian_religious_text:0 "il Mantala"
+austronesian_religious_head_title:0 "Punung Balian"
+austronesian_religious_head_title_name:0 "Alto Consiglio" # Sommo
+austronesian_devotee:0 "devoto" # (a)
+austronesian_devotee_plural:0 "devoti" # (e)
+austronesian_devotee_male:0 "devoto" # (a)
+austronesian_devotee_male_plural:0 "devoti" # (e)
+austronesian_devotee_female:0 "devoto" # (a)
+austronesian_devotee_female_plural:0 "devoti" # (e)
+austronesian_priest:0 "Balian"
+austronesian_priest_plural:0 "Balian"
+austronesian_priest_term_plural:0 "Balian"
+austronesian_priest_alternate_plural:1 "Anziani" # (e)
+austronesian_divine_realm:0 "i Cieli" #
+austronesian_afterlife:0 "il Saad" #
+witchgodname_austronesian_the_shadow:0 "l’Aswang" #
+batak_animism:0 "Pelebegu"
+batak_animism_adj:0 "Pelebegu" #
+batak_animism_adherent:0 "Sipelebegu"
+batak_animism_adherent_plural:0 "Sipelebegu"
+batak_animism_desc:0 "I Sipelebegu credono che gli spiriti abbiano un ruolo di primo piano nella vita quotidiana. Per condurre una vita serena, è necessario rispettare gli spiriti degli antenati e della natura e cercare di vivere in armonia con essi."
+batak_animism_old:0 "Antica Pelebegu" # (o)
+batak_animism_old_adj:0 "Antica Pelebegu" # (o)
+batak_animism_old_adherent:0 "Antico Sipelebegu" # (a)
+batak_animism_old_adherent_plural:0 "Antichi Sipelebegu" # (e)
+batak_animism_old_desc:0 "I Sipelebegu credono che gli spiriti abbiano un ruolo di primo piano nella vita quotidiana. Per condurre una vita serena, è necessario rispettare gli spiriti degli antenati e della natura e cercare di vivere in armonia con essi."
+batak_high_god_name:0 "Mulajadi Nabolon"
+batak_high_god_name_possessive:0 "di Mulajadi Nabolon"
+batak_high_god_name_alternate:0 "Gaia"
+batak_high_god_name_alternate_possessive:0 "di Gaia"
+batak_good_god_father_sky:0 "$batak_trickster_god_name$"
+batak_good_god_ancestors:0 "gli Antenati"
+batak_devil_name:0 "la Corruzione"
+batak_devil_name_possessive:0 "della Corruzione"
+batak_devil_shehe:0 "Lui" # (Lei) Egli, Ella
+batak_devil_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+batak_devil_herhis:0 "Suo" # (a)
+batak_evil_god_decay:0 "il Degrado" # la Piaga"
+batak_evil_god_decay_possessive:0 "del Degrado" # della Piaga
+batak_evil_god_drought:0 "la Siccità"
+batak_death_deity_name:0 "la Morte"
+batak_death_deity_name_possessive:0 "della Morte"
+batak_death_deity_herhis:0 "Suo" # (a)
+batak_creator_god_name:0 "Mulajadi Nabolon"
+batak_creator_god_name_possessive:0 "di Mulajadi Nabolon"
+batak_health_god_name:0 "$batak_high_god_name$"
+batak_health_god_name_possessive:0 "di $batak_high_god_name$"
+batak_fertility_god_name:0 "Debata Asiasi"
+batak_fertility_god_name_possessive:0 "di Debata Asiasi"
+batak_wealth_god_name:0 "Boraspati"
+batak_wealth_god_name_possessive:0 "di Boraspati"
+batak_household_god_name:0 "Boraspati"
+batak_household_god_name_possessive:0 "di Boraspati"
+batak_fate_god_name:0 "Batara Guru"
+batak_fate_god_name_possessive:0 "Batara Guru"
+batak_knowledge_god_name:0 "Batara Guru"
+batak_knowledge_god_name_possessive:0 "di Batara Guru"
+batak_war_god_name:0 "Mangala Bulan"
+batak_war_god_name_possessive:0 "di Mangala Bulan"
+batak_trickster_god_name:0 "Begu"
+batak_trickster_god_name_possessive:0 "di Begu"
+batak_night_god_name:0 "Begu"
+batak_night_god_name_possessive:0 "di Begu"
+batak_water_god_name:0 "Saniangnaga"
+batak_water_god_name_possessive:0 "di Saniangnaga"
+batak_house_of_worship:0 "il tempio"
+batak_house_of_worship_plural:0 "i templi"
+batak_religious_symbol:0 "la Triquetra" #
+batak_religious_text:0 "il Pustaha"
+batak_religious_head_title:0 "Datu Na Bolon"
+batak_religious_head_title_name:0 "Alto Consiglio" # Sommo
+batak_devotee:0 "devoto" # (a)
+batak_devotee_plural:0 "devoti" # (e)
+batak_devotee_male:0 "devoto" # (a)
+batak_devotee_male_plural:0 "devoti" # (e)
+batak_devotee_female:0 "devoto" # (a)
+batak_devotee_female_plural:0 "devoti" # (e)
+batak_priest:0 "Sibaso"
+batak_priest_plural:0 "Sibaso"
+batak_priest_term_plural:0 "Sibaso"
+batak_priest_alternate_plural:1 "Datus"
+batak_divine_realm:0 "il Banua Ginjang"
+batak_afterlife:0 "il Mondo Sotterraneo"
+batak_bishop:0 "Capo Sibaso" # (a)
+batak_bishop_plural:0 "Capi Sibaso" # (e)
+malayic:0 "Kepuyangan"
+malayic_adj:0 "Kepuyangano" # (a) Kepuyanganista
+malayic_adherent:0 "Pemercaya"
+malayic_adherent_plural:0 "Pemercaya"
+malayic_desc:0 "$austronesian_religion_desc$"
+malayic_old:0 "Antica Kepuyangana" # (o)
+malayic_old_adj:0 "Antico Kepuyanganismo" # (a), (a)
+malayic_old_adherent:0 "Antico Pemercaya" # (a)
+malayic_old_adherent_plural:0 "Antiche Pemercayas" # (e)
+malayic_old_desc:0 "$austronesian_religion_desc$"
+malayic_high_god_name:0 "Sang Hyang Kuasa"
+malayic_high_god_name_possessive:0 "di Sang Hyang"
+malayic_high_god_name_alternate:0 "Yang Maha Kuasa"
+malayic_high_god_name_alternate_possessive:0 "di Yang Maha Kuasa"
+malayic_good_god_father_sky:0 "$malayic_high_god_name$"
+malayic_good_god_ancestors:0 "Leluhur"
+malayic_devil_name:0 "Puaka"
+malayic_devil_name_possessive:0 "di Puaka"
+malayic_devil_shehe:0 "Lui" # (Lei) Egli, Ella
+malayic_devil_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+malayic_devil_herhis:0 "Suo" # (a)
+malayic_evil_god_decay:0 "Siluman"
+malayic_evil_god_decay_possessive:0 "di Siluman"
+malayic_evil_god_drought:0 "la Siccità"
+malayic_death_deity_name:0 "Batara Kala"
+malayic_death_deity_name_possessive:0 "Batara Kala's"
+malayic_death_deity_herhis:0 "Suo" # (a)
+malayic_mother_earth_father_sky:0 "Madre Terra e Padre Cielo"
+malayic_creator_god_name:0 "Sang Pencipta"
+malayic_creator_god_name_possessive:0 "di Sang Pencipta"
+malayic_health_god_name:0 "Dewi Asri"
+malayic_health_god_name_possessive:0 "di Dewi Asri"
+malayic_fertility_god_name:0 "$malayic_health_god_name$"
+malayic_fertility_god_name_possessive:0 "di $malayic_health_god_name$"
+malayic_wealth_god_name:0 "$malayic_high_god_name$"
+malayic_wealth_god_name_possessive:0 "di $malayic_high_god_name$"
+malayic_household_god_name:0 "$malayic_high_god_name$"
+malayic_household_god_name_possessive:0 "di $malayic_high_god_name$"
+malayic_fate_god_name:0 "$malayic_high_god_name_alternate$"
+malayic_fate_god_name_possessive:0 "di $malayic_high_god_name_alternate$"
+malayic_knowledge_god_name:0 "$malayic_high_god_name_alternate$"
+malayic_knowledge_god_name_possessive:0 "di $malayic_high_god_name_alternate$"
+malayic_war_god_name:0 "$malayic_high_god_name$"
+malayic_war_god_name_possessive:0 "di $malayic_high_god_name$"
+malayic_trickster_god_name:0 "Orang Bunian"
+malayic_trickster_god_name_possessive:0 "di Orang Bunian"
+malayic_night_god_name:0 "$malayic_trickster_god_name$"
+malayic_night_god_name_possessive:0 "di $malayic_trickster_god_name$"
+malayic_water_god_name:0 "Sang Hyang Naga"
+malayic_water_god_name_possessive:0 "di Sang Hyang Naga"
+malayic_house_of_worship:0 "il Wihara"
+malayic_house_of_worship_plural:0 "i Wihara"
+malayic_religious_symbol:0 "la Triquetra" #
+malayic_religious_text:0 "le storie sacre" # i racconti sacri
+malayic_religious_head_title:0 "Pendeta Agung"
+malayic_religious_head_title_name:0 "Pendeta Agung"
+malayic_devotee:0 "Pemeluk"
+malayic_devotee_plural:0 "Pemeluk"
+malayic_priest:0 "Pendeta"
+malayic_priest_plural:0 "Pendeta"
+malayic_priest_term_plural:0 "Pendeta"
+malayic_priest_alternate_plural:1 "$malayic_priest_plural$" #
+malayic_divine_realm:0 "il Kahyangan" #
+malayic_positive_afterlife:0 "il Sorga" #
+malayic_negative_afterlife:0 "il Naraka" #
+malayic_afterlife:0 "l’Alam sana" #
+mentawai_animism:0 "Sabulungan" # 
+mentawai_animism_adj:0 "Sabulungan" # (a) Sabulungan (nome proprio originale)
+mentawai_animism_adherent:0 "Sabulunganista"
+mentawai_animism_adherent_plural:0 "Sabulunganisti" # (e)
+mentawai_animism_desc:0 "L’Arat Sabulungan, che significa 'Religione delle Foglie', è il sistema di credenze del popolo Mentawai. Si crede che gli spiriti abitino ogni parte del mondo naturale, e gli spiriti della foresta (noti come Sanitu) rivestono un’importanza particolare. Si dice che irritare questi spiriti provochi delle malattie incurabili e delle gravi sventure."
+mentawai_animism_old:0 "Antica Sabulungan" #
+mentawai_animism_old_adj:0 "Antico Sabulungan" # (a), (a) Sabulungan (nome proprio originale
+mentawai_animism_old_adherent:0 "Antico Sabulunganista" # (a), (a) 
+mentawai_animism_old_adherent_plural:0 "Antichi Sabulunganisti" # (e), (e)
+mentawai_animism_old_desc:0 "L’Arat Sabulungan, che significa 'Religione delle Foglie', è il sistema di credenze del popolo Mentawai. Si crede che gli spiriti abitino ogni parte del mondo naturale, e gli spiriti della foresta (noti come Sanitu) rivestono un’importanza particolare. Si dice che irritare questi spiriti provochi delle malattie incurabili e delle gravi sventure."
+mentawai_animism_high_god_name:0 "Tai Kamanua"
+mentawai_animism_high_god_name_possessive:0 "di Tai Kamanua"
+mentawai_animism_high_god_name_alternate:0 "$mentawai_animism_high_god_name$"
+mentawai_animism_high_god_name_alternate_possessive:0 "di $mentawai_animism_high_god_name$"
+mentawai_animism_devil_name:0 "Pitok"
+mentawai_animism_devil_name_possessive:0 "di Pitok"
+mentawai_animism_devil_shehe:0 "Lui" # (Lei) Egli, Ella
+mentawai_animism_devil_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+mentawai_animism_devil_herhis:0 "Suo" # (a)
+mentawai_animism_evil_god_decay:0 "Pitok"
+mentawai_animism_evil_god_decay_possessive:0 "di Pitok"
+mentawai_animism_evil_god_drought:0 "la Siccità"
+mentawai_animism_death_name:0 "la Morte"
+mentawai_animism_death_name_possessive:0 "della Morte"
+mentawai_animism_death_deity_herhis:0 "Suo" # (a)
+mentawai_animism_creator_god_name:0 "$mentawai_animism_health_god_name$"
+mentawai_animism_creator_god_name_possessive:0 "di $mentawai_animism_health_god_name$"
+mentawai_animism_health_god_name:0 "Tai Kalelu"
+mentawai_animism_health_god_name_possessive:0 "di Tai Kalelu"
+mentawai_animism_fertility_god_name:0 "$mentawai_animism_health_god_name$"
+mentawai_animism_fertility_god_name_possessive:0 "di $mentawai_animism_health_god_name$"
+mentawai_animism_wealth_god_name:0 "$mentawai_animism_high_god_name$"
+mentawai_animism_wealth_god_name_possessive:0 "di $mentawai_animism_high_god_name$"
+mentawai_animism_household_god_name:0 "$mentawai_animism_high_god_name$"
+mentawai_animism_household_god_name_possessive:0 "di $mentawai_animism_high_god_name$"
+mentawai_animism_fate_god_name:0 "$mentawai_animism_high_god_name_alternate$"
+mentawai_animism_fate_god_name_possessive:0 "di $mentawai_animism_high_god_name_alternate$"
+mentawai_animism_knowledge_god_name:0 "$mentawai_animism_high_god_name_alternate$"
+mentawai_animism_knowledge_god_name_possessive:0 "di $mentawai_animism_high_god_name_alternate$"
+mentawai_animism_war_god_name:0 "$mentawai_animism_high_god_name$"
+mentawai_animism_war_god_name_possessive:0 "di $mentawai_animism_high_god_name$"
+mentawai_animism_trickster_god_name:0 "Sanitu"
+mentawai_animism_trickster_god_name_possessive:0 "di Sanitu"
+mentawai_animism_night_god_name:0 "$mentawai_animism_trickster_god_name$"
+mentawai_animism_night_god_name_possessive:0 "di $mentawai_animism_trickster_god_name$"
+mentawai_animism_water_god_name:0 "Tai Leubagat"
+mentawai_animism_water_god_name_possessive:0 "di Tai Leubagat"
+mentawai_animism_witch_god_name:0 "$mentawai_animism_high_god_name_alternate$"
+mentawai_animism_witch_god_name_possessive:0 "di $mentawai_animism_high_god_name_alternate$"
+mentawai_animism_house_of_worship:0 "il santuario" #
+mentawai_animism_house_of_worship_plural:0 "i santuari" #
+mentawai_animism_religious_symbol:0 "il Sabulungan" #
+mentawai_animism_religious_text:0 "le storie sacre" # i racconti sacri
+mentawai_animism_religious_head_title:0 "Sikerei Karai"
+mentawai_animism_religious_head_title_name:0 "Laggai"
+mentawai_animism_devotee:0 "devoto" # (a)
+mentawai_animism_devotee_plural:0 "devoti" # (e)
+mentawai_animism_priest:0 "Sikerei"
+mentawai_animism_priest_plural:0 "Sikerei"
+mentawai_animism_priest_term_plural:0 "Sikerei"
+mentawai_animism_priest_alternate_plural:1 "$mentawai_animism_priest_plural$"
+mentawai_animism_divine_realm:0 "il Manua" #
+mentawai_animism_positive_afterlife:0 "l’Ulaumanua" # $mentawai_animism_afterlife$
+mentawai_animism_negative_afterlife:0 "l’Ulaumanua" # $mentawai_animism_afterlife$
+mentawai_animism_afterlife:0 "l’Ulaumanua" #
+mentawai_animism_bishop:0 "Sipaumat"
+mentawai_animism_bishop_plural:0 "Sipaumat"
+nias_animism:0 "Fanömba Adu"
+nias_animism_adj:0 "Fanömba" #
+nias_animism_adherent:0 "Niha Manömba" #
+nias_animism_adherent_plural:0 "Niha Manömba" #
+nias_animism_desc:0 "Il Fanömba Adu è la pratica religiosa tradizionale del popolo di Nias. Si traduce letteralmente come il culto di 'Adu', delle effigi di legno che rappresentano gli spiriti degli antenati. Essi credono che, alla morte, il 'respiro' di una persona (noso) torneranno nella loro terra ancestrale, il regno degli spiriti, Teteholi Ana'a, mentre la loro 'ombra' rimarrà in questo mondo sotto forma di 'Bekhu', ovvero di spirito. La caccia alle teste riveste un ruolo importante nella loro società. La testa sacrificata viene utilizzata in numerose cerimonie ed è necessaria prima che possa essere costruito un nuovo edificio. Un ragazzo può essere considerato un uomo solo dopo aver cacciato la sua prima testa."
+nias_animism_old:0 "Ara Fanömba"
+nias_animism_old_adj:0 "Ara Fanömba"
+nias_animism_old_adherent:0 "Niha Manömba"
+nias_animism_old_adherent_plural:0 "Niha Manömba"
+nias_animism_old_desc:0 "Il Fanömba Adu è la pratica religiosa tradizionale del popolo di Nias. Si traduce letteralmente come il culto di 'Adu', delle effigi di legno che rappresentano gli spiriti degli antenati. Essi credono che, alla morte, il 'respiro' di una persona (noso) torneranno nella loro terra ancestrale, il regno degli spiriti, Teteholi Ana'a, mentre la loro 'ombra' rimarrà in questo mondo sotto forma di 'Bekhu', ovvero di spirito. La caccia alle teste riveste un ruolo importante nella loro società. La testa sacrificata viene utilizzata in numerose cerimonie ed è necessaria prima che possa essere costruito un nuovo edificio. Un ragazzo può essere considerato un uomo solo dopo aver cacciato la sua prima testa."
+nias_animism_high_god_name:0 "Lowalangi"
+nias_animism_high_god_name_possessive:0 "di Lowalangi"
+nias_animism_high_god_name_alternate:0 "Aloloa Nangi"
+nias_animism_high_god_name_alternate_possessive:0 "di Aloloa Nangi"
+nias_animism_high_god_shehe:0 "Lui" # (Lei) Egli, Ella
+nias_animism_high_god_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+nias_animism_high_god_herhis:0 "Suo" # (a)
+nias_animism_devil_name:0 "Afökha"
+nias_animism_devil_name_possessive:0 "di Afökha"
+nias_animism_devil_shehe:0 "Lui" # (Lei) Egli, Ella
+nias_animism_devil_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+nias_animism_devil_herhis:0 "Suo" # (a)
+nias_animism_death_deity_name:0 "Lature Danö"
+nias_animism_death_deity_name_possessive:0 "di Lature Danö"
+nias_animism_death_deity_herhis:0 "Suo" # (a)
+nias_animism_creator_god_name:0 "Tuha Sihai"
+nias_animism_creator_god_name_possessive:0 "di Tuha Sihai"
+nias_animism_creator_god_name_alternate:0 "Inada Samihara Luo"
+nias_animism_creator_god_name_alternate_possessive:0 "di Inada Samihara Luo"
+nias_animism_health_god_name:0 "Silewe Nasarata"
+nias_animism_health_god_name_possessive:0 "di Silewe Nasarata"
+nias_animism_fertility_god_name:0 "$nias_animism_high_god_name$"
+nias_animism_fertility_god_name_possessive:0 "di $nias_animism_high_god_name$"
+nias_animism_wealth_god_name:0 "$nias_animism_high_god_name$"
+nias_animism_wealth_god_name_possessive:0 "di $nias_animism_high_god_name$"
+nias_animism_household_god_name:0 "$nias_animism_high_god_name$"
+nias_animism_household_god_name_possessive:0 "di $nias_animism_high_god_name$"
+nias_animism_fate_god_name:0 "$nias_animism_high_god_name_alternate$"
+nias_animism_fate_god_name_possessive:0 "di $nias_animism_high_god_name_alternate$"
+nias_animism_knowledge_god_name:0 "$nias_animism_high_god_name_alternate$"
+nias_animism_knowledge_god_name_possessive:0 "di $nias_animism_high_god_name_alternate$"
+nias_animism_war_god_name:0 "Siraha Horo"
+nias_animism_war_god_name_possessive:0 "di Siraha Horo"
+nias_animism_trickster_god_name:0 "Sowanua"
+nias_animism_trickster_god_name_possessive:0 "di Sowanua"
+nias_animism_night_god_name:0 "$nias_animism_trickster_god_name$"
+nias_animism_night_god_name_possessive:0 "di $nias_animism_trickster_god_name$"
+nias_animism_water_god_name:0 "Tuha Zangarõfa"
+nias_animism_water_god_name_possessive:0 "di Tuha Zangarõfa"
+nias_animism_house_of_worship:0 "il Behu"
+nias_animism_house_of_worship_plural:0 "i Behu"
+nias_animism_religious_symbol:0 "l’Adu" #
+nias_animism_religious_text:0 "l’Hoho" #
+nias_animism_religious_head_title:0 "Tuha wondrakӧ"
+nias_animism_religious_head_title_name:0 "Aro gosali"
+nias_animism_devotee:0 "devoto" # (a)
+nias_animism_devotee_plural:0 "devoti" # (e)
+nias_animism_priest:0 "Ere"
+nias_animism_priest_plural:0 "Ere"
+nias_animism_priest_term_plural:0 "Ere"
+nias_animism_priest_alternate_plural:1 "$nias_animism_priest_plural$"
+nias_animism_divine_realm:0 "il Tetehöli Ana’a" # $nias_animism_afterlife$
+nias_animism_positive_afterlife:0 "nel Tetehöli Ana’a" # $nias_animism_afterlife$
+nias_animism_negative_afterlife:0 "del Tetehöli Ana’a" # $nias_animism_afterlife$
+nias_animism_afterlife:0 "il Tetehöli Ana’a"
+nias_animism_bishop:0 "Ebua ere"
+nias_animism_bishop_plural:0 "Ebua ere"
+kadai:0 "Kadai"
+kadai_adj:0 "Kadaico" # (a)
+kadai_adherent:0 "Kadai"
+kadai_adherent_plural:0 "Kadai"
+kadai_desc:0 "Il Kadai, una religione praticata da alcuni dei primi abitanti del Sud-Est Asiatico, è caratterizzato da una credenza comune negli spiriti, nei tabù e nella venerazione degli spiriti del tuono e del fulmine."
+kadai_high_god_name:0 "Kadai"
+kadai_high_god_name_possessive:0 "di Kadai"
+kadai_high_god_name_alternate:0 "il dio del tuono"
+kadai_high_god_name_alternate_possessive:0 "del dio del tuono"
+kadai_good_god_father_sky:0 "$kadai_trickster_god_name$"
+kadai_good_god_ancestors:0 "gli Antenati"
+kadai_devil_name:0 "Baliw"
+kadai_devil_name_possessive:0 "di Baliw"
+kadai_devil_shehe:0 "Lui" # (Lei) Egli, Ella
+kadai_devil_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+kadai_devil_herhis:0 "Suo" # (a)
+kadai_evil_god_decay:0 "il Degrado" # la Piaga"
+kadai_evil_god_decay_possessive:0 "del Degrado" # della Piaga
+kadai_evil_god_drought:0 "la Siccità"
+kadai_death_deity_name:0 "la Morte"
+kadai_death_deity_name_possessive:0 "della Morte"
+kadai_death_deity_herhis:0 "Suo" # (a)
+kadai_mother_earth_father_sky:0 "Madre Terra e Padre Cielo"
+kadai_creator_god_name:0 "$kadai_high_god_name$"
+kadai_creator_god_name_possessive:0 "di $kadai_high_god_name$"
+kadai_health_god_name:0 "$kadai_high_god_name$"
+kadai_health_god_name_possessive:0 "di $kadai_high_god_name$"
+kadai_fertility_god_name:0 "$kadai_high_god_name$"
+kadai_fertility_god_name_possessive:0 "di $kadai_high_god_name$"
+kadai_wealth_god_name:0 "$kadai_high_god_name$"
+kadai_wealth_god_name_possessive:0 "di $kadai_high_god_name$"
+kadai_household_god_name:0 "$kadai_high_god_name$"
+kadai_household_god_name_possessive:0 "di $kadai_high_god_name$"
+kadai_fate_god_name:0 "il Fato" # il Destino
+kadai_fate_god_name_possessive:0 "del Fato" # del Destino
+kadai_knowledge_god_name:0 "$kadai_high_god_name$"
+kadai_knowledge_god_name_possessive:0 "di $kadai_high_god_name$"
+kadai_war_god_name:0 "$kadai_high_god_name$"
+kadai_war_god_name_possessive:0 "di $kadai_high_god_name$"
+kadai_trickster_god_name:0 "Padre Cielo"
+kadai_trickster_god_name_possessive:0 "del Padre Cielo"
+kadai_night_god_name:0 "$kadai_trickster_god_name$"
+kadai_night_god_name_possessive:0 "di $kadai_trickster_god_name$"
+kadai_water_god_name:0 "$kadai_high_god_name$"
+kadai_water_god_name_possessive:0 "di $kadai_high_god_name$"
+kadai_house_of_worship:0 "la Casa degli Spiriti" #
+kadai_house_of_worship_plural:0 "le Case degli Spiriti" #
+kadai_religious_symbol:0 "il Pittogramma" #
+kadai_religious_text:0 "le storie sacre" # i racconti sacri
+kadai_religious_head_title:0 "Sommo Sciamano" # (a), (a)
+kadai_religious_head_title_name:0 "Alto Consiglio" # Sommo
+kadai_devotee:0 "devoto" # (a)
+kadai_devotee_plural:0 "devoti" # (e)
+kadai_priest:0 "Sciamano" # (a)
+kadai_priest_plural:0 "Sciamani" # (e)
+kadai_priest_term_plural:0 "Sciamani" # (e)
+kadai_priest_alternate_plural:1 "Anziani" # (e)
+kadai_divine_realm:0 "i Cieli" #
+kadai_afterlife:0 "il Mondo Sotterraneo"
+kadai_bishop:0 "Capo Sciamano" # (a), (a)
+kadai_bishop_plural:0 "Capi Sciamani" # (e), (e)
+umboh:0 "Umboh"
+umboh_adj:0 "Umboh"
+umboh_adherent:0 "Umboh" #
+umboh_adherent_plural:0 "Umboh" #
+umboh_desc:0 "Le tradizioni dei nomadi del mare sono ispirate alle usanze degli spiriti e degli antenati che vegliano su di loro dalle loro dimore acquatiche."
+umboh_high_god_name:0 "Omboh Dilaut"
+umboh_high_god_name_possessive:0 "di Omboh Dilaut"
+umboh_high_god_name_alternate:0 "Mbo Ma Dilao"
+umboh_high_god_name_alternate_possessive:0 "di Mbo Ma Dilao"
+umboh_good_god_father_sky:0 "Tuhan"
+umboh_good_god_ancestors:0 "l’Omboh"
+umboh_devil_name:0 "Lotok"
+umboh_devil_name_possessive:0 "di Lotok"
+umboh_devil_shehe:0 "Lui" # (Lei) Egli, Ella
+umboh_devil_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+umboh_devil_herhis:0 "Suo" # (a)
+umboh_evil_god_decay:0 "Sukut"
+umboh_evil_god_decay_possessive:0 "di Sukut"
+umboh_evil_god_drought:0 "Busung"
+umboh_death_deity_name:0 "la Morte"
+umboh_death_deity_name_possessive:0 "della Morte"
+umboh_death_deity_herhis:0 "Suo" # (a)
+umboh_mother_earth_father_sky:0 "Omboh Dilaut e Tuhan"
+umboh_creator_god_name:0 "Tuhan"
+umboh_creator_god_name_possessive:0 "di Tuhan"
+umboh_health_god_name:0 "Kaka"
+umboh_health_god_name_possessive:0 "di Kaka"
+umboh_fertility_god_name:0 "Tuhan"
+umboh_fertility_god_name_possessive:0 "di Tuhan"
+umboh_wealth_god_name:0 "Mbo Duga"
+umboh_wealth_god_name_possessive:0 "di Mbo Duga"
+umboh_household_god_name:0 "Mbo Tambirah"
+umboh_household_god_name_possessive:0 "di Mbo Tambirah"
+umboh_fate_god_name:0 "il Duwata"
+umboh_fate_god_name_possessive:0 "il Duwata"
+umboh_knowledge_god_name:0 "Tuhan"
+umboh_knowledge_god_name_possessive:0 "di Tuhan"
+umboh_war_god_name:0 "l’Omboh"
+umboh_war_god_name_possessive:0 "l’Omboh"
+umboh_trickster_god_name:0 "il Setang"
+umboh_trickster_god_name_possessive:0 "il Setang"
+umboh_night_god_name:0 "Tuhan"
+umboh_night_god_name_possessive:0 "di Tuhan"
+umboh_water_god_name:0 "Omboh Dilaut"
+umboh_water_god_name_possessive:0 "di Omboh Dilaut"
+umboh_house_of_worship:0 "la Casa degli Spiriti"
+umboh_house_of_worship_plural:0 "le Case degli Spiriti"
+umboh_religious_symbol:0 "la Triquetra" #
+umboh_religious_text:0 "i Mantras"
+umboh_religious_head_title:0 "Sommo Sandro" # (a)
+umboh_religious_head_title_name:0 "Alto Consiglio" # Sommo
+umboh_devotee:0 "devoto" # (a)
+umboh_devotee_plural:0 "devoti" # (e)
+umboh_priest:0 "Sandro"
+umboh_priest_plural:0 "Sandro"
+umboh_priest_term_plural:0 "Sandro"
+umboh_priest_alternate_plural:1 "Anziani" # (e)
+umboh_divine_realm:0 "il Mare"
+umboh_afterlife:0 "l'Altro Mondo"
+umboh_bishop:0 "Capo Sandro" # (a)
+umboh_bishop_plural:0 "Capi Sandro" # (e)

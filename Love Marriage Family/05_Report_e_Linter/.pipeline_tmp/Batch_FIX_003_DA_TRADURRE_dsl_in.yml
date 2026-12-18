@@ -1,0 +1,246 @@
+﻿l_spanish:
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1125.desc.reveler:0 "I'm entertaining a few minor lordlings at the {N1:FortifiedBuilding} in {N2:Toponym}, more minor nuisances who need to be managed than men of actual power. The hour is late, however, yet still they do not leave.\n\nWho should enter the room then but my {F1:wife/husband}... who takes one look at the situation, smiles, and takes over. Before long, the life of the party has returned and the lordlings are slowly sent on their way, pleased at such fine entertainment.\n\nThe benefit of having a {F1:wife/husband} as adept at revelry as I am."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1125.desc.sadistic:0 "I'm in the {N1:FortifiedBuilding} dungeon, assessing a rather elusive brigand my guardsmen finally captured. There's information I need from him regarding his compatriots, but he's spit in my face three times now... so I'll admit I'm rather tempted to simply make him pay.\n\n"Are you going to let this simpleton disrespect you so, dear {F1:wife/husband}?" my {F2:wife/husband} says suddenly as {Q1:she/he} appears by my side. {Q1:she/he} gives me a mischievous wink as {Q1:she/he} turns {Q1:her/his} attention back to the brigand. "Because I can think of a few ways to make him talk #EMP and#! make him pay."\n\nAhh, to have a {F2:wife/husband} whose interests so match my own."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1125.desc.strategist:0 "It's late. I'm entertaining one of my eldest commanders in the {N1:FortifiedBuilding}, though the evening has devolved into a lengthy argument about an old battle in a place far, far away.\n\nI say it was that general's only option. He believes he could have done better, but is frustratingly vague on exactly how. My irritation grows until, suddenly, my {F1:wife/husband} appears out of nowhere. "Have either of you considered an alternative?" Before long, {Q1:she/he} joined our conversation and turned it into something actually interesting... and gives me a knowing wink, aware of exactly what {Q1:she/he} done.\n\nThe benefit, I suppose, of having a {F1:wife/husband} whose knowledge of strategy rivals my own."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8, TITOLO_NUDO
+# [TIER]: T2
+ lmf_spouse.1130.desc:0 "This has not been a good week between my {F1:wife/husband} and I.\n\nHonestly, it does not take much for {C1} to start an argument even at the best of times. We are quite different, and nothing nettles {C1:her/him} quite as much as the common perception that {C1:she/he} is {N1:Name} while I am instead rather {N2:Name}... despite that being largely true.\n\nIn this case, we simply spent the week getting on each other's nerves. I contradicted several of {C1:her/his} orders given to the {N3:FortifiedBuilding} servants, while {C1:she/he} spent {C1:her/his} time at court visibly frowning and rolling {C1:her/his} eyes at each of my pronouncements. Every time we ran into each other in the corridors, it was a battle, so we've endeavoured to do so as little as possible.\n\nIt is never easy."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1140.desc.start:0 "My {F1:wife/husband} was waiting for me in the {N1:FortifiedBuilding} courtyard, upon my return from a short jaunt to a town not far from {N2:Toponym}. "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1150.dominant:0 "{Q1:she/he} appeared at the doorway of my study one night, took a hard look at me, and then said, "Alright, that's quite enough of that."\n\n"What do you mean by that?" I asked, startled.\n\n"You need to delegate, dear {F1:wife/husband}, and you can start by delegating to me. Allow me to take some of your burden, here in the {N1:FortifiedBuilding} and at court." Then, without waiting for my agreement, that's precisely what {Q1:she/he} proceeded to do.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1155.introvert:0 "{C1} has never been a sociable creature. {C1:she/he} far more happy alone and with {C1:her/his} nose in a book. Yet life as the {F1:lady/lord} of the {N1:FortifiedBuilding} requires {C1:her/him} to actively engage with courtiers and nobility alike, with an expected amount of grace and aplomb that {C1:she/he} honestly finds difficult to muster.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1155.lazy:0 "{C1} has never been particularly energetic. Some might call {C1:her/him} #EMP lazy#!, but truthfully {C1:she/he} prefer a life of ease and luxury... whereas the demands of court require {C1:her/him} to be constantly active. {C1:she/he} the {F1:lady/lord} of the {N1:FortifiedBuilding}, after all, and there is much to be done.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_spouse.1175.desc.start:0 "Ever since I allowed {C1} to start her training in true swordsmanship, my {F1:wife/husband} has regarded the matter with obvious disapproval. {Q1:she/he} goes down to the armory to watch, flinching every time {C1} takes a hit or falls to the ground, despite {C1} not minding a bit.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1185.desc.arrogant:0 "Evidently, {C1} said something rather unkind about one of the {N1:FortifiedBuilding} servants, and {C1:her/his} {F1:mother/father} called {C1:her/him} out for {C1:her/his} arrogance.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_spouse.1185.desc.impatient:0 "Evidently, {C1}'s impatience was on full display today, as {C1:she/he} demanded enough coin to buy a bauble {C1:she/he} saw the other day... a demand that {C1:her/his} {F1:mother/father} rightly refused.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_spouse.1185.desc.paranoia:0 "Evidently, {C1}'s paranoia was on full display today. {C1:she/he} worried and complained at length, until finally {C1:her/his} {F1:mother/father} told {C1:her/him} to calm down.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_spouse.1185.desc.stubborn:0 "Evidently, {C1}'s streak of stubbornness was on full display today, as {C1:her/his} {F1:mother/father} couldn't get {C1:her/him} to cooperate on a task despite repeated attempts and much patience.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_spouse.1185.desc.wrathful:0 "{C1}'s temper isn't good at the best of times, and apparently {C1:she/he} quite testy right now as it blew up at {C1:her/his} {F1:mother/father} over nothing.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1190.desc.arrogant:0 "{Q1:she/he} was talking endlessly about the {N1:FortifiedBuilding} servants, {Q1:her/his} arrogance on full display as {Q1:she/he} said one kind thing after another. Finally, I snapped and ordered {Q1:her/him} to begone.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1190.desc.bossy:0 "{Q1:she/he} had it in {Q1:her/his} head, however, that today was a day to order about everyone in the {N1:FortifiedBuilding}... including me. I snapped and ordered {Q1:her/him} to begone.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1205.desc.courtier:0 "I am almost loathe to return to the {N1:FortifiedBuilding} each day, knowing the kind of greeting that awaits me."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1210.desc:0 "Messages are going 'missing'. Orders sent through servants somehow never reach their destination. Other orders are outright contradicted, and yet the culprit never seems to be found. There isn't enough staff. There's too much staff. My study is bereft of sufficient supplies.\n\nI could go on and on as to the constant array of minor issues I face at the {N1:FortifiedBuilding} in {N2:Toponym}, but there's no need. I know who the culprit is.\n\nMy {F1:wife/husband}.\n\n{C1} has many ways of ensuring that I'm sabotaged... never enough for me to formally rebuke {C1:her/him}, but enough so that I feel it."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1210.t:0 "Problems in the {N1:FortifiedBuilding}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_spouse.1225.desc.chaste:0 "I have to admit, her attitude didn't shock me. {C1}'s attitude towards sexual relations has always been one of... reluctance, one might say.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_spouse.1250.desc.default:0 "I can't say I understand {C1}'s impulses. I've tried talking to {C1:her/him} about it, tried explaining how this can't continue, but it gets nowhere."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1250.desc.irritable:0 "{Q1:she/he} lashes out constantly - at me, at the courtiers, at the servants. If anyone makes the slightest error in {Q1:her/his} presence, they'll feel the full force of {Q1:her/his} temper. Which means that, whenever {Q1:she/he} gets stressed, everyone walks on eggshells around {Q1:her/him}. The {N1:FortifiedBuilding} is filled with a quiet tension those days that is almost maddening.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1250.desc.rakish.lover:0 "{Q1:she/he} paws at the servants, complaining about how {Q1:she/he} needs "release"... and, when even that's not enough, I've heard reports that {Q1:she/he}'ll leave the {N1:FortifiedBuilding} in disguise... to meet {Q1:her/his} lover, no doubt. Honestly, {Q1:she/he} doesn't even hide it particularly well. Nor does {Q1:she/he} hide the fact that {Q1:her/his} needs are more than I can fulfill.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1250.desc.reclusive:0 "{Q1:she/he} will disappear, sometimes for days at a time. Usually the servants know where {Q1:she/he} gets to, shutting {Q1:herself/himself} away in one of the more remote parts of the {N1:FortifiedBuilding}, but sometimes they can't find {Q1:her/him} there either. Often I'll find {Q1:her/him} alone in {Q1:her/his} chambers, staring out the window and saying little. {Q1:she/he} recoils at my touch, but again says nothing.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1260.desc.athletic:0 "Always having been the athletic sort, {Q1:she/he} taken to long walks around the {N1:FortifiedBuilding} - walking the battlements, checking the state of the gardens, even sometimes roaming well beyond the {N1:FortifiedBuilding} grounds. Instead of leaving it at that, {Q1:she/he} turned it into a time when {Q1:she/he} can connect with the servants and other commoners. {Q1:she/he} stops to meet each one, conversing over their progress and the state of things in {N2:Toponym}, and in turn they've rather come to love {Q1:her/him} for it. They apparently look forward to each of {Q1:her/his} outings, saving up the latest news just for {Q1:her/his} ears... much to {Q1:her/his} delight!\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1270.desc:0 "My {F1:wife/husband} sadness hangs over {N1:Toponym} like a miasma, a dark cloud that has been infecting the entire {N2:FortifiedBuilding}.\n\nThe servants move more slowly, creeping through the corridors with tentative steps. If one listens carefully, they can hear the sound of {C1}'s quiet sobbing coming from {C1:her/his} bedchambers. Some days {C1:she/he} seems fine, and others? It is as if no force on earth could drag {C1:her/him} from the despair in which {C1:she/he} mired.\n\nWhat can I do? If I try to talk to {C1:her/him} about it, {C1:she/he} becomes silent. I could yell at {C1:her/him}, challenge {C1:her/him}, beseech {C1:her/him} to at least get out of bed and #EMP try#!... but none of it seems to work.\n\nIt's not always this bad. I seem to recall a {F1:wife/husband} who smiled, once. Yet lately that seems like a distant memory indeed."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1290.desc.reason:0 "My {F1:wife/husband} continues to be angry at me. It's not without reason, I know. Still, the cold silences and the recriminating glares are difficult to take.\n\nI've tried speaking with {C1} on numerous occasions, to apologize or at least explain myself, but at such times I count myself lucky if all {C1:she/he} does is walk away. Usually we end such discussions in yet another argument, one that sends the {N1:FortifiedBuilding} servants fleeing.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_spouse.1310.desc.start:0 "My {F1:wife/husband} and I were recently out in the {N1:FortifiedBuilding} courtyard, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_E05
+# [TIER]: T2
+ lmf_army.1260.devoted.female:0 "a {N1:Clergy} from a {W1:HouseOfWorship} not far away.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_E05
+# [TIER]: T2
+ lmf_army.1260.devoted.male:0 "a {N1:Clergy} from a {W1:HouseOfWorship} not far away.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_E05
+# [TIER]: T2
+ lmf_birth.1006.monk:0 "It seems the young man took his vows and became a {N1:Clergy}... one of considerable learning and virtue, according to everything we've heard. A {N2:Clergy} man of no small accomplishment, despite his age. "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_E05
+# [TIER]: T2
+ lmf_birth.1006.nun:0 "It seems the young woman took her vows and became a {N1:Clergy}... one of considerable learning and virtue, according to everything we've heard. A {N2:Clergy} woman of no small accomplishment, despite her age. "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_C05
+# [TIER]: T0
+ lmf_scheme.1101.end:0 " Give me that and I shall consider whatever debt you owe me paid.""
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_C01
+# [TIER]: T2
+ lmf_spouse.101.desc.start.rulerrelative:0 "likely knew my new {F1:wife/husband} only as {N1:LMF_BloodRelationToMe} to the{X1} {N2:OfficeTitle} of {N3:Toponym}, if at all.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_C05
+# [TIER]: T2
+ lmf_spouse.1180.desc.start:0 ""{C1} should be allowed to take up training in proper swordsmanship," my wife informed me this evening. "She's already practically doing so, whether we like it or not."\n\nI was startled. "And what? You wish me to send {C1} to war? As a #EMP {N1:KnightCultureNoTooltipLowercase}#!?!""
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_C01
+# [TIER]: T2
+ lmf_spouse.1260.b:0 "Perhaps I #EMP could #! be more like {Q1:her/him}..."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_C01
+# [TIER]: T2
+ lmf_spouse.1260.desc.confider:0 "My {F1:wife/husband} loves to talk, you see. {C1:she/he}'ll talk with almost anyone about almost anything, and I'll spot {C1:her/him} laughing with some newfound friend almost every other day. At first I thought this was all just idle gossip, yet I soon noticed that {C1} was just as good at getting people to confide in #EMP {C1:her/him} #! as {C1:she/he} was in confiding in them. {C1:she/he} evidently learns a great deal about the goings-on in {N1:Toponym} this way and relays anything important to me. The makings of a spymaster, honestly, even though {C1:she/he} claims to do it simply because {C1:she/he} enjoys it.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_C01
+# [TIER]: T2
+ lmf_spouse.1280.desc.faltering_heart:0 "Even a short walk leaves {C1:her/him} winded, and I'll catch {C1:her/him} from time to time standing still with {C1:her/his} eyes closed and a hand placed on {C1:her/his} chest. "My heart keeps racing," {C1:she/he} explained after one of those occasions. "Sometimes it's all I can do even just to keep standing!" I tell {C1:her/him} that {C1:she/he} #EMP shouldn't #! keep standing, that {C1:she/he} should lie down, but {C1:she/he} waves away the concern.\n\n{C1} doesn't think the problem a large one, but I'm starting to wonder if the day will come when {C1:her/his} heart gives out completely. "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_C01
+# [TIER]: T2
+ lmf_spouse.1280.desc.fragile_bones:0 "Over the last year, {C1:she/he} had a frightening number of injuries: a broken hip after what appeared to be a minor fall, a broken ankle after a slip, a broken wrist after a fumble on the stairs which almost had {C1:her/him} falling to the very bottom. Each time is more alarming than the last, though {C1:she/he} waves away my concern. "It's just my aging bones," {C1:she/he} says dismissively. "What's the alternative? That I stay in bed and never emerge?"\n\nI can tell that {C1} is more terrified of {C1:her/his} situation than {C1:she/he} lets on, and I'm starting to wonder if the time will come when we #EMP do #! need to restrict {C1:her/his} movements for {C1:her/his} own good. "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_C01
+# [TIER]: T2
+ lmf_spouse.1280.desc.withering_mind:0 "{C1:she/he} been forgetting things... sometimes simple things, like where {C1:she/he} left something, or the name of a courtier. Sometimes, however, I'll see {C1:her/him} standing in a room, and it's clear from the fear on {C1:her/his} face that {C1:she/he} completely forgotten where {C1:she/he} is. I've even caught {C1:her/him} looking at me in a quiet panic, and I'm certain {C1:she/he} doesn't know who #EMP I #! am!\n\n{C1} has always recovered, however, but I'm starting to wonder if the day will come when {C1:she/he} doesn't. "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: CTRL_C05
+# [TIER]: T2
+ lmf_spouse.1310.desc.mid:0 " and {C1} turned to me suddenly and smiled.\n\n"{Q1:she/he} a good {F1:lass/lad}, isn't {Q1:she/he}? A fine {F2:daughter/son}."\n\nI had to smile. "That {Q1:she/he} is."\n\n"And we made {Q1:her/him}."\n\n"

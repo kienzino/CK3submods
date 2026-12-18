@@ -1,0 +1,35 @@
+{
+  "MA_peel_castle3": {
+    "en": "Peel Castle",
+    "it_corrupted": "Castello di Peel",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "gemini-code-1795640927223.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T22:09:21"
+  },
+  "building_type_MA_athenaion": {
+    "en": "Athenaion of Syracuse",
+    "it_corrupted": "Athenaion di Siracusa",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "gemini-code-1795640927223.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T22:09:21"
+  },
+  "building_type_MA_parigoritissa": {
+    "en": "Panagia of Parigoritissa",
+    "it_corrupted": "Panagia Parigoritissa",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "gemini-code-1795640927223.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T22:09:21"
+  }
+}

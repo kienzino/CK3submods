@@ -1,0 +1,193 @@
+﻿l_spanish:
+#Zunism
+zunism_religion:1 "Zunista"
+zunism_religion_adj:1 "Zunista" # di Zun
+zunism_religion_adherent:1 "Zunista" # Seguace di Zun
+zunism_religion_adherent_plural:1 "Zunisti" # (e), Seguaci di Zun
+zunism_religion_desc:0 "I seguaci di Zun venerano la divinità solare Zun, che in origine era una divinità Eftalita o Unna e il cui culto è ora sincretizzato con le tradizioni locali Indo-Iraniane."
+language_iranian_name:0 "Iraniana Occidentale"
+language_scythian_name:0 "Iraniana Orientale"
+kushitism_religion:1 "Kemetismo"
+kushitism_religion_adj:1 "Kemetico" # (a)
+kushitism_religion_adherent:1 "Kemita"
+kushitism_religion_adherent_plural:1 "Kemiti" # (e)
+mordvin:0 "Erzya"
+mordvin_prefix:0 "Erzya"
+mordvin_collective_noun:1 "Erzya"
+komi:0 "Komi"
+komi_prefix:0 "Komi"
+komi_collective_noun:1 "Komi"
+mandeaism_high_god_name:1 "La Prima Vita"
+mandeaism_high_god_name_possessive:1 "della Prima Vita"
+mandeaism_high_god_alternate:1 "di Hayyi Rabbi"
+mandeaism_high_god_alternate_possessive:1 "di Hayyi Rabbi"
+councillor_court_chaplain_finno_ugric_religion_duchy:0 "Tietäjä"
+councillor_court_chaplain_finno_ugric_religion_duchy_possessive:0 "di Tietäjä"
+balto_finnic_group:0 "Balto-Finnico & Sami" #
+finno_ugric_religion:1 "Balto-Finnico" # (a)
+finno_ugric_religion_adj:1 "Balto-Finnico" # (a)
+finno_ugric_religion_adherent:1 "Balto-Finnico" # (a)
+finno_ugric_religion_adherent_plural:1 "Balto-Finnici" # (che)
+finno_ugric_religion_desc:1 "I pagani Balto-Finnici, incentrati sulla natura, considerano gli uccelli come animali sacri, poiché si ritiene che abbiano partecipato alla creazione del nostro mondo."
+cn_veletia:1 "$cn_obotritia$" # Obotritia
+cn_veletia_adj:1 "$cn_obotritia_adj$" # Obotritiano(a)
+afridunism: "Faridunismo"
+afridunism_adj: "Faridunista" #
+afridunism_adherent: "Faridunista"
+afridunism_adherent_plural: "Faridunisti" # (e)
+east_bantu: "Sabaki"
+east_bantu_prefix: "Sabaki"
+east_bantu_collective_noun: "Sabaki"
+language_sabaki_name: "Bantu Nord Orientale"
+bactrian_heritage_loc: "Formata dalla Persianizzazione del Khorasan durante la tarda antichità"
+welayta:0 "Omotico" # (a)
+welayta_prefix:0 "Omoto"
+welayta_collective_noun:0 "Omotici" # (che)
+dynn_at-Timnahid:0 "al-Thumna" #
+tajik:0 "Khorasani"
+tajik_prefix:0 "Khorasani"
+tajik_collective_noun:1 "Khorasani" # (e)
+heritage_burman_name:0 "Irrawaddy"
+language_qiangic_name:1 "Qiangico" # (a)
+holy_site_purang_name:0 "Monte Kailash"
+russian:0 "Rus"
+russian_prefix:0 "Rus"
+russian_collective_noun:1 "Rus"
+manichean_religious_head_title:0 "Archegos"
+manichean_religious_head_title_name:0 "Chiesa" # la
+#viet:0 "Kinh" 
+#viet_collective_noun:0 "Kinh"
+#viet_prefix:0 "Kinh"
+papuan:0 "Kowiai"
+papuan_prefix:0 "Kowiai"
+papuan_collective_noun:0 "Kowiai"
+dayak:0 "Iban"
+dayak_collective_noun:0 "Ibani" # (e)
+dayak_prefix:0 "Iban"
+# Misc Soraya renamings for India
+bengali:0 "Gaudi"
+bengali_prefix:0 "Gaudi"
+bengali_collective_noun:0 "Gaudi" # (e)
+k_bihar:0 "Magadha"
+k_bihar_adj:0 "Magadhi" #
+k_bengal:0 "Gauda"
+k_bengal_adj:0 "Gaudi" #
+# Yazidi Rework
+yazidi_religion:0 "Iranica Occidentale"
+yazidi_religion_adj:0 "Iranico Occidentale" # (a), Iraniano(a)
+yazidi_religion_adherent:0 "Iraniano Occidentale" # (a)
+yazidi_religion_adherent_plural:0 "Iraniani Occidentali" # (e)
+yazidi_religion_desc:0 "Le montagne della Mesopotamia settentrionale e dell’Iran occidentale ospitano popolazioni di lingua Iraniana, in particolare i Curdi, che nel corso dei secoli hanno rafforzato le loro credenze preesistenti, sincretizzando idee provenienti da una moltitudine di tradizioni spirituali, tra cui lo Zoroastrismo, l’Islam e lo Gnosticismo."
+meshefaresism:0 "Yarsanismo"
+meshefares_adj:0 "Yarsani" #
+meshefaresism_adj:0 "Yarsani" #
+meshefares_adherent:0 "Yarsani"
+meshefaresism_adherent:0 "$meshefares_adherent$" # Yarsani
+meshefares_adherent_plural:0 "Yarsani"
+meshefaresism_adherent_plural:0 "$meshefares_adherent_plural$" # Yarsani
+meshefares_desc:0 "Il 'Gruppo degli Amici', noto anche come Ahl-e Haqq, o 'Popolo della Verità', crede che Dio si manifesti in una incarnazione primaria e sette secondarie in ogni epoca del mondo. Queste sette persone sono chiamate #Italic Haft Tan#!. L’incarnazione primaria dell’attuale quarta epoca è il Sultano Sahak."
+meshefaresism_desc:0 "$meshefares_desc$"
+meshefaresism_holy_text:0 "il Kalams" # $yarsani_religious_text$
+meshefaresism_holy_text_2:0 "nel Kalams" # Optional translation alt $yarsani_religious_text$
+meshefaresism_holy_text_3:0 "del Kalams" # Optional translation alt $yarsani_religious_text$
+kitebacilweism:0 "Mehrismo" # Dar = Tree # Kutayeism - Kutaye
+kitebacilweism_adj:0 "Mehrista" #
+kitebacilweism_adherent:0 "Mehrista"
+kitebacilweism_adherent_plural:0 "Mehristi" # (e)
+kitebacilweism_desc:0 "Le antiche credenze religiose degli Iraniani Nord-Occidentali sono correlate ma distinte dallo Zoroastrismo ortodosso, con il quale potrebbero aver coesistito durante il periodo di massimo splendore dei Sassanidi. La venerazione della natura è prominente e l’antica divinità Iraniana Mithra, o Mehr, svolge un ruolo cosmologico chiave come demiurgo e oggetto comune di culto - un ruolo che potrebbe aver ispirato il culto Romano di Mitra secoli prima."
+kitebacilweism_holy_text:0 "le antiche leggende" # $kurdish_pagan_religious_text$
+kitebacilweism_holy_text_2:0 "nelle antiche leggende" # Optional translation alt $kurdish_pagan_religious_text$
+kitebacilweism_holy_text_3:0 "delle antiche leggende" # Optional translation alt $kurdish_pagan_religious_text$
+yazidi_high_god_name:0 "[GetPlayer.Custom('RICE_yazidi_high_god')]"
+yazidi_high_god_name_2:0 "[GetPlayer.Custom('RICE_yazidi_high_god')]" # Optional translation alt
+yazidi_high_god_name_possessive:0 "di [GetPlayer.Custom('RICE_yazidi_high_god')]"
+yazidi_high_god_name_alternate:0 "[GetPlayer.Custom('RICE_yazidi_high_god_alternative')]"
+yazidi_high_god_name_alternate_possessive:0 "di [GetPlayer.Custom('RICE_yazidi_high_god_alternative')]"
+yazidi_creator_god_name:0 "[GetPlayer.Custom('RICE_yazidi_creator_god')]"
+yazidi_creator_god_name_possessive:0 "di [GetPlayer.Custom('RICE_yazidi_creator_god')]"
+yazidi_house_of_worship:0 "[GetPlayer.Custom('RICE_yazidi_house_of_worship_loc')]"
+yazidi_religious_symbol:0 "[GetPlayer.Custom('RICE_yazidi_religious_symbol_loc')]"
+yazidi_religious_text:0 "[GetPlayer.Custom('RICE_yazidi_religious_text_loc')]"
+yazidi_priest:0 "[GetPlayer.Custom('RICE_yazidi_priest_loc')]"
+yazidi_priest_plural:0 "[GetPlayer.Custom('RICE_yazidi_priest_plural_loc')]"
+yazidi_bishop:0 "[GetPlayer.Custom('RICE_yazidi_bishop_loc')]"
+yazidi_bishop_plural:0 "[GetPlayer.Custom('RICE_yazidi_bishop_plural_loc')]"
+yazidi_positive_afterlife:0 "[GetPlayer.Custom('RICE_yazidi_positive_afterlife_loc')]"
+yazidi_house_of_worship:0 "[GetPlayer.Custom('RICE_yazidi_house_of_worship_loc')]"
+buddhism_divine_realm:0 "una rinascita di buon auspicio" #
+buddhism_divine_realm_2:0 "nella rinascita di buon auspicio" # Optional translation alt $buddhism_divine_realm$
+buddhism_divine_realm_3:0 "della rinascita di buon auspicio" # Optional translation alt $buddhism_divine_realm$
+buddhism_negative_afterlife:0 "una rinascita infausta" #
+buddhism_negative_afterlife_2:0 "nella rinascita infausta" # Optional translation alt $buddhism_negative_afterlife$
+buddhism_negative_afterlife_3:0 "della rinascita infausta" # Optional translation alt $buddhism_negative_afterlife$
+# I don't think there's anything wrong with the original use of "Tibetan" in vanilla, but I prefer to change it to make it easier to distinguish when talking about Tibetan culture/heritage in-game vs the Bön faith
+bon_religion:1 "Bön"
+bon_religion_adj:1 "Bönpo" # (a)
+bon_religion_adherent:1 "Bönpo"
+bon_religion_adherent_plural:1 "Bönpi" # (e)
+# Some Slavic stuff integrated from EEE, courtesy of msl229
+# Slavic religion
+# general issue is that bishop/priest hierarchy of Christianity does not apply well to a highly varied group that was Slavic folk religion
+slavic_religious_head_title:1 "Grande Zhrets"
+# Volkhv were not necessarily priests - they were more so wise-men or laymen priests rather than more official zhrets
+#slavic_priest_male:1 "Volkhv"
+#slavic_priest_male_plural:1 "Volkhvi"
+#slavic_priest_female:1 "Vedunya"
+#slavic_priest_female_plural:1 "Veduny"
+# Zhrets had more so political power than Volkhv - and thus should fill both role of bishop and priest
+slavic_priest_male:1 "Zhrets"
+slavic_priest_male_plural:1 "Zhretsy"
+slavic_priest_female:1 "Zhritsa"
+slavic_priest_female_plural:1 "Zhritsi"
+# for sake of not being name repeats the "elder zhrets" has been placed as a bishop stand-in
+slavic_bishop_male:1 "Anziano Zhrets"
+slavic_bishop_male_plural:1 "Anziani Zhretsy"
+slavic_bishop_female:1 "Anziana Zhritsa"
+slavic_bishop_female_plural:1 "Anziane Zhritsi"
+# Rod might have been initially more important god but by IX century Perun seems to have been main chief deity
+slavic_high_god_name:1 "Perun"
+slavic_high_god_name_2:1 "$slavic_high_god_name$"
+slavic_high_god_name_possessive:1 "di Perun"
+# Svarog as an alternative - Belobog has a dubious historical presence
+slavic_high_god_name_alternate:1 "Svarog"
+slavic_high_god_name_alternate_possessive:1 "di Svarog"
+slavic_good_god_perun:1 "Perun"
+slavic_good_god_dazhbog:1 "Dazhbog"
+slavic_good_god_veles:1 "Veles"
+slavic_good_god_veles_possessive:1 "di Veles"
+# Chernobog is not real
+slavic_devil_name:1 "Veles"
+slavic_devil_name_possessive:1 "di Veles"
+# the myth of creation is kinda vague but Svarog makes more sence than Rod
+slavic_creator_god_name:1 "Svarog"
+slavic_creator_god_name_possessive:1 "di Svarog"
+# who the hell is Zhibog - was this meant to be Stribog?
+slavic_health_god_name:1 "Jarylo" # for Eastern and Southern Slavs
+slavic_health_god_name_possessive:1 "di Jarylo"
+# Mokosh is also known as Mother Nature - Devanna is moreso goddess of wilderness and hunt albeit her realtion tp Marzanna might imply more comlicated role
+slavic_fertility_god_name:1 "Mokosh"
+slavic_fertility_god_name_possessive:1 "di Mokosh"
+# Dazhbog and Stribog both seem to have been some form of "wealth" god
+slavic_wealth_god_name:1 "Dazhbog"
+slavic_wealth_god_name_possessive:1 "di Dazhbog"
+slavic_wealth_god_name_alternate:1 "Stribog"
+slavic_wealth_god_name_alternate_possessive:1 "di Stribog"
+slavic_household_god_name:1 "Domovoy" # Uboże would be Polish alternative
+slavic_household_god_name_possessive:1 "di Domovoy"
+# Sud is another name of Rod - while important god he was more so a family/parentage god
+slavic_fate_god_name:1 "Rozhanitsy" # Dola is also a fate goddess but more so a good fate goddess
+slavic_fate_god_name_possessive:1 "di Rozhanitsy"
+# Veles is quite famously god of knoweledge
+slavic_knowledge_god_name:1 "Veles"
+slavic_knowledge_god_name_possessive:1 "di Veles"
+# Chernobog is not real
+slavic_trickster_god_name:1 "Veles"
+slavic_trickster_god_name_possessive:1 "di Veles"
+# Jutrobog is a Lusatian god of dubious historical presence - Mokosh is most often correlated as goddess of night
+slavic_night_god_name:1 "Mokosh"
+slavic_night_god_name_possessive:1 "di Mokosh"
+# Kupala as water goddess is most probably a XVII century creation and most modern researchers negate her existence
+slavic_water_god_name:1 "Rusalki"
+slavic_water_god_name_possessive:1 "di Rusalki"
+# alt name for Vyraj
+slavic_positive_afterlife_2:1 "l’Iriy"

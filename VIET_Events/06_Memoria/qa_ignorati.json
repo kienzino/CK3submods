@@ -1,0 +1,4622 @@
+{
+  "VIETmisc.5058.desc::B04": {
+    "key": "VIETmisc.5058.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIET_dumpling_name') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_recipe_dumpling_name::B04": {
+    "key": "VIET_recipe_dumpling_name",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIET_dumpling_name') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_recipe_dumpling_desc::B04": {
+    "key": "VIET_recipe_dumpling_desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIET_dumpling_name') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_recipe_fruit_preserve_desc::B04": {
+    "key": "VIET_recipe_fruit_preserve_desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIET_random_fruit') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2081.desc.conclusion::B04": {
+    "key": "VIETmisc.2081.desc.conclusion",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIET_snow_sculpture_reaction') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2086.desc.sinosphere::B04": {
+    "key": "VIETmisc.2086.desc.sinosphere",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIET_random_chinese_classic') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1037.desc::B04": {
+    "key": "VIETmisc.1037.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIETGrandparent') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1038.desc::B04": {
+    "key": "VIETmisc.1038.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIETGrandparent') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1039.desc::B04": {
+    "key": "VIETmisc.1039.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIETGrandparent') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1040.desc::B04": {
+    "key": "VIETmisc.1040.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIETGrandparent') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1041.desc::B04": {
+    "key": "VIETmisc.1041.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIETGrandparent') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1042.desc::B04": {
+    "key": "VIETmisc.1042.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIETGrandparent') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1043.desc::B04": {
+    "key": "VIETmisc.1043.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIETGrandparent') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1043.a::B04": {
+    "key": "VIETmisc.1043.a",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIETGrandparent') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1044.desc::B04": {
+    "key": "VIETmisc.1044.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIETGrandparent') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0329.desc::B04": {
+    "key": "VIETmisc.0329.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIET_old_cactus_name') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0390.desc.chinese::B04": {
+    "key": "VIETmisc.0390.desc.chinese",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIET_random_chinese_classic') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0396.desc::B04": {
+    "key": "VIETmisc.0396.desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIET_random_chinese_classic') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_learning_about_old_world_cactus_desc::B04": {
+    "key": "VIET_learning_about_old_world_cactus_desc",
+    "code": "B04",
+    "reason": "FP: Customizable Localization Custom('VIET_old_cactus_name') definita in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_opinion_awkward::S02": {
+    "key": "VIET_opinion_awkward",
+    "code": "S02",
+    "reason": "FP: variante contestuale intenzionale in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3000.a::S02": {
+    "key": "VIETmisc.3000.a",
+    "code": "S02",
+    "reason": "FP: variante contestuale intenzionale in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_snow_sculpture_30::S02": {
+    "key": "VIET_snow_sculpture_30",
+    "code": "S02",
+    "reason": "FP: variante contestuale intenzionale in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_destroyed_shadowbanish_wine::S02": {
+    "key": "VIET_destroyed_shadowbanish_wine",
+    "code": "S02",
+    "reason": "FP: variante contestuale intenzionale in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "d_VIET_elsewhere_adj::S02": {
+    "key": "d_VIET_elsewhere_adj",
+    "code": "S02",
+    "reason": "FP: variante contestuale intenzionale in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1076.t::S02": {
+    "key": "VIETold.1076.t",
+    "code": "S02",
+    "reason": "FP: variante contestuale intenzionale in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_famous_bard::S02": {
+    "key": "VIET_famous_bard",
+    "code": "S02",
+    "reason": "FP: variante contestuale intenzionale in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_opinion_lecture_coturnism_good::S02": {
+    "key": "VIET_opinion_lecture_coturnism_good",
+    "code": "S02",
+    "reason": "FP: variante contestuale intenzionale in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_opinion_tease_handwriting_good::S02": {
+    "key": "VIET_opinion_tease_handwriting_good",
+    "code": "S02",
+    "reason": "FP: variante contestuale intenzionale in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmonogatari.0010.t::S02": {
+    "key": "VIETmonogatari.0010.t",
+    "code": "S02",
+    "reason": "FP: variante contestuale intenzionale in VIET_Events",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0345.desc::S07": {
+    "key": "VIETmisc.0345.desc",
+    "code": "S07",
+    "reason": "FP: traduzione valida (attendiamo=wait / attendenti=servitori al seguito)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0381.desc::S07": {
+    "key": "VIETmisc.0381.desc",
+    "code": "S07",
+    "reason": "FP: traduzione valida (attendiamo=wait / attendenti=servitori al seguito)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_suspicious_of_envoys_attendants_desc::S07": {
+    "key": "VIET_suspicious_of_envoys_attendants_desc",
+    "code": "S07",
+    "reason": "FP: traduzione valida (attendiamo=wait / attendenti=servitori al seguito)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_generous_towards_envoys_attendants_desc::S07": {
+    "key": "VIET_generous_towards_envoys_attendants_desc",
+    "code": "S07",
+    "reason": "FP: traduzione valida (attendiamo=wait / attendenti=servitori al seguito)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2227.desc::S08": {
+    "key": "VIETold.2227.desc",
+    "code": "S08",
+    "reason": "FP: senza meta (sostantivo, non metà)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0149.t::S04": {
+    "key": "VIETmisc.0149.t",
+    "code": "S04",
+    "reason": "FP: plurale legittimo (rivolto alle guardie in 0149.desc)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1050.desc::S04": {
+    "key": "VIETmisc.1050.desc",
+    "code": "S04",
+    "reason": "FP: voi plurale/cortese ancella verso signori + tu tra fratelli",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0418.info::S05": {
+    "key": "VIETmisc.0418.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2201.desc::S05": {
+    "key": "VIETold.2201.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "setting_VIET_conversion_universe_events_desc::S05": {
+    "key": "setting_VIET_conversion_universe_events_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bought_traveling_merchant_lokma_desc::S05": {
+    "key": "VIET_bought_traveling_merchant_lokma_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0325.info::S05": {
+    "key": "VIETmisc.0325.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "LIAOZHAI_ZHIYI_GLOSS::S05": {
+    "key": "LIAOZHAI_ZHIYI_GLOSS",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bought_traveling_merchant_qatayef_desc::S05": {
+    "key": "VIET_bought_traveling_merchant_qatayef_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0405.info::S05": {
+    "key": "VIETmisc.0405.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "FOX_SPIRIT_GLOSS::S05": {
+    "key": "FOX_SPIRIT_GLOSS",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bought_traveling_merchant_halwa_desc::S05": {
+    "key": "VIET_bought_traveling_merchant_halwa_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0413.info::S05": {
+    "key": "VIETmisc.0413.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2169.info::S05": {
+    "key": "VIETold.2169.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2193.desc::S05": {
+    "key": "VIETold.2193.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_traveling_baklava_merchant_context_tooltip::S05": {
+    "key": "VIET_decision_traveling_baklava_merchant_context_tooltip",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bought_traveling_merchant_kanafeh_desc::S05": {
+    "key": "VIET_bought_traveling_merchant_kanafeh_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0022.desc.norse::S05": {
+    "key": "VIETmisc.0022.desc.norse",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2207.desc::S05": {
+    "key": "VIETold.2207.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2207.info::S05": {
+    "key": "VIETold.2207.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_dhana_jiru_desc::S05": {
+    "key": "VIET_dhana_jiru_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3075.info::S05": {
+    "key": "VIETmisc.3075.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0417.a::S05": {
+    "key": "VIETmisc.0417.a",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "ONEIROKRITIKA_GLOSS::S05": {
+    "key": "ONEIROKRITIKA_GLOSS",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_strawberry_garden_context_tooltip::S05": {
+    "key": "VIET_decision_strawberry_garden_context_tooltip",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0402.info::S05": {
+    "key": "VIETmisc.0402.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7059.info::S05": {
+    "key": "VIETmisc.7059.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_guanz_food::S05": {
+    "key": "VIET_guanz_food",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_guanz_food_desc::S05": {
+    "key": "VIET_guanz_food_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.0017.desc::S05": {
+    "key": "VIETold.0017.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0207.desc::S05": {
+    "key": "VIETmisc.0207.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0207.info::S05": {
+    "key": "VIETmisc.0207.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_sangak_eater::S05": {
+    "key": "VIET_sangak_eater",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1096.t::S05": {
+    "key": "VIETold.1096.t",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1096.desc::S05": {
+    "key": "VIETold.1096.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1096.info::S05": {
+    "key": "VIETold.1096.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1084.info::S05": {
+    "key": "VIETmisc.1084.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1038.desc::S05": {
+    "key": "VIETold.1038.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1038.info::S05": {
+    "key": "VIETold.1038.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_opinion_didnt_believe_me_myling::S05": {
+    "key": "VIET_opinion_didnt_believe_me_myling",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_opinion_believes_me_myling::S05": {
+    "key": "VIET_opinion_believes_me_myling",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "BETTING_ON_BOOKS_GLOSS::S05": {
+    "key": "BETTING_ON_BOOKS_GLOSS",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "LI_QINGZHAO_GLOSS::S05": {
+    "key": "LI_QINGZHAO_GLOSS",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_li_qingzhao_poems_youth::S05": {
+    "key": "VIET_li_qingzhao_poems_youth",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_li_qingzhao_poems_old_age::S05": {
+    "key": "VIET_li_qingzhao_poems_old_age",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3028.desc::S05": {
+    "key": "VIETmisc.3028.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3028.info::S05": {
+    "key": "VIETmisc.3028.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_feathered_locusts_desc::S05": {
+    "key": "VIET_feathered_locusts_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "GAROS_GLOSS::S05": {
+    "key": "GAROS_GLOSS",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.0013.info::S05": {
+    "key": "VIETold.0013.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7064.t::S05": {
+    "key": "VIETmisc.7064.t",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7064.desc::S05": {
+    "key": "VIETmisc.7064.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_recipe_hummus_desc::S05": {
+    "key": "VIET_recipe_hummus_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7025.info::S05": {
+    "key": "VIETmisc.7025.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0330.desc::S05": {
+    "key": "VIETmisc.0330.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0330.a::S05": {
+    "key": "VIETmisc.0330.a",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0330.info::S05": {
+    "key": "VIETmisc.0330.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_benevolent_jinn_encounter::S05": {
+    "key": "VIET_benevolent_jinn_encounter",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_benevolent_jinn_encounter_desc::S05": {
+    "key": "VIET_benevolent_jinn_encounter_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5063.desc::S05": {
+    "key": "VIETmisc.5063.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5063.c::S05": {
+    "key": "VIETmisc.5063.c",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5063.info::S05": {
+    "key": "VIETmisc.5063.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_recipe_tofu_name::S05": {
+    "key": "VIET_recipe_tofu_name",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_recipe_tofu_desc::S05": {
+    "key": "VIET_recipe_tofu_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "BUDDHIST_CUISINE_GLOSS::S05": {
+    "key": "BUDDHIST_CUISINE_GLOSS",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_broccoli_food::S05": {
+    "key": "VIET_broccoli_food",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_opinion_also_hates_broccoli::S05": {
+    "key": "VIET_opinion_also_hates_broccoli",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_opinion_doesnt_hate_broccoli::S05": {
+    "key": "VIET_opinion_doesnt_hate_broccoli",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2171.t::S05": {
+    "key": "VIETold.2171.t",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2171.c::S05": {
+    "key": "VIETold.2171.c",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2172.t::S05": {
+    "key": "VIETold.2172.t",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2172.desc::S05": {
+    "key": "VIETold.2172.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2172.a::S05": {
+    "key": "VIETold.2172.a",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2172.c::S05": {
+    "key": "VIETold.2172.c",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2173.desc::S05": {
+    "key": "VIETold.2173.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2173.a::S05": {
+    "key": "VIETold.2173.a",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_opinion_miswak_advice_good::S05": {
+    "key": "VIET_opinion_miswak_advice_good",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_opinion_miswak_advice_bad::S05": {
+    "key": "VIET_opinion_miswak_advice_bad",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_using_miswak_more::S05": {
+    "key": "VIET_using_miswak_more",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_using_miswak_more_usage_desc::S05": {
+    "key": "VIET_using_miswak_more_usage_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1044.desc::S05": {
+    "key": "VIETold.1044.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1044.info::S05": {
+    "key": "VIETold.1044.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1044.toast.a::S05": {
+    "key": "VIETold.1044.toast.a",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1044.toast.b::S05": {
+    "key": "VIETold.1044.toast.b",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1045.t::S05": {
+    "key": "VIETold.1045.t",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1045.info::S05": {
+    "key": "VIETold.1045.info",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5042.desc::S05": {
+    "key": "VIETmisc.5042.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_baklava_test_name::S05": {
+    "key": "VIET_baklava_test_name",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_baklava_test_desc::S05": {
+    "key": "VIET_baklava_test_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_recipe_baklava_name::S05": {
+    "key": "VIET_recipe_baklava_name",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_recipe_baklava_desc::S05": {
+    "key": "VIET_recipe_baklava_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_traveling_baklava_merchant_desc::S05": {
+    "key": "VIET_decision_traveling_baklava_merchant_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0003.t::S05": {
+    "key": "VIETmisc.0003.t",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0003.desc::S05": {
+    "key": "VIETmisc.0003.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0079.desc::S05": {
+    "key": "VIETmisc.0079.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0079.a::S05": {
+    "key": "VIETmisc.0079.a",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0079.c::S05": {
+    "key": "VIETmisc.0079.c",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0079.d::S05": {
+    "key": "VIETmisc.0079.d",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0079.e::S05": {
+    "key": "VIETmisc.0079.e",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0080.t::S05": {
+    "key": "VIETmisc.0080.t",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0080.desc::S05": {
+    "key": "VIETmisc.0080.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0081.desc::S05": {
+    "key": "VIETmisc.0081.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0082.desc::S05": {
+    "key": "VIETmisc.0082.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0082.d::S05": {
+    "key": "VIETmisc.0082.d",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0258.desc::S05": {
+    "key": "VIETmisc.0258.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETtest.0008.a::S05": {
+    "key": "VIETtest.0008.a",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bought_baklava_normal::S05": {
+    "key": "VIET_bought_baklava_normal",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bought_baklava_sweet_cheese::S05": {
+    "key": "VIET_bought_baklava_sweet_cheese",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bought_baklava_spices::S05": {
+    "key": "VIET_bought_baklava_spices",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_baklava_fanatic::S05": {
+    "key": "VIET_baklava_fanatic",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_baklava_fanatic_desc::S05": {
+    "key": "VIET_baklava_fanatic_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_baklava_envoy_gifts::S05": {
+    "key": "VIET_baklava_envoy_gifts",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_baklava_guests_banquets::S05": {
+    "key": "VIET_baklava_guests_banquets",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_baklava_donate_to_poor::S05": {
+    "key": "VIET_baklava_donate_to_poor",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_baklava_keep_for_self::S05": {
+    "key": "VIET_baklava_keep_for_self",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_ate_bad_baklava::S05": {
+    "key": "VIET_ate_bad_baklava",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bought_traveling_merchant_baklava_desc::S05": {
+    "key": "VIET_bought_traveling_merchant_baklava_desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_baklava_nightmare::S05": {
+    "key": "VIET_baklava_nightmare",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.0018.desc::S05": {
+    "key": "VIETold.0018.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2160.desc::S05": {
+    "key": "VIETold.2160.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmonogatari.0202.desc::S05": {
+    "key": "VIETmonogatari.0202.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmonogatari.0302.desc::S05": {
+    "key": "VIETmonogatari.0302.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmonogatari.0302.a::S05": {
+    "key": "VIETmonogatari.0302.a",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7065.desc::S05": {
+    "key": "VIETmisc.7065.desc",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7065.a::S05": {
+    "key": "VIETmisc.7065.a",
+    "code": "S05",
+    "reason": "FP: prestito storico/gastronomico, termine scientifico o verbo italiano (impose)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1022.desc::S06": {
+    "key": "VIETold.1022.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7024.desc::S06": {
+    "key": "VIETmisc.7024.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0085.b::S06": {
+    "key": "VIETmisc.0085.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0060.desc::S06": {
+    "key": "VIETmisc.0060.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2245.desc::S06": {
+    "key": "VIETold.2245.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3070.desc::S06": {
+    "key": "VIETmisc.3070.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5003.info::S06": {
+    "key": "VIETmisc.5003.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0075.desc::S06": {
+    "key": "VIETmisc.0075.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2217.desc::S06": {
+    "key": "VIETold.2217.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5030.desc::S06": {
+    "key": "VIETmisc.5030.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2036.desc::S06": {
+    "key": "VIETold.2036.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_abacus_desc::S06": {
+    "key": "VIET_abacus_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7056.desc::S06": {
+    "key": "VIETmisc.7056.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0343.desc::S06": {
+    "key": "VIETmisc.0343.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "activity_VIET_ancient_stone_monument_examination_desc::S06": {
+    "key": "activity_VIET_ancient_stone_monument_examination_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2229.desc::S06": {
+    "key": "VIETold.2229.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0120.desc::S06": {
+    "key": "VIETmisc.0120.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2234.desc::S06": {
+    "key": "VIETold.2234.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2190.desc::S06": {
+    "key": "VIETold.2190.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_snow_sculpture_09::S06": {
+    "key": "VIET_snow_sculpture_09",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3007.desc::S06": {
+    "key": "VIETmisc.3007.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0192.desc::S06": {
+    "key": "VIETmisc.0192.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2029.desc::S06": {
+    "key": "VIETold.2029.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2240.desc::S06": {
+    "key": "VIETold.2240.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0190.desc::S06": {
+    "key": "VIETmisc.0190.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0173.desc::S06": {
+    "key": "VIETmisc.0173.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3039.desc::S06": {
+    "key": "VIETmisc.3039.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_investigate_a_ghost_town_context_tooltip::S06": {
+    "key": "VIET_decision_investigate_a_ghost_town_context_tooltip",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3060.desc::S06": {
+    "key": "VIETmisc.3060.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2197.desc::S06": {
+    "key": "VIETold.2197.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7052.desc::S06": {
+    "key": "VIETmisc.7052.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2138.info::S06": {
+    "key": "VIETold.2138.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2157.desc::S06": {
+    "key": "VIETold.2157.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0361.info::S06": {
+    "key": "VIETmisc.0361.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2233.desc::S06": {
+    "key": "VIETold.2233.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5013.desc::S06": {
+    "key": "VIETmisc.5013.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3048.desc::S06": {
+    "key": "VIETmisc.3048.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_dead_bird_live_bird_desc::S06": {
+    "key": "VIET_dead_bird_live_bird_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0382.desc::S06": {
+    "key": "VIETmisc.0382.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1039.info::S06": {
+    "key": "VIETold.1039.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2171.b::S06": {
+    "key": "VIETold.2171.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3071.info::S06": {
+    "key": "VIETmisc.3071.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0407.info::S06": {
+    "key": "VIETmisc.0407.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7025.info::S06": {
+    "key": "VIETmisc.7025.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0421.desc::S06": {
+    "key": "VIETmisc.0421.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1079.desc::S06": {
+    "key": "VIETmisc.1079.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_anvil_dream_ladys_stone_desc::S06": {
+    "key": "VIET_anvil_dream_ladys_stone_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5026.desc::S06": {
+    "key": "VIETmisc.5026.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2138.desc::S06": {
+    "key": "VIETold.2138.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0111.desc::S06": {
+    "key": "VIETmisc.0111.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_drink_shadowbanish_wine_effect_tooltip::S06": {
+    "key": "VIET_decision_drink_shadowbanish_wine_effect_tooltip",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0362.desc::S06": {
+    "key": "VIETmisc.0362.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2016.desc::S06": {
+    "key": "VIETmisc.2016.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0207.info::S06": {
+    "key": "VIETmisc.0207.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0329.info::S06": {
+    "key": "VIETmisc.0329.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7051.desc::S06": {
+    "key": "VIETmisc.7051.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5031.desc::S06": {
+    "key": "VIETmisc.5031.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0091.desc::S06": {
+    "key": "VIETmisc.0091.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1026.desc::S06": {
+    "key": "VIETmisc.1026.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1023.desc::S06": {
+    "key": "VIETmisc.1023.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0224.info::S06": {
+    "key": "VIETmisc.0224.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0123.info::S06": {
+    "key": "VIETmisc.0123.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7061.b::S06": {
+    "key": "VIETmisc.7061.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5006.desc::S06": {
+    "key": "VIETmisc.5006.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0220.info::S06": {
+    "key": "VIETmisc.0220.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2003.a::S06": {
+    "key": "VIETmisc.2003.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0121.desc::S06": {
+    "key": "VIETmisc.0121.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0344.info::S06": {
+    "key": "VIETmisc.0344.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2021.desc::S06": {
+    "key": "VIETold.2021.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.6017.b::S06": {
+    "key": "VIETmisc.6017.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0014.desc::S06": {
+    "key": "VIETmisc.0014.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_algol_modifier_desc::S06": {
+    "key": "VIET_algol_modifier_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_enjoying_garos_desc::S06": {
+    "key": "VIET_enjoying_garos_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1086.desc::S06": {
+    "key": "VIETold.1086.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0252.desc::S06": {
+    "key": "VIETmisc.0252.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2071.desc::S06": {
+    "key": "VIETmisc.2071.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0315.desc::S06": {
+    "key": "VIETmisc.0315.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5029.desc::S06": {
+    "key": "VIETmisc.5029.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2088.e.info::S06": {
+    "key": "VIETold.2088.e.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3064.info::S06": {
+    "key": "VIETmisc.3064.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1073.desc::S06": {
+    "key": "VIETold.1073.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2055.desc::S06": {
+    "key": "VIETmisc.2055.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "game_concept_qi_ma_the_liar_desc::S06": {
+    "key": "game_concept_qi_ma_the_liar_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2128.desc::S06": {
+    "key": "VIETold.2128.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5051.desc::S06": {
+    "key": "VIETmisc.5051.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5010.desc::S06": {
+    "key": "VIETmisc.5010.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_trinket_cave_shrine_desc::S06": {
+    "key": "VIET_trinket_cave_shrine_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0360.desc::S06": {
+    "key": "VIETmisc.0360.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3053.info::S06": {
+    "key": "VIETmisc.3053.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2052.desc::S06": {
+    "key": "VIETold.2052.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0118.d.info::S06": {
+    "key": "VIETmisc.0118.d.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0106.desc::S06": {
+    "key": "VIETmisc.0106.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0301.desc::S06": {
+    "key": "VIETmisc.0301.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0144.desc::S06": {
+    "key": "VIETmisc.0144.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0325.info::S06": {
+    "key": "VIETmisc.0325.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2065.c::S06": {
+    "key": "VIETold.2065.c",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0306.desc::S06": {
+    "key": "VIETmisc.0306.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0099.desc::S06": {
+    "key": "VIETmisc.0099.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0351.desc::S06": {
+    "key": "VIETmisc.0351.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0053.d::S06": {
+    "key": "VIETmisc.0053.d",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_reliable_lockpick_desc::S06": {
+    "key": "VIET_reliable_lockpick_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0023.desc.norse::S06": {
+    "key": "VIETmisc.0023.desc.norse",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0082.d::S06": {
+    "key": "VIETmisc.0082.d",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2167.desc::S06": {
+    "key": "VIETold.2167.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0325.desc::S06": {
+    "key": "VIETmisc.0325.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.4007.desc::S06": {
+    "key": "VIETmisc.4007.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0319.info::S06": {
+    "key": "VIETmisc.0319.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_studying_incorruptible_officials::S06": {
+    "key": "VIET_studying_incorruptible_officials",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0053.c::S06": {
+    "key": "VIETmisc.0053.c",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3030.desc::S06": {
+    "key": "VIETmisc.3030.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0397.desc::S06": {
+    "key": "VIETmisc.0397.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "FALCATORS_GLOSS::S06": {
+    "key": "FALCATORS_GLOSS",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0213.info::S06": {
+    "key": "VIETmisc.0213.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0317.info::S06": {
+    "key": "VIETmisc.0317.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7055.desc::S06": {
+    "key": "VIETmisc.7055.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0079.desc::S06": {
+    "key": "VIETmisc.0079.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bought_traveling_merchant_kanafeh_desc::S06": {
+    "key": "VIET_bought_traveling_merchant_kanafeh_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5059.info::S06": {
+    "key": "VIETmisc.5059.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_lake_rumare_dream_forest_desc::S06": {
+    "key": "VIET_lake_rumare_dream_forest_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1008.a::S06": {
+    "key": "VIETmisc.1008.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0403.info::S06": {
+    "key": "VIETmisc.0403.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5057.desc::S06": {
+    "key": "VIETmisc.5057.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_fire_striker_desc::S06": {
+    "key": "VIET_fire_striker_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_employ_renowned_blacksmiths_desc::S06": {
+    "key": "VIET_decision_employ_renowned_blacksmiths_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2016.desc::S06": {
+    "key": "VIETold.2016.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1097.desc::S06": {
+    "key": "VIETold.1097.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5048.desc::S06": {
+    "key": "VIETmisc.5048.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7019.desc::S06": {
+    "key": "VIETmisc.7019.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0168.desc::S06": {
+    "key": "VIETmisc.0168.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_traveling_five_spice_merchant_context_tooltip::S06": {
+    "key": "VIET_decision_traveling_five_spice_merchant_context_tooltip",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3055.info::S06": {
+    "key": "VIETmisc.3055.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3069.desc::S06": {
+    "key": "VIETmisc.3069.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0315.info::S06": {
+    "key": "VIETmisc.0315.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0332.desc::S06": {
+    "key": "VIETmisc.0332.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0216.desc::S06": {
+    "key": "VIETmisc.0216.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0332.info::S06": {
+    "key": "VIETmisc.0332.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1090.desc::S06": {
+    "key": "VIETold.1090.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_goji_berry::S06": {
+    "key": "VIET_goji_berry",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5051.info::S06": {
+    "key": "VIETmisc.5051.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0011.desc::S06": {
+    "key": "VIETmisc.0011.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2092.desc::S06": {
+    "key": "VIETold.2092.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7033.desc::S06": {
+    "key": "VIETmisc.7033.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_recipe_hummus_desc::S06": {
+    "key": "VIET_recipe_hummus_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0376.info::S06": {
+    "key": "VIETmisc.0376.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1031.desc::S06": {
+    "key": "VIETold.1031.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1027.desc::S06": {
+    "key": "VIETmisc.1027.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0028.a::S06": {
+    "key": "VIETmisc.0028.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0394.desc::S06": {
+    "key": "VIETmisc.0394.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_supernova_1066_record_desc::S06": {
+    "key": "VIET_supernova_1066_record_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0235.a::S06": {
+    "key": "VIETmisc.0235.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "HENNA_GLOSS::S06": {
+    "key": "HENNA_GLOSS",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0318.desc::S06": {
+    "key": "VIETmisc.0318.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2088.c.info::S06": {
+    "key": "VIETold.2088.c.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0348.desc::S06": {
+    "key": "VIETmisc.0348.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0357.desc::S06": {
+    "key": "VIETmisc.0357.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_mysterious_rose_gift_desc::S06": {
+    "key": "VIET_mysterious_rose_gift_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0321.desc::S06": {
+    "key": "VIETmisc.0321.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0310.desc::S06": {
+    "key": "VIETmisc.0310.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_generous_towards_envoys_attendants_desc::S06": {
+    "key": "VIET_generous_towards_envoys_attendants_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2077.desc::S06": {
+    "key": "VIETold.2077.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0208.info::S06": {
+    "key": "VIETmisc.0208.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5023.desc::S06": {
+    "key": "VIETmisc.5023.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0354.info::S06": {
+    "key": "VIETmisc.0354.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0231.info::S06": {
+    "key": "VIETmisc.0231.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2020.b::S06": {
+    "key": "VIETmisc.2020.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_raspberry::S06": {
+    "key": "VIET_raspberry",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7057.desc::S06": {
+    "key": "VIETmisc.7057.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0425.desc::S06": {
+    "key": "VIETmisc.0425.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0349.desc::S06": {
+    "key": "VIETmisc.0349.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3056.b::S06": {
+    "key": "VIETmisc.3056.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0372.desc::S06": {
+    "key": "VIETmisc.0372.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0256.b::S06": {
+    "key": "VIETmisc.0256.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_crows_following_desc::S06": {
+    "key": "VIET_crows_following_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2074.info::S06": {
+    "key": "VIETmisc.2074.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2007.desc::S06": {
+    "key": "VIETmisc.2007.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0177.desc::S06": {
+    "key": "VIETmisc.0177.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0145.c::S06": {
+    "key": "VIETmisc.0145.c",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0039.e.norse::S06": {
+    "key": "VIETmisc.0039.e.norse",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_self_hating_woman::S06": {
+    "key": "VIET_self_hating_woman",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "OX_HEAD_AND_HORSE_FACE_GLOSS::S06": {
+    "key": "OX_HEAD_AND_HORSE_FACE_GLOSS",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0084.c::S06": {
+    "key": "VIETmisc.0084.c",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0260.info::S06": {
+    "key": "VIETmisc.0260.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "GAROS_GLOSS::S06": {
+    "key": "GAROS_GLOSS",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2201.desc::S06": {
+    "key": "VIETold.2201.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0323.desc::S06": {
+    "key": "VIETmisc.0323.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2141.desc::S06": {
+    "key": "VIETold.2141.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0198.desc::S06": {
+    "key": "VIETmisc.0198.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.6020.info::S06": {
+    "key": "VIETmisc.6020.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1044.a::S06": {
+    "key": "VIETold.1044.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3002.desc::S06": {
+    "key": "VIETmisc.3002.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_destroyed_shadowbanish_wine_desc::S06": {
+    "key": "VIET_destroyed_shadowbanish_wine_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3076.desc::S06": {
+    "key": "VIETmisc.3076.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3052.info::S06": {
+    "key": "VIETmisc.3052.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0378.desc::S06": {
+    "key": "VIETmisc.0378.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7042.desc::S06": {
+    "key": "VIETmisc.7042.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2248.desc::S06": {
+    "key": "VIETold.2248.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0057.desc::S06": {
+    "key": "VIETmisc.0057.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0309.desc::S06": {
+    "key": "VIETmisc.0309.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2182.desc::S06": {
+    "key": "VIETold.2182.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0027.desc.norse::S06": {
+    "key": "VIETmisc.0027.desc.norse",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2008.desc::S06": {
+    "key": "VIETmisc.2008.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2052.desc::S06": {
+    "key": "VIETmisc.2052.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2077.info.bird_11::S06": {
+    "key": "VIETmisc.2077.info.bird_11",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0133.desc::S06": {
+    "key": "VIETmisc.0133.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2020.b::S06": {
+    "key": "VIETold.2020.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1080.desc::S06": {
+    "key": "VIETold.1080.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0389.desc::S06": {
+    "key": "VIETmisc.0389.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3029.desc::S06": {
+    "key": "VIETmisc.3029.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5063.desc::S06": {
+    "key": "VIETmisc.5063.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0317.desc::S06": {
+    "key": "VIETmisc.0317.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2010.desc::S06": {
+    "key": "VIETold.2010.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0405.desc::S06": {
+    "key": "VIETmisc.0405.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0214.info::S06": {
+    "key": "VIETmisc.0214.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_opinion_tease_handwriting_good::S06": {
+    "key": "VIET_opinion_tease_handwriting_good",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "setting_VIET_historical_context_off_desc::S06": {
+    "key": "setting_VIET_historical_context_off_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2067.desc.b::S06": {
+    "key": "VIETold.2067.desc.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3078.desc::S06": {
+    "key": "VIETmisc.3078.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7043.desc::S06": {
+    "key": "VIETmisc.7043.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3003.desc::S06": {
+    "key": "VIETmisc.3003.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5049.t::S06": {
+    "key": "VIETmisc.5049.t",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0047.desc::S06": {
+    "key": "VIETmisc.0047.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1029.desc::S06": {
+    "key": "VIETmisc.1029.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0116.desc::S06": {
+    "key": "VIETmisc.0116.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0241.a::S06": {
+    "key": "VIETmisc.0241.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0235.t::S06": {
+    "key": "VIETmisc.0235.t",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1084.a::S06": {
+    "key": "VIETmisc.1084.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3076.info::S06": {
+    "key": "VIETmisc.3076.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2152.info::S06": {
+    "key": "VIETold.2152.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_redcurrant::S06": {
+    "key": "VIET_redcurrant",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0404.desc::S06": {
+    "key": "VIETmisc.0404.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmonogatari.0001.a::S06": {
+    "key": "VIETmonogatari.0001.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0134.desc::S06": {
+    "key": "VIETmisc.0134.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0017.a::S06": {
+    "key": "VIETmisc.0017.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_interesting_talk_with_stranger_desc::S06": {
+    "key": "VIET_interesting_talk_with_stranger_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7035.desc::S06": {
+    "key": "VIETmisc.7035.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0330.desc::S06": {
+    "key": "VIETmisc.0330.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.6022.info::S06": {
+    "key": "VIETmisc.6022.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0232.desc::S06": {
+    "key": "VIETmisc.0232.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1081.desc::S06": {
+    "key": "VIETold.1081.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_leather_knapsack_desc::S06": {
+    "key": "VIET_leather_knapsack_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0388.desc::S06": {
+    "key": "VIETmisc.0388.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1023.a::S06": {
+    "key": "VIETold.1023.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0395.desc::S06": {
+    "key": "VIETmisc.0395.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2123.b::S06": {
+    "key": "VIETold.2123.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2096.desc::S06": {
+    "key": "VIETold.2096.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2164.desc::S06": {
+    "key": "VIETold.2164.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3006.desc::S06": {
+    "key": "VIETmisc.3006.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0188.desc::S06": {
+    "key": "VIETmisc.0188.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0346.info::S06": {
+    "key": "VIETmisc.0346.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3073.info::S06": {
+    "key": "VIETmisc.3073.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0348.info::S06": {
+    "key": "VIETmisc.0348.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0408.a::S06": {
+    "key": "VIETmisc.0408.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0018.desc::S06": {
+    "key": "VIETmisc.0018.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0414.desc::S06": {
+    "key": "VIETmisc.0414.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0366.a::S06": {
+    "key": "VIETmisc.0366.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0347.desc::S06": {
+    "key": "VIETmisc.0347.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3071.desc::S06": {
+    "key": "VIETmisc.3071.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0401.info::S06": {
+    "key": "VIETmisc.0401.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0225.desc::S06": {
+    "key": "VIETmisc.0225.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_destroy_shadowbanish_wine_context_tooltip::S06": {
+    "key": "VIET_decision_destroy_shadowbanish_wine_context_tooltip",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1040.info::S06": {
+    "key": "VIETold.1040.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2066.desc::S06": {
+    "key": "VIETold.2066.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0111.b::S06": {
+    "key": "VIETmisc.0111.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0074.desc::S06": {
+    "key": "VIETmisc.0074.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0281.desc::S06": {
+    "key": "VIETmisc.0281.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2088.d.info::S06": {
+    "key": "VIETold.2088.d.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2192.desc::S06": {
+    "key": "VIETold.2192.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0408.desc::S06": {
+    "key": "VIETmisc.0408.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0419.info::S06": {
+    "key": "VIETmisc.0419.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2231.desc::S06": {
+    "key": "VIETold.2231.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0277.desc::S06": {
+    "key": "VIETmisc.0277.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7066.desc::S06": {
+    "key": "VIETmisc.7066.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0199.desc::S06": {
+    "key": "VIETmisc.0199.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_suspicious_of_envoys_attendants_desc::S06": {
+    "key": "VIET_suspicious_of_envoys_attendants_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0251.desc::S06": {
+    "key": "VIETmisc.0251.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_anvil_siren_helper_female::S06": {
+    "key": "VIET_anvil_siren_helper_female",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_observed_slowworm_desc::S06": {
+    "key": "VIET_observed_slowworm_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0038.desc::S06": {
+    "key": "VIETmisc.0038.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0274.desc::S06": {
+    "key": "VIETmisc.0274.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0135.desc::S06": {
+    "key": "VIETmisc.0135.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7061.desc::S06": {
+    "key": "VIETmisc.7061.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5045.b::S06": {
+    "key": "VIETmisc.5045.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_egyptian_sunscreen_desc::S06": {
+    "key": "VIET_egyptian_sunscreen_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0312.desc::S06": {
+    "key": "VIETmisc.0312.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1050.desc::S06": {
+    "key": "VIETmisc.1050.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1050.desc::S06": {
+    "key": "VIETold.1050.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1047.desc::S06": {
+    "key": "VIETmisc.1047.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_small_observatory_desc::S06": {
+    "key": "VIET_small_observatory_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3013.desc::S06": {
+    "key": "VIETmisc.3013.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2203.desc::S06": {
+    "key": "VIETold.2203.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0345.desc::S06": {
+    "key": "VIETmisc.0345.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3024.desc.unpleasant::S06": {
+    "key": "VIETmisc.3024.desc.unpleasant",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5033.desc::S06": {
+    "key": "VIETmisc.5033.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0396.desc::S06": {
+    "key": "VIETmisc.0396.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.4010.t::S06": {
+    "key": "VIETmisc.4010.t",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2241.desc::S06": {
+    "key": "VIETold.2241.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_learn_shorthand_techniques_context_tooltip::S06": {
+    "key": "VIET_decision_learn_shorthand_techniques_context_tooltip",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7059.info::S06": {
+    "key": "VIETmisc.7059.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0342.desc::S06": {
+    "key": "VIETmisc.0342.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5060.desc::S06": {
+    "key": "VIETmisc.5060.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0391.desc.neutral::S06": {
+    "key": "VIETmisc.0391.desc.neutral",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2216.desc::S06": {
+    "key": "VIETold.2216.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0271.b::S06": {
+    "key": "VIETmisc.0271.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.6021.desc::S06": {
+    "key": "VIETmisc.6021.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_music_earworm_desc::S06": {
+    "key": "VIET_music_earworm_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0339.info::S06": {
+    "key": "VIETmisc.0339.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0380.info::S06": {
+    "key": "VIETmisc.0380.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_eradicator_of_bad_history_desc::S06": {
+    "key": "VIET_eradicator_of_bad_history_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0169.desc::S06": {
+    "key": "VIETmisc.0169.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bad_officers_replaced_county_desc::S06": {
+    "key": "VIET_bad_officers_replaced_county_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0405.info::S06": {
+    "key": "VIETmisc.0405.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.0014.info::S06": {
+    "key": "VIETold.0014.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0186.desc::S06": {
+    "key": "VIETmisc.0186.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_old_fort_discovered_desc::S06": {
+    "key": "VIET_old_fort_discovered_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0092.desc::S06": {
+    "key": "VIETmisc.0092.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7050.info::S06": {
+    "key": "VIETmisc.7050.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0180.desc::S06": {
+    "key": "VIETmisc.0180.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_chestnut_tree_laws_desc::S06": {
+    "key": "VIET_chestnut_tree_laws_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2050.desc::S06": {
+    "key": "VIETmisc.2050.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "PEACHES_OF_IMMORTALITY_GLOSS::S06": {
+    "key": "PEACHES_OF_IMMORTALITY_GLOSS",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "FOX_SPIRIT_GLOSS::S06": {
+    "key": "FOX_SPIRIT_GLOSS",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "ZHAO_MINGCHENG_GLOSS::S06": {
+    "key": "ZHAO_MINGCHENG_GLOSS",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2130.a::S06": {
+    "key": "VIETold.2130.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3063.desc::S06": {
+    "key": "VIETmisc.3063.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_removed_polygamous_noble_desc::S06": {
+    "key": "VIET_removed_polygamous_noble_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2164.b::S06": {
+    "key": "VIETold.2164.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0069.desc::S06": {
+    "key": "VIETmisc.0069.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_taking_a_break_desc::S06": {
+    "key": "VIET_taking_a_break_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1008.desc::S06": {
+    "key": "VIETmisc.1008.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1008.desc.female::S06": {
+    "key": "VIETmisc.1008.desc.female",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0302.desc::S06": {
+    "key": "VIETmisc.0302.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2024.desc::S06": {
+    "key": "VIETold.2024.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0196.desc::S06": {
+    "key": "VIETmisc.0196.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_lake_rumare_dream_lake_desc::S06": {
+    "key": "VIET_lake_rumare_dream_lake_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0131.desc::S06": {
+    "key": "VIETmisc.0131.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0322.info::S06": {
+    "key": "VIETmisc.0322.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.4001.info::S06": {
+    "key": "VIETmisc.4001.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7009.desc::S06": {
+    "key": "VIETmisc.7009.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0203.desc::S06": {
+    "key": "VIETmisc.0203.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0338.desc::S06": {
+    "key": "VIETmisc.0338.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3033.t::S06": {
+    "key": "VIETmisc.3033.t",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2231.t::S06": {
+    "key": "VIETold.2231.t",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2195.desc::S06": {
+    "key": "VIETold.2195.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7034.desc::S06": {
+    "key": "VIETmisc.7034.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2040.b::S06": {
+    "key": "VIETold.2040.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5042.desc::S06": {
+    "key": "VIETmisc.5042.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7060.desc::S06": {
+    "key": "VIETmisc.7060.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_seaweed_fertilizer_desc::S06": {
+    "key": "VIET_seaweed_fertilizer_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0248.desc::S06": {
+    "key": "VIETmisc.0248.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2159.desc::S06": {
+    "key": "VIETold.2159.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.0004.desc::S06": {
+    "key": "VIETold.0004.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0123.desc::S06": {
+    "key": "VIETmisc.0123.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1021.desc::S06": {
+    "key": "VIETmisc.1021.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1021.desc.female::S06": {
+    "key": "VIETmisc.1021.desc.female",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1013.desc::S06": {
+    "key": "VIETmisc.1013.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1013.desc.female::S06": {
+    "key": "VIETmisc.1013.desc.female",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_lake_rumare_dream_wayshrine_desc::S06": {
+    "key": "VIET_lake_rumare_dream_wayshrine_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_teeth_whitening_desc::S06": {
+    "key": "VIET_teeth_whitening_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0406.desc::S06": {
+    "key": "VIETmisc.0406.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0254.a::S06": {
+    "key": "VIETmisc.0254.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2233.a::S06": {
+    "key": "VIETold.2233.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1071.desc::S06": {
+    "key": "VIETmisc.1071.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2177.desc::S06": {
+    "key": "VIETold.2177.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5044.desc::S06": {
+    "key": "VIETmisc.5044.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "BUDDHIST_CUISINE_GLOSS::S06": {
+    "key": "BUDDHIST_CUISINE_GLOSS",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_refused_cat_lady_issue::S06": {
+    "key": "VIET_refused_cat_lady_issue",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_did_something_cat_lady_issue::S06": {
+    "key": "VIET_did_something_cat_lady_issue",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1020.desc::S06": {
+    "key": "VIETmisc.1020.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1020.desc.female::S06": {
+    "key": "VIETmisc.1020.desc.female",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2027.desc::S06": {
+    "key": "VIETmisc.2027.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0337.desc::S06": {
+    "key": "VIETmisc.0337.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0208.t::S06": {
+    "key": "VIETmisc.0208.t",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0208.desc::S06": {
+    "key": "VIETmisc.0208.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0219.desc::S06": {
+    "key": "VIETmisc.0219.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0219.info::S06": {
+    "key": "VIETmisc.0219.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.0011.a::S06": {
+    "key": "VIETold.0011.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.0011.a.info::S06": {
+    "key": "VIETold.0011.a.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.4013.desc::S06": {
+    "key": "VIETmisc.4013.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_venerate_a_mummified_hermit_desc::S06": {
+    "key": "VIET_decision_venerate_a_mummified_hermit_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_female_rumors_bodyguards_desc::S06": {
+    "key": "VIET_female_rumors_bodyguards_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmonogatari.0500.desc::S06": {
+    "key": "VIETmonogatari.0500.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_traveling_baklava_merchant_context_tooltip::S06": {
+    "key": "VIET_decision_traveling_baklava_merchant_context_tooltip",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bread_knowledge::S06": {
+    "key": "VIET_bread_knowledge",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1022.desc::S06": {
+    "key": "VIETmisc.1022.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1022.desc.female::S06": {
+    "key": "VIETmisc.1022.desc.female",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0345.info::S06": {
+    "key": "VIETmisc.0345.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2077.info.bird_04::S06": {
+    "key": "VIETmisc.2077.info.bird_04",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2077.info.bird_05::S06": {
+    "key": "VIETmisc.2077.info.bird_05",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1075.desc::S06": {
+    "key": "VIETmisc.1075.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2124.a::S06": {
+    "key": "VIETold.2124.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3053.desc::S06": {
+    "key": "VIETmisc.3053.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0376.desc::S06": {
+    "key": "VIETmisc.0376.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_heroic_official_rescues_children_county_desc::S06": {
+    "key": "VIET_heroic_official_rescues_children_county_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0198.info::S06": {
+    "key": "VIETmisc.0198.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.0011.c.info::S06": {
+    "key": "VIETold.0011.c.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1043.desc::S06": {
+    "key": "VIETmisc.1043.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0409.desc::S06": {
+    "key": "VIETmisc.0409.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1017.desc::S06": {
+    "key": "VIETmisc.1017.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1017.desc.female::S06": {
+    "key": "VIETmisc.1017.desc.female",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2038.desc::S06": {
+    "key": "VIETold.2038.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.4010.desc::S06": {
+    "key": "VIETmisc.4010.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2116.desc::S06": {
+    "key": "VIETold.2116.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.4033.desc::S06": {
+    "key": "VIETmisc.4033.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2048.desc::S06": {
+    "key": "VIETmisc.2048.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0374.b::S06": {
+    "key": "VIETmisc.0374.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2099.desc::S06": {
+    "key": "VIETold.2099.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "BETTING_ON_BOOKS_GLOSS::S06": {
+    "key": "BETTING_ON_BOOKS_GLOSS",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_the_rogues_desc::S06": {
+    "key": "VIET_the_rogues_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1034.desc.male::S06": {
+    "key": "VIETmisc.1034.desc.male",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1034.desc.female::S06": {
+    "key": "VIETmisc.1034.desc.female",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0299.desc::S06": {
+    "key": "VIETmisc.0299.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_anvil_dream_gold_coast_desc::S06": {
+    "key": "VIET_anvil_dream_gold_coast_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5055.desc::S06": {
+    "key": "VIETmisc.5055.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_astrolabe_desc::S06": {
+    "key": "VIET_astrolabe_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3060.a::S06": {
+    "key": "VIETmisc.3060.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.6023.desc::S06": {
+    "key": "VIETmisc.6023.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_bad_officers_replaced_desc::S06": {
+    "key": "VIET_bad_officers_replaced_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0084.desc::S06": {
+    "key": "VIETmisc.0084.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_wrists_hurt_desc::S06": {
+    "key": "VIET_wrists_hurt_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0306.info::S06": {
+    "key": "VIETmisc.0306.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0391.desc.scroll::S06": {
+    "key": "VIETmisc.0391.desc.scroll",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0022.t.norse::S06": {
+    "key": "VIETmisc.0022.t.norse",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0022.desc.norse::S06": {
+    "key": "VIETmisc.0022.desc.norse",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0395.b::S06": {
+    "key": "VIETmisc.0395.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_strawberry_pick_me_desc::S06": {
+    "key": "VIET_strawberry_pick_me_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_strawberry_not_pick_me_desc::S06": {
+    "key": "VIET_strawberry_not_pick_me_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2082.desc::S06": {
+    "key": "VIETmisc.2082.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_strawberry_garden_desc::S06": {
+    "key": "VIET_decision_strawberry_garden_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_potential_strawberry_gardens_desc::S06": {
+    "key": "VIET_potential_strawberry_gardens_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0374.desc::S06": {
+    "key": "VIETmisc.0374.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_decision_strawberry_garden_context_tooltip::S06": {
+    "key": "VIET_decision_strawberry_garden_context_tooltip",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.6004.desc::S06": {
+    "key": "VIETmisc.6004.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0334.desc::S06": {
+    "key": "VIETmisc.0334.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0356.desc::S06": {
+    "key": "VIETmisc.0356.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.1006.t::S06": {
+    "key": "VIETold.1006.t",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2072.desc::S06": {
+    "key": "VIETold.2072.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2072.info::S06": {
+    "key": "VIETold.2072.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_snow_festival_idea_desc::S06": {
+    "key": "VIET_snow_festival_idea_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_snow_festival_result_county_naughty_desc::S06": {
+    "key": "VIET_snow_festival_result_county_naughty_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_snow_festival_result_county_wholesome_desc::S06": {
+    "key": "VIET_snow_festival_result_county_wholesome_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIET_mouse_herbal_incense_desc::S06": {
+    "key": "VIET_mouse_herbal_incense_desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2234.a::S06": {
+    "key": "VIETold.2234.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0408.info::S06": {
+    "key": "VIETmisc.0408.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.4001.a::S06": {
+    "key": "VIETmisc.4001.a",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.4001.b::S06": {
+    "key": "VIETmisc.4001.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.6016.b::S06": {
+    "key": "VIETmisc.6016.b",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3050.desc::S06": {
+    "key": "VIETmisc.3050.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2025.desc::S06": {
+    "key": "VIETmisc.2025.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2031.desc::S06": {
+    "key": "VIETmisc.2031.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2120.desc::S06": {
+    "key": "VIETold.2120.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2121.desc::S06": {
+    "key": "VIETold.2121.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.3060.info::S06": {
+    "key": "VIETmisc.3060.info",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0346.desc::S06": {
+    "key": "VIETmisc.0346.desc",
+    "code": "S06",
+    "reason": "FP: forma italiana flessa valida o nome storico/latino",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5021.desc::S04": {
+    "key": "VIETmisc.5021.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5038.desc::S04": {
+    "key": "VIETmisc.5038.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5054.desc::S04": {
+    "key": "VIETmisc.5054.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.5056.desc::S04": {
+    "key": "VIETmisc.5056.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.6002.desc::S04": {
+    "key": "VIETmisc.6002.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.6020.desc::S04": {
+    "key": "VIETmisc.6020.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2002.desc::S04": {
+    "key": "VIETmisc.2002.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2020.desc::S04": {
+    "key": "VIETmisc.2020.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.2074.desc::S04": {
+    "key": "VIETmisc.2074.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.1040.desc::S04": {
+    "key": "VIETmisc.1040.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0088.desc::S04": {
+    "key": "VIETmisc.0088.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0102.desc::S04": {
+    "key": "VIETmisc.0102.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0115.desc::S04": {
+    "key": "VIETmisc.0115.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0124.desc::S04": {
+    "key": "VIETmisc.0124.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0154.desc::S04": {
+    "key": "VIETmisc.0154.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0209.desc::S04": {
+    "key": "VIETmisc.0209.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0221.desc::S04": {
+    "key": "VIETmisc.0221.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0224.desc::S04": {
+    "key": "VIETmisc.0224.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0234.desc::S04": {
+    "key": "VIETmisc.0234.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0240.desc::S04": {
+    "key": "VIETmisc.0240.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0255.desc::S04": {
+    "key": "VIETmisc.0255.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0384.desc::S04": {
+    "key": "VIETmisc.0384.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0412.desc::S04": {
+    "key": "VIETmisc.0412.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0426.desc::S04": {
+    "key": "VIETmisc.0426.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETold.2211.desc::S04": {
+    "key": "VIETold.2211.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7037.desc::S04": {
+    "key": "VIETmisc.7037.desc",
+    "code": "S04",
+    "reason": "FP: sottoposto/mercante/guardia rivolto al signore ([ROOT.Char.GetLadyLord] / mio signore)",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0116.d::S04": {
+    "key": "VIETmisc.0116.d",
+    "code": "S04",
+    "reason": "FP: voi plurale legittimo",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0146.desc::S04": {
+    "key": "VIETmisc.0146.desc",
+    "code": "S04",
+    "reason": "FP: voi plurale legittimo",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.0252.c::S04": {
+    "key": "VIETmisc.0252.c",
+    "code": "S04",
+    "reason": "FP: voi plurale legittimo",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7056.a::S04": {
+    "key": "VIETmisc.7056.a",
+    "code": "S04",
+    "reason": "FP: voi plurale legittimo",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.7058.desc::S04": {
+    "key": "VIETmisc.7058.desc",
+    "code": "S04",
+    "reason": "FP: voi plurale legittimo",
+    "ts": "2026-11-25T20:50:41"
+  },
+  "VIETmisc.4026.desc::S08": {
+    "key": "VIETmisc.4026.desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.2065.desc::S08": {
+    "key": "VIETmisc.2065.desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0212.a::S08": {
+    "key": "VIETmisc.0212.a",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0243.desc::S08": {
+    "key": "VIETmisc.0243.desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0023.desc.norse::S08": {
+    "key": "VIETmisc.0023.desc.norse",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIET_tomb_monument_warrior_desc::S08": {
+    "key": "VIET_tomb_monument_warrior_desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIET_tomb_monument_holy_desc::S08": {
+    "key": "VIET_tomb_monument_holy_desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIET_tomb_monument_ruler_desc::S08": {
+    "key": "VIET_tomb_monument_ruler_desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIET_holy_hermit_passes_away_desc::S08": {
+    "key": "VIET_holy_hermit_passes_away_desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2069.desc::S08": {
+    "key": "VIETold.2069.desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2075.desc::S08": {
+    "key": "VIETold.2075.desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2114.tooltip::S08": {
+    "key": "VIETold.2114.tooltip",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2182.desc::S08": {
+    "key": "VIETold.2182.desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.7018.b::S08": {
+    "key": "VIETmisc.7018.b",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.7041.desc::S08": {
+    "key": "VIETmisc.7041.desc",
+    "code": "S08",
+    "reason": "FP: 'meta' in senso italiano (destinazione/traguardo), non sostantivo tronco",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.5023.desc::S04": {
+    "key": "VIETmisc.5023.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.5026.desc::S04": {
+    "key": "VIETmisc.5026.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.5033.desc::S04": {
+    "key": "VIETmisc.5033.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.5042.desc::S04": {
+    "key": "VIETmisc.5042.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.5060.desc::S04": {
+    "key": "VIETmisc.5060.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.3078.desc::S04": {
+    "key": "VIETmisc.3078.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.4031.desc::S04": {
+    "key": "VIETmisc.4031.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.4031.a::S04": {
+    "key": "VIETmisc.4031.a",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.6004.desc::S04": {
+    "key": "VIETmisc.6004.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.6009.desc::S04": {
+    "key": "VIETmisc.6009.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.6014.desc::S04": {
+    "key": "VIETmisc.6014.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.6022.desc::S04": {
+    "key": "VIETmisc.6022.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.6023.desc::S04": {
+    "key": "VIETmisc.6023.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.2005.desc::S04": {
+    "key": "VIETmisc.2005.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.2016.desc::S04": {
+    "key": "VIETmisc.2016.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.2022.desc::S04": {
+    "key": "VIETmisc.2022.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.2057.desc::S04": {
+    "key": "VIETmisc.2057.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.1034.desc.male::S04": {
+    "key": "VIETmisc.1034.desc.male",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.1034.desc.female::S04": {
+    "key": "VIETmisc.1034.desc.female",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.1054.desc::S04": {
+    "key": "VIETmisc.1054.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.1059.desc::S04": {
+    "key": "VIETmisc.1059.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.1065.desc::S04": {
+    "key": "VIETmisc.1065.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.1066.desc::S04": {
+    "key": "VIETmisc.1066.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0030.desc::S04": {
+    "key": "VIETmisc.0030.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0062.desc::S04": {
+    "key": "VIETmisc.0062.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0067.desc::S04": {
+    "key": "VIETmisc.0067.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0069.desc::S04": {
+    "key": "VIETmisc.0069.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0073.desc::S04": {
+    "key": "VIETmisc.0073.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0079.a::S04": {
+    "key": "VIETmisc.0079.a",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0079.e::S04": {
+    "key": "VIETmisc.0079.e",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0083.desc::S04": {
+    "key": "VIETmisc.0083.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0095.desc::S04": {
+    "key": "VIETmisc.0095.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0097.desc::S04": {
+    "key": "VIETmisc.0097.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0101.desc::S04": {
+    "key": "VIETmisc.0101.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0103.desc::S04": {
+    "key": "VIETmisc.0103.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0111.b::S04": {
+    "key": "VIETmisc.0111.b",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0121.desc::S04": {
+    "key": "VIETmisc.0121.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0133.desc::S04": {
+    "key": "VIETmisc.0133.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0146.c::S04": {
+    "key": "VIETmisc.0146.c",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0165.desc::S04": {
+    "key": "VIETmisc.0165.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0166.desc::S04": {
+    "key": "VIETmisc.0166.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0185.desc::S04": {
+    "key": "VIETmisc.0185.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0202.desc::S04": {
+    "key": "VIETmisc.0202.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0203.a::S04": {
+    "key": "VIETmisc.0203.a",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0214.desc::S04": {
+    "key": "VIETmisc.0214.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0225.desc::S04": {
+    "key": "VIETmisc.0225.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0230.desc::S04": {
+    "key": "VIETmisc.0230.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0235.desc::S04": {
+    "key": "VIETmisc.0235.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0239.desc::S04": {
+    "key": "VIETmisc.0239.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0251.c::S04": {
+    "key": "VIETmisc.0251.c",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0252.desc::S04": {
+    "key": "VIETmisc.0252.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0256.desc::S04": {
+    "key": "VIETmisc.0256.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0268.desc::S04": {
+    "key": "VIETmisc.0268.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0271.desc::S04": {
+    "key": "VIETmisc.0271.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0271.b::S04": {
+    "key": "VIETmisc.0271.b",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0277.desc::S04": {
+    "key": "VIETmisc.0277.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0282.desc::S04": {
+    "key": "VIETmisc.0282.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0285.desc::S04": {
+    "key": "VIETmisc.0285.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0301.desc::S04": {
+    "key": "VIETmisc.0301.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0302.desc::S04": {
+    "key": "VIETmisc.0302.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0306.desc::S04": {
+    "key": "VIETmisc.0306.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0309.desc::S04": {
+    "key": "VIETmisc.0309.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0314.desc::S04": {
+    "key": "VIETmisc.0314.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0318.desc::S04": {
+    "key": "VIETmisc.0318.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0332.desc::S04": {
+    "key": "VIETmisc.0332.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0333.desc::S04": {
+    "key": "VIETmisc.0333.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0335.desc::S04": {
+    "key": "VIETmisc.0335.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0341.a::S04": {
+    "key": "VIETmisc.0341.a",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0342.desc::S04": {
+    "key": "VIETmisc.0342.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0342.b::S04": {
+    "key": "VIETmisc.0342.b",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0343.desc::S04": {
+    "key": "VIETmisc.0343.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0383.desc::S04": {
+    "key": "VIETmisc.0383.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0388.a.tooltip::S04": {
+    "key": "VIETmisc.0388.a.tooltip",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0395.desc::S04": {
+    "key": "VIETmisc.0395.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0411.desc::S04": {
+    "key": "VIETmisc.0411.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0420.desc::S04": {
+    "key": "VIETmisc.0420.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.0424.desc::S04": {
+    "key": "VIETmisc.0424.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIET_read_book_slice_of_life_desc::S04": {
+    "key": "VIET_read_book_slice_of_life_desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIET_idealistic_about_love_desc::S04": {
+    "key": "VIET_idealistic_about_love_desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIET_awkward_laughter_desc::S04": {
+    "key": "VIET_awkward_laughter_desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIET_bought_discount_merchandise_desc::S04": {
+    "key": "VIET_bought_discount_merchandise_desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIET_skeptical_of_harems_desc::S04": {
+    "key": "VIET_skeptical_of_harems_desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIET_friendly_toll_guards_desc::S04": {
+    "key": "VIET_friendly_toll_guards_desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.0021.desc::S04": {
+    "key": "VIETold.0021.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.1003.desc::S04": {
+    "key": "VIETold.1003.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.1041.desc::S04": {
+    "key": "VIETold.1041.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.1044.a::S04": {
+    "key": "VIETold.1044.a",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.1052.desc::S04": {
+    "key": "VIETold.1052.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.1054.desc::S04": {
+    "key": "VIETold.1054.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.1065.desc::S04": {
+    "key": "VIETold.1065.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2006.desc::S04": {
+    "key": "VIETold.2006.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2028.desc::S04": {
+    "key": "VIETold.2028.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2055.desc::S04": {
+    "key": "VIETold.2055.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2060.desc::S04": {
+    "key": "VIETold.2060.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2062.desc::S04": {
+    "key": "VIETold.2062.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2064.desc::S04": {
+    "key": "VIETold.2064.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2072.desc::S04": {
+    "key": "VIETold.2072.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2099.desc::S04": {
+    "key": "VIETold.2099.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2114.desc::S04": {
+    "key": "VIETold.2114.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2124.desc::S04": {
+    "key": "VIETold.2124.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2174.desc::S04": {
+    "key": "VIETold.2174.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2214.desc::S04": {
+    "key": "VIETold.2214.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2216.desc::S04": {
+    "key": "VIETold.2216.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2221.desc::S04": {
+    "key": "VIETold.2221.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2231.desc::S04": {
+    "key": "VIETold.2231.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETold.2249.desc::S04": {
+    "key": "VIETold.2249.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.7034.desc::S04": {
+    "key": "VIETmisc.7034.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.7045.desc::S04": {
+    "key": "VIETmisc.7045.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.7048.desc::S04": {
+    "key": "VIETmisc.7048.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.7060.a::S04": {
+    "key": "VIETmisc.7060.a",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.7060.c::S04": {
+    "key": "VIETmisc.7060.c",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  },
+  "VIETmisc.7065.desc::S04": {
+    "key": "VIETmisc.7065.desc",
+    "code": "S04",
+    "reason": "FP: dialogo diretto NPC/corte o allocutivo plurale autentico in VIET_Events",
+    "ts": "2026-11-26T12:18:00"
+  }
+}

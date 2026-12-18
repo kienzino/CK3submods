@@ -1,0 +1,723 @@
+﻿l_spanish:
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.2200.t:0 "[Select_CString( target.IsLocalPlayer, 'My', target.GetTitledFirstNamePossessiveNoTooltip)|U] [new_spouse.GetWifeHusband|U]"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: S04_ANSF_VOI
+# [TIER]: T0
+ ansf.add.daughter.bastard.tooltip:0 "Create a daughter, the child of you and either a former spouse, concubine, or lover"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: S04_ANSF_VOI
+# [TIER]: T2
+ ansf.add.daughter.tooltip:0 "Create a legitimate daughter, the child of you and your {N1:WifeHusbandOpp}"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q6
+# [TIER]: T3
+ ansf.add.mother:0 "You must reflect on {P1}'s mother before other family members"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: S04_ANSF_VOI
+# [TIER]: T0
+ ansf.add.son.bastard.tooltip:0 "Create a son, the child of you and either a former spouse, concubine, or lover"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: S04_ANSF_VOI
+# [TIER]: T2
+ ansf.add.son.tooltip:0 "Create a legitimate son, the child of you and your {N1:WifeHusbandOpp}"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.add.spouse:0 "Add an appropriate spouse to [Select_CString( target.IsLocalPlayer, 'your', target.GetTitledFirstNamePossessiveNoTooltip )] family"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.existing.other.parent.dynasty.tt:0 "You will need to select which dynasty [ansf_bastard_otherparent.GetSheHe] comes from, using a selection of rulers that match [ansf_bastard_otherparent.GetHerHis] current culture and faith\n\n@warning_icon! #X This version of [Select_CString( target.IsLocalPlayer, 'your', target.GetFirstNamePossessiveNoTooltip)] half-[halfsibling.Custom('SisterBrotherPossessive')] [ansf_bastard_otherparent.GetMotherFather] will not be used! A new character of the same age ([ansf_bastard_otherparent.GetAge]) will be generated once [ansf_bastard_otherparent.GetHerHis] dynasty is selected #!"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.existing.spouse.dynasty.tt:0 "You will need to select which dynasty [Select_CString( target.IsLocalPlayer, 'your', target.GetTitledFirstNamePossessiveNoTooltip)] [ansf_family_member.GetWifeHusband] comes from, using a selection of rulers that match [ansf_family_member.GetHerHis] current culture and faith\n\n@warning_icon! #X This version of [CharYourHerHis(target)] [ansf_family_member.GetWifeHusband] will not be used! A new character of the same age ([ansf_family_member.GetAge]) will be generated once the dynasty is selected #!"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.existing.spouse.parent.dynasty.tt:0 "You will need to select which dynasty [Select_CString( target.IsLocalPlayer, 'your', target.GetFirstNamePossessiveNoTooltip)] [ansf_family_member.GetMotherFather]-in-law comes from, using a selection of rulers that match [ansf_family_member.GetHerHis] current culture and faith\n\n@warning_icon! #X This version of [Select_CString( target.IsLocalPlayer, 'your', target.GetFirstNamePossessiveNoTooltip)] [ansf_family_member.GetMotherFather]-in-law will not be used! A new character of the same age ([ansf_family_member.GetAge]) will be generated once [ansf_family_member.GetHerHis] dynasty is selected #!"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.halfsibling.event3.proceed:0 "That's [ansf_family_member.GetHerHim], raised as a part of [Select_CString( target.IsLocalPlayer, 'our', target.GetTitledFirstNamePossessiveNoTooltip )] family."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.halfsibling.parent.connect.d:0 "As little as I know of [target.GetHerHisMy] half-[halfsibling.Custom('SisterBrotherPossessive')] [ansf_bastard_otherparent.GetMotherFather], I know even less of [ansf_bastard_otherparent.GetHerHis] family. I'm told [ansf_bastard_otherparent.GetHerHis] family is influential, though how [Select_CString( target.IsLocalPlayer, 'my', target.GetTitledFirstNamePossessiveNoTooltip )] [ansf_bastard_parent.GetMotherFather] came to be connected to them I'm uncertain."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_PROPRIO
+# [TIER]: T3
+ ansf.has.no.court.tt:0 "{P1} must either be a courtier or a ruler with {P1:you/rherhis} own court"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.reroll.paramaters.same:0 "Generates a new character of both [Select_CString( target.IsLocalPlayer, 'your', target.GetFirstNamePossessiveNoTooltip)] culture and faith, according to the parameters you've set."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.spouse.proceed.spouse.mother.tt:0 "Discards this character. [Select_CString( target.IsLocalPlayer, 'your', target.GetFirstNamePossessiveNoTooltip)|U] [new_spouse.GetWifeHusband] will have no set father. You must, however, generate a mother for [new_spouse.GetHerHim]."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.spouse.redo.father.same.tt:0 "Generates a new character of both [Select_CString( target.IsLocalPlayer, 'your', target.GetFirstNamePossessiveNoTooltip)] culture and faith."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.spouse.redo.father.tt:0 "Generates a new character of a random nearby culture either in [Select_CString( target.IsLocalPlayer, 'your', target.GetFirstNamePossessiveNoTooltip)] culture group or which has a friendly faith."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.spouse.redo.same.tt:0 "Generate another [new_spouse.GetWifeHusband] of [Select_CString( target.IsLocalPlayer, 'your', target.GetTitledFirstNamePossessiveNoTooltip)] culture and faith."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.spouse.redo.spouse2.tt:0 "Generate another [new_spouse.GetWifeHusband] of a random nearby culture either in [Select_CString( target.IsLocalPlayer, 'your', target.GetTitledFirstNamePossessiveNoTooltip)] culture group or which has a friendly faith."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.yes.dad.house:0 "He is the true founder of [Select_CString( target.IsLocalPlayer, 'our', target.GetTitledFirstNamePossessiveNoTooltip )] dynasty."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.yes.existing.take.dynasty:0 "That's [ansf_family_member.GetHerHim], and it's [ansf_family_member.GetHerHis] dynasty [Select_CString( target.IsLocalPlayer, 'I', target.GetTitledFirstNameNoTooltip )] now [Select_CString( target.IsLocalPlayer, 'claim', 'claims' )]."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.yes.existing1.spouse.grandparent.tt:0 "Create [Select_CString( target.IsLocalPlayer, 'your', target.GetTitledFirstNamePossessiveNoTooltip)] [ansf_family_member.GetWifeHusband] as a [ansf_family_member.Custom('GetDaughterSon')] of [GetPlayer.MakeScope.Var('potential_relative_1').Char.GetTitledFirstName] and a member of the [GetPlayer.MakeScope.Var('potential_relative_1').Char.GetDynasty.GetBaseNameNoTooltip] dynasty."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.yes.existing1.spouse.pibling.tt:0 "Create [Select_CString( target.IsLocalPlayer, 'your', target.GetTitledFirstNamePossessiveNoTooltip)] [ansf_family_member.GetWifeHusband] as a [ansf_family_member.Custom('SisterBrother')] to [GetPlayer.MakeScope.Var('potential_relative_1').Char.GetTitledFirstName] and a member of the [GetPlayer.MakeScope.Var('potential_relative_1').Char.GetDynasty.GetBaseNameNoTooltip] dynasty."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ ansf.yes.mom.lowborn:0 "That's [Select_CString( target.IsLocalPlayer, 'Mother', 'her' )], married to [Select_CString( target.IsLocalPlayer, 'Father', target.GetFather.GetTitledFirstNameNoTooltip )] long before he took his title."
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ trait_ansf_secret_cannibal_desc:0 "{C1} is secretly a {X1}\n{X2} #X This will not give {C1} the trait, but instead will add a secret (which the player will not start off knowing in the game). #!"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ trait_ansf_secret_deviant_desc:0 "{C1} is secretly a {X1}\n{X2} #X This will not give {C1} the trait, but instead will add a secret (which the player will not start off knowing in the game). #!"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ trait_ansf_secret_sodomite_desc:0 "{C1} is secretly a {X1}\n{X2} #X This will not give {C1} the trait, but instead will add a secret (which the player will not start off knowing in the game). #!"
+
+# [FILE]: 00_ansf_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_ansf_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ trait_ansf_virago_desc:0 "{X1} #XThis does not add a trait, but rather will add the {X2} modifier which will allow {C1} to be a combatant. #!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ HAD_RECENT_INTRODUCTION:0 "{P1} was part of a marriage introduction within the last year"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ IS_NOT_PRIMARY_HEIR_AND_TRAINED:0 "{P1} is not {P2}'s primary heir or does not have the {X1} Trait"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ NOT_GREEDY_ENOUGH_ACCEPT_DEMAND:0 "{P1} is not greedy enough to accept a bribe"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: INFINITO_TE
+# [TIER]: T3
+ NOT_MARRY_BY_ELOPEMENT:0 "{P1} cannot elope with {P2}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: INFINITO_TE
+# [TIER]: T3
+ NOT_NEED_ELOPEMENT_TO_MARRY:0 "{P1} {U1:CharDoDoes} not need to elope in order to marry {P2}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ NOT_WANTS_TO_BE_MARRIED:0 "{P1} does not want to marry you"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: T3
+ PREVIOUS_INTRODUCTION_FAILED:0 "A previous introduction of {P1} and {P2} ended in failure: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q7, TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ SCHEME_EAGER_TO_BE_SEDUCED:0 "{P1} is eager to be seduced: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ SCHEME_SEDUCE_BETROTHED_OPINION_PENALTY:0 "{P1} loves {P1:her/his} betrothed, {P2}: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ SCHEME_SEDUCE_MUST_MARRY:0 "{P1} is saving {P1:herself/himself} for marriage: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q7, TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ SCHEME_SEDUCE_TOO_COWARDLY:0 "{P1} is too timid to take a lover: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ SCHEME_SEDUCE_UNWILLING_CHEAT_BETROTHED:0 "{P1} is unwilling to betray {P1:her/his} betrothed: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ SCHEME_SEDUCE_UNWILLING_CHEAT_SPOUSE:0 "{P1} is unwilling to cheat on {P1:her/his} spouse: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ SCHEME_SEDUCE_UNWILLING_LESBIAN:0 "{P1} is unwilling to romance a member of her own sex: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ SCHEME_SEDUCE_UNWILLING_TO_FORNICATE:0 "{P1} does not want to become a {X1}: {X2}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ SCHEME_SEDUCE_UNWILLING_TO_SODOMITE:0 "{P1} does not want to become a {X1}: {X2}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: INFINITO_TE
+# [TIER]: T3
+ SECONDARY_ACTOR_NOBODY_FOREIGN_COURT:0 "Reluctant to send {P1} off to a foreign court for no reason: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: INFINITO_TE
+# [TIER]: T3
+ SECONDARY_RECIPIENT_NOBODY_FOREIGN_COURT:0 "Reluctant to send {P1} off to a foreign court for no reason: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q7, TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ THEY_ARE_CELIBATE_CLERGY:0 "{P1} is part of the {N1:Clergy} clergy: {X1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: INFINITO_TE
+# [TIER]: T3
+ action_send_courtier_to_spouse:0 "You should send {P1} back to {P1:her/his} {W1:WifeHusbandPossessive} court"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: INFINITO_TE
+# [TIER]: T3
+ action_send_courtier_to_spouse_click:0 "#I Click to send {P1}#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ begin_introduction_invite_secrec.tt:0 "[Select_CString( secondary_recipient.IsLocalPlayer, 'You', secondary_recipient.GetTitledFirstNameNoTooltip )] will first travel to [actor.GetShortUINamePossessiveNoTooltipNoFormat] court to meet [Select_CString( secondary_actor.IsLocalPlayer, 'you', secondary_actor.GetTitledFirstNameNoTooltip )]"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: T3
+ came_for_a_long_visit:0 "{P1}'s relationship with {P2} improved after a long solo visit."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: T3
+ came_for_a_long_visit_corresponding:0 "{P1}'s relationship with {P2} improved after a long solo visit."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ court_ongoing.court_start_song.intro.0503.relative.desc:0 "I have found a classic {N1:Culture} love ballad which suits {C1} perfectly! I practice it over and over — everything must be perfect!\n\nI find my {N2:LMF_RelationToMeShort} walking in the {N3:Name} gardens, surrounded by {C1:her/his} friends. With my heart beating like a hammer, I kneel before {C1:her/him} and sing."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ court_ongoing.court_start_song.success.0503.relative.desc:0 "\n\n{C1}'s cheeks turn a deep pomegranate red, but {C1:she/he} does not interrupt me. {C1:her/his} companions all look pleased, or jealous — surely a good sign!\n\n"You have a beautiful voice, {N1:LMF_RelationToMeShort}," {C1} says before {C1:she/he} hurries off. {C1:her/his} friends are quick to follow. I stand up on shaking legs, watching them disappear between the hedges, my heart beating harder than ever."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q6
+# [TIER]: T2
+ court_outcome.1401.desc:0 "What a relief!\n\n{C1} was hesitant to speak, at first but, at my urging, eventually confessed that the frayed atmosphere was a response to {C1:her/his} doubts... about our marriage, our future, and what the real meaning was behind all my attempts to court a {F1:woman/man} who, by all accounts, was already mine. I assured {C1:her/him}, as plainly as I could, that my courting held no ulterior motive. I wanted our marriage to be a happy one. It was as simple as that.\n\n{C1:her/his} face brightened at my words, {C1:her/his} relief palpable, and afterwards we talked. For hours and hours, it seemed, long into the night. We held hands and expressed words to each other we hadn't dared to beforehand. Not all marriages are filled with love, it's true. Now ours is."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_PROPRIO
+# [TIER]: T3
+ demanded_I_marry_lover:0 "{P1} demanded that {P2} marry {P2:her/his} lover."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_PROPRIO
+# [TIER]: T3
+ demanded_I_marry_lover_corresponding:0 "{P1} demanded that {P2} marry {P2:her/his} lover."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [PASS0_CALLSITES]: macro=dinner_rival_reason | roles=other:1 | target=bare (tutti senza articolo)
+# [TIER]: T2
+ dinner_rival_reason_hostile_religion:0 "{C1}'s {A1:FaithAdj} beliefs clearly did a great deal to prompt {C2}'s pious ire."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [PASS0_CALLSITES]: macro=dinner_rival_reason | roles=other:1 | target=bare (tutti senza articolo)
+# [TIER]: T2
+ dinner_rival_reason_jealous_council:0 "it seems rooted in {C1}'s jealousy of {C2}'s position as my {N1:OfficeTitle}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [PASS0_CALLSITES]: macro=dinner_rival_reason | roles=other:1 | target=bare (tutti senza articolo)
+# [TIER]: T2
+ dinner_rival_reason_them_pious:0 "{C1}'s holier-than-thou {A1:FaithAdj} piety had clearly been getting on {C2}'s nerves."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T3
+ got_me_kicked_from_court:0 "{P1} got {P2} ejected from court after {C1} insulted them."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T3
+ got_me_kicked_from_court_corresponding:0 "{P1} got {P2} ejected from court after {C1} insulted them."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T3
+ got_me_reprimanded_unjustly:0 "{P1} got {P2} unjustly reprimanded after {C1} insulted them."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T3
+ got_me_reprimanded_unjustly_corresponding:0 "{P1} got {P2} unjustly reprimanded after {C1} insulted them."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: S04_MIX_TU_VOI
+# [TIER]: T3
+ intro_betrothal_notification_recipient_personal:0 "I invite you to come to {N1:Toponym} in order to meet my {R1}, the {N2:ComplimentAdjective} {P1}, in the interest of a betrothal between the two of you... if you are both agreeable at the end of the visit, of course."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: S04_MIX_TU_VOI
+# [TIER]: T3
+ intro_betrothal_notification_recipient_personal_matri:0 "I invite you to come to {N1:Toponym} in order to meet my {R1}, the {N2:ComplimentAdjective} {P1}, in the interest of a matrilineal betrothal between the two of you... if you are both agreeable at the end of the visit, of course."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: S04_MIX_TU_VOI
+# [TIER]: T3
+ intro_marriage_notification_recipient_personal_matri:0 "I invite you to come to {N1:Toponym} in order to meet my {R1}, the {N2:ComplimentAdjective} {P1}, in the interest of a matrilineal marriage between the two of you... if you are both agreeable at the end of the visit, of course."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: RAW_SELECT_CSTRING
+# [TIER]: PASSTHROUGH
+ introduce_to_marry_interaction_desc:0 "Introduce [Select_CString( secondary_actor.IsLocalPlayer, 'yourself', secondary_actor.GetShortUINameNoTooltip )] to a potential spouse, in the hope of making a love match. The list will only include those potential spouses who [secondary_actor.GetSheHe] is interested in meeting with."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ lmf_army.1070.a.rival.kill.tt:0 "{P1} kills {P2} in the duel"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ lmf_army.1070.a.root.kill.title:0 "{P1} killed in a duel"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TU_MINUSCOLO_INIZIO
+# [TIER]: T3
+ lmf_army.1070.a.root.win.title:0 "{P1} wounded in duel"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_birth.1009.desc.abduct:0 "Now the two of them are esconced within {C1}'s {N1:FortifiedBuilding}, where the man doesn't even have the decency to marry her after this flagrant abduction!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_feast.1022.desc:0 "Tonight's feast at {N1:Toponym} would have been enjoyable enough, I suppose. If it weren't for {C1}'s presence. Why my {N2:LMF_RelationToMeShort} continues to attend these dinners is beyond my comprehension. To spite me, I suppose.\n\nNever was that more evident than tonight, when {C1} sat just far enough from me that I could only barely make out {C1:her/his} comments, bitter words {C1:she/he} said to those sitting next to {C1:her/him} disguised so as to apply to nobody specific but which were clearly jabs aimed directly at me. They slowly escalated throughout the evening, both in volume and acidity, as {C1} drank more and more, and all I could do was grit my teeth and pretend to ignore it.\n\nFinally, when I'd had enough, I stood and ordered my {N2:LMF_RelationToMeShort} to leave the table, and {C1:she/he} put on such airs of innocence and offence it was unbearable. So I turned and left the hall myself, fuming and honestly considering the idea of banning {C1:her/him} from my court completely."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_heir.1500.a.tt_change:0 "{C1}'s {K1:education_focus} changes to {K2:martial=Marzialità(la/della)}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_heir.1503.a.tt_change:0 "{C1}'s {K1:education_focus} changes to {K2:diplomacy=Diplomazia(la/della)}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_heir.1503.b.tt_change:0 "{C1}'s {K1:education_focus} changes to {K2:stewardship=Amministrazione(l’/dell’)}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_heir.1503.c.tt_change:0 "{C1}'s {K1:education_focus} changes to {K2:intrigue=Intrigo(l’/dell’)}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_heir.1503.d.tt_change:0 "{C1}'s {K1:education_focus} changes to {K2:learning=Erudizione(l’/dell’)}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_heir.1519.desc.end.canact:0 "Perhaps I should tell {C1} that I know, and see they get married anyhow. Or tell {C1:her/him} to end this hopeless arrangement. Either way, something should likely be done."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_heir.1519.desc.start:0 "I believe I've finally found the source of {C1}'s reluctance to marry: the {F1:girl/boy} is in love.\n\nUnfortunately, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_heir.1605.b:0 "Convince {C1} to help with {C2}'s training."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1675.desc.invite.poorly:0 "Well, it did just that, and the results were not good. It rained almost immediately, and {C1} complained constantly... even moreso when we had difficulty finding game. When we finally did, {C1:she/he} missed {C1:her/his} shot on the beast and then had the temerity to blame #EMP me#! for distracting {C1:her/him}!\n\nAfter almost a week more of enduring {C1:her/his} constant misery, I was glad to get back to the {N1:FortifiedBuilding} and leave {C1} in the forest where {C1:she/he} belonged."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1675.desc.invite.well:0 "It did just that. {C1} and I spent some fine nights chatting by the campfire, and I managed to advise the {N1:polite_gender_ref} on aspects of rulership I might not have thought of otherwise. We managed to find some game, and I was pleased to note what agreeable company {C1:she/he} was throughout.\n\nBy the time we returned to the {N2:FortifiedBuilding}, I was almost sorry to see it ending."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1675.desc.notrain:0 "I understand that {C1}'s {N1:LMF_RelationToMeShort} spent the majority of {C2:her/his} time in {N2:Toponym} engaging in some hunting in the nearby forests. {C2:she/he} could have done the same in {N3:Toponym}, I imagine, but since I didn't allow {C2} into the {N4:FortifiedBuilding} I suppose {C2:she/he} had little choice but to find {C2:her/his} amusements elsewhere.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1675.desc.start:0 "{C1}'s {N1:LMF_RelationToMeShort} headed out on a hunting trip to a small forest near the {N2:FortifiedBuilding}, taking along only a few retainers. I don't know what {C2:her/his} {N3:LMF_RelationToMeShort} would say about such a diversion, as it hardly seemed like the sort of training {C2:she/he} came here for, but perhaps {C2} needed the break?\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1676.desc.well:0 "From what I understand, the trip went fairly well. The weather was better than expected, so the {N1:polite_gender_ref} roamed over half the county before {C1:she/he} was done. Everything from historical sites of interest to construction projects to old graveyards were visited... I don't think #EMP I've#! seen quite so much of {N2:Toponym}, to be perfectly honest.\n\n{C1} seemed in good cheer when {C1:she/he} returned to the {N3:FortifiedBuilding}, so let's hope the tour provided {C1:her/him} the education {C1:she/he} hoped, yes?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1677.desc.away:0 "Still opting not to come to the {N1:FortifiedBuilding} yet, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1677.desc.castle:0 "Evidently needing a break from the {N1:FortifiedBuilding}, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1677.desc.none:0 "Rather than spend any time at the {N1:FortifiedBuilding}, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1677.desc.start:0 "I'd heard privately from {C1:her/his} {N1:LMF_RelationToMeShort} that {C1} might have intended to use the excuse of "training" to get away from {N2:Toponym}... and that seems to be the case, as the {N3:polite_gender_ref} has spent much of the last few months carousing from one tavern to the next throughout {N4:Culture}, and I have a sneaking suspicion it would be no different had I let {C1:her/him} come to the {N5:FortifiedBuilding}.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1678.desc.one:0 "Perhaps decided that {Q1:she/he} needed to take a break from {Q1:her/his} earlier exertions, {C1}'s {N1:LMF_RelationToMeShort} has spent the last several weeks in the {N2:FortifiedBuilding} doing... well, nothing at all.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1678.desc.town:0 "Since I declined to host {C1} at the {N1:FortifiedBuilding}, {C1:she/he} mostly roamed around some of the local towns... not really attempting to #EMP do#! anything or learn anything, but more to take in the sights. Or, at least that's what I'm led to believe.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1678.desc.two:0 "I'm not exactly sure why, but {C1}'s {N1:LMF_RelationToMeShort} has spent a great deal of time in the {N2:FortifiedBuilding} doing... well, nothing at all.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1680.desc.notrain:0 "{C1}'s {N1:LMF_RelationToMeShort} came to the {N2:FortifiedBuilding} one last time today, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1680.desc.notrain.meet:0 "so I went down to the courtyard to at least see {C1:her/him} off.\n\nThe {N1:polite_gender_ref} was polite enough, and if {C1:she/he} was at all unhappy about my decision not to host {C1:her/him} at the {N2:FortifiedBuilding}, {C1:she/he} hid it well.\n\nAfter a few short pleasantries, {C1:she/he} began {C1:her/his} journey back to {N3:Toponym} and {C1:her/his} {N4:LMF_RelationToMeShort}. {C1}'s visit is now over."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1680.desc.notrain.nomeet.end:0 "So the {N1:polite_gender_ref} bid a stiff farewell to the few who were about before beginning {C1:her/his} journey back to {N2:Toponym} and {C1:her/his} {N3:LMF_RelationToMeShort}. If {C1:she/he} was at all unhappy about my decision not to host {C1:her/him} at the {N4:FortifiedBuilding}... well, we'll never know, will we? {C1}'s visit is now over."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1680.desc.train.meet.enemy:0 "and though I would rather have avoided the occasion entirely, I was still {Q1:her/his} host and this is my {N1:FortifiedBuilding}.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1680.desc.train.meet.neutral:0 "and I attended as both {Q1:her/his} host and the {F1:lady/lord} of my {N1:FortifiedBuilding}.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1681.desc.train.castle:0 "while {U1:CharMixed:direct_address_by_familiarity} didn't train {U2:CharMixed:direct_address_by_familiarity} personally, {U2:CharMixed:direct_address_by_familiarity} was shown every hospitality and given a room at the {N1:FortifiedBuilding}, spending "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1700.bastard.alive.start:0 "A young peasant {F1:woman/man} showed up at the {N1:FortifiedBuilding} gates today, hardly unusual except that this young {F1:woman/man} is apparently claiming to be {C1}'s {F2:daughter/son}!\n\nI went to see for myself and, I'll admit, {Q1:she/he} did have something of my {W1:LMF_RelationToMePossessive} look. When I summoned {C1}, he sheepishly admitted laying with a woman "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1700.bastard.dead.start:0 "A young peasant {F1:woman/man} showed up at the {N1:FortifiedBuilding} gates today, hardly unusual except that this young {F1:woman/man} is apparently claiming to be the child of my departed {N2:LMF_RelationToMeShort}, {C1}.\n\nI went to see for myself and, I'll admit, {Q1:she/he} did have something of my {W1:LMF_RelationToMePossessive} look. According to him, {C1} met {Q1:her/his} mother "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1700.bastard.me.start:0 "A young peasant {F1:woman/man} showed up at the {N1:FortifiedBuilding} gates today, hardly unusual except that this young {F1:woman/man} is apparently claiming to be my {F2:daughter/son}.\n\nI went to see for myself and, I'll admit, {Q1:she/he} did have my look. According to {Q1:her/him}, I met {Q1:her/his} mother "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1700.mother.alive.start:0 "A peasant woman showed up at the {N1:FortifiedBuilding} gates today, hardly unusual except that this woman was with a child that she apparently claims is {C1}'s {F1:daughter/son}!\n\nI went to see for myself and, I'll admit, {Q1:she/he} did have something of my {W1:LMF_RelationToMePossessive} look. When I summoned {C1}, he sheepishly admitted to recognizing the woman, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1700.mother.dead.start:0 "A peasant woman showed up at the {N1:FortifiedBuilding} gates today, hardly unusual except that this woman was with a child that she apparently claims to be the {F1:daughter/son} of my departed {N2:LMF_RelationToMeShort}, {C1}!\n\nI went to see for myself and, I'll admit, {Q1:she/he} did have something of my {W1:LMF_RelationToMePossessive} look. According to the woman, she encountered my {N2:LMF_RelationToMeShort} "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.1700.mother.me.start:0 "A peasant woman showed up at the {N1:FortifiedBuilding} gates today, hardly unusual except that this woman was with a child that she apparently claims to be mine.\n\nI went to see for myself, and vaguely remembered her "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_heir.2002.desc.beg:0 "clearly nervous but steeling {C1:herself/himself} to speak. I waved for {C1} to sit, and {C1:she/he} began. "{U1:CharMixed:spoken_address_by_familiarity}, I... I've been thinking about {U2:CharMixed:direct_address_by_familiarity}, and I... don't want to marry {Q1:her/him}."\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_heir.2004.c:0 "Banish {Q1:her/him} from the {N1:FortifiedBuilding} at once!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Lineetta lunga vietata (S10)
+# [TIER]: T2
+ lmf_heir.2050.start:0 "{U1:CharMixed:direct_address_by_familiarity} hesitated for a lengthy amount of time, perhaps not quite understanding — or believing — what I'd proposed. "You are allowing me," {Q1:she/he} repeated back carefully, "to marry... whomever I wish?"\n\nI told {Q1:her/him} that was so, at least for now, and then {Q1:she/he} took a deep breath. "Then you should know, there #EMP is #! a {F1:woman/man} who I love, and who I wish to marry."\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Lineetta lunga vietata (S10)
+# [TIER]: T2
+ lmf_heir.2051.start:0 "{U1:CharMixed:direct_address_by_familiarity} hesitated for a lengthy amount of time, perhaps not quite understanding — or believing — what I'd proposed. "You are allowing me," {Q1:she/he} repeated back carefully, "to marry... whomever I wish?"\n\nI told {Q1:her/him} that was so. {Q1:she/he} took an even deeper breath "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Lineetta lunga vietata (S10)
+# [TIER]: T2
+ lmf_heir.2052.desc.start:0 "{U1:CharMixed:direct_address_by_familiarity} hesitated for a lengthy amount of time, perhaps not quite understanding — or believing — what I'd proposed. "You are allowing me," {Q1:she/he} repeated back carefully, "to marry... whomever I wish?"\n\n{Q1:she/he} seemed pleased with that, nodded, and left. I assumed that was the last I would hear of the topic until {Q1:she/he} was ready, but {Q1:she/he} returned later that evening with "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Lineetta lunga vietata (S10)
+# [TIER]: T2
+ lmf_heir.2054.desc.start:0 "{U1:CharMixed:direct_address_by_familiarity} hesitated for a lengthy amount of time, perhaps not quite understanding — or believing — what I'd proposed. "You are allowing me," {Q1:she/he} repeated back carefully, "to marry... whomever I wish?"\n\nI told {Q1:her/him} that was so, at least for now, to which {Q1:she/he} nodded... though I noticed {Q1:she/he} was still hesitant. "Why? Do you have someone in mind?" I asked.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_interaction.1211.start:0 "You want me to marry your {N1:LMF_RelationToMeShort}? Have you gone mad?!\n\nI understand your concern for {C1}'s reputation, but I certainly don't need {C1:her/him} to be my {F1:wife/husband}!\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_interaction.1301.desc.displeased:0 "Now it was just a matter of telling {C1} about the coming visitor, and {C1:she/he} was none too happy about that.\n\n"{N1:lmf_has_relation} {U1:CharMixed:lmf_neg_reaction}" {C1:she/he} {N2:lmf_neg_reaction_type}.\n\nI tried to convince {C1:her/him} to wait before forming an opinion about {C2}, that under normal circumstances the {N3:BetrothalMarriage} arrangements would already have been finalized, but nothing I said did much good.\n\nWe'll have to wait and see how the visit goes."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_interaction.1302.desc.pleased:0 "We have accepted the invitation, and already {C1} is making preparations to leave for {N1:Toponym}.\n\nI must admit, I was relieved when {C1:she/he} responded to my choice of {C2} as {C1:her/his} potential future {F1:wife/husband} with enthusiasm.\n\n"{N2:lmf_has_relation} {U1:CharMixed:lmf_pos_reaction} But... what if {C2:she/he} doesn't like me?" {C1:she/he} asked, suddenly worried. "Does that mean we won't be married, even after I traveled all the way there?"\n\n"We shall see," I said, and then wished {C1:her/him} safe travels as {C1:her/his} retinue departed from the {N3:FortifiedBuilding}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_interaction.1302.desc.pleased.willnotwed:0 "We have accepted the invitation, and already {C1} is making preparations to leave for {N1:Toponym}.\n\nI must admit, I was relieved when {C1:she/he} responded to my choice of {C2} as {C1:her/his} potential future {F1:wife/husband} with cautious enthusiasm.\n\n"{N2:lmf_has_relation} {U1:CharMixed:lmf_pos_reaction} But... what if I don't like {C2:her/him}, after the visit is over?" {C1:she/he} asked. "Do I get a say in my future?"\n\n"We shall see," I said, and then wished {C1:her/him} safe travels as {C1:her/his} retinue departed from the {N3:FortifiedBuilding}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_interaction.1304.desc.atwar.actor:0 "Now that we are at war with {C1}, it seems highly inappropriate to continue {C2}'s visit to {N1:Toponym}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_interaction.1311.initial:0 "{C1} finally arrived at {N1:Toponym} early in the day, and was quickly greeted in the {N2:FortifiedBuilding} courtyard by none other than {C2} {C2:herself/himself}.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_interaction.1311.initial.secrep:0 "I finally arrive at {N1:Toponym} early in the day, and am quickly greeted in the {N2:FortifiedBuilding} courtyard by none other than {C1} {C1:herself/himself}.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: TITOLO_NUDO
+# [TIER]: T2
+ lmf_interaction.1311.reaction.actor.pleased:0 "{C1:she/he} seemed pleased to see me, and I thought I detected a note of approval in {C1:her/his} face as {C1:she/he} sized me up. If {C1} likes the idea of the match, that will surely make the coming visit that much easier for both of us to bear.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE
+# [MOTIVO]: Q8
+# [TIER]: T2
+ lmf_interaction.1313.desc.lunatic:0 "{C1} had been found, wandering the {N1:FortifiedBuilding} halls, laughing maniacally and with not a stitch of clothing on {C1:her/his} body.\n\nThe servants were able to eventually calm {C1:her/him} down and return {C1:her/him} to {C1:her/his} chambers, "

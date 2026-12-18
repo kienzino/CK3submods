@@ -1,0 +1,404 @@
+﻿l_spanish:
+# ==============================================================================
+# BATCH MIV BANNERMEN RESIDUI 001 (100 chiavi)
+# ==============================================================================
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [dread|E] has them [cowed|E]"
+ interactive_bannermen_desc_dread_terrified:0 "Il [dread|E] ($MIV_P_YOUR_C$) lo ha [Concept('cowed', 'terrorizzati')|E]"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [dread|E] has them [intimidated|E]"
+ interactive_bannermen_desc_dread_intimidated:0 "Il [dread|E] ($MIV_P_YOUR_C$) lo ha [Concept('intimidated', 'intimiditi')|E]"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [puppet|E]"
+ interactive_bannermen_desc_puppet:0 "È [puppet|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ #E Visibly Loyal#! [diarch|E]"
+ interactive_bannermen_desc_diarch_loyal:0 "È [diarch|E] #E apertamente leale#! ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ #E Visibly Disloyal#! [diarch|E]"
+ interactive_bannermen_desc_diarch_disloyal:0 "È [diarch|E] #E apertamente sleale#! ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ #E Contented#! [diarch|E]"
+ interactive_bannermen_desc_diarch_content:0 "È [diarch|E] #E appagato#! ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ #E Discontented#! [diarch|E]"
+ interactive_bannermen_desc_diarch_discontent:0 "È [diarch|E] #E scontento#! ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [opinion|E] of the enemy is far above $MIV_P_YOURS$"
+ interactive_bannermen_desc_prefers_enemy_far:0 "La sua [opinion|E] del nemico supera di gran lunga $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They do not share $MIV_P_YOUR$ [faith|E]"
+ interactive_bannermen_desc_faith_different:0 "Non condivide la [faith|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They follow another [rite|E] of $MIV_P_YOUR$ [faith|E]"
+ interactive_bannermen_desc_same_faith_other_rite:0 "Segue un altro [rite|E] della [faith|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [rite|E] embraces $MIV_P_YOUR$ [faith|E]"
+ interactive_bannermen_desc_faith_syncretic:0 "Il suo [rite|E] accoglie la [faith|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share only $MIV_P_YOUR$ [heritage|E]"
+ interactive_bannermen_desc_culture_heritage:0 "Condivide soltanto il [Concept('heritage', 'patrimonio culturale')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share nothing of $MIV_P_YOUR$ [culture|E]"
+ interactive_bannermen_desc_culture_alien:0 "Non condivide nulla della [culture|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They have #E High#! [cultural_acceptance|E] of $MIV_P_YOUR$ [culture|E]"
+ interactive_bannermen_desc_culture_accepted:0 "Ha un’#E alta#! [Concept('cultural_acceptance', 'accettazione culturale')|E] verso la [culture|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They have #E Moderate#! [cultural_acceptance|E] of $MIV_P_YOUR$ [culture|E]"
+ interactive_bannermen_desc_culture_medium:0 "Ha una #E moderata#! [Concept('cultural_acceptance', 'accettazione culturale')|E] verso la [culture|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They have #E Low#! [cultural_acceptance|E] of $MIV_P_YOUR$ [culture|E]"
+ interactive_bannermen_desc_culture_unaccepted:0 "Ha una #E bassa#! [Concept('cultural_acceptance', 'accettazione culturale')|E] verso la [culture|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [royal_court|E] shares $MIV_P_YOUR$ [court_language|E]"
+ interactive_bannermen_desc_court_language_shared:0 "La sua [Concept('royal_court', 'corte reale')|E] condivide la [Concept('court_language', 'lingua di corte')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_10$#!"
+ interactive_bannermen_desc_splendor_legendary:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_10$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_9$#!"
+ interactive_bannermen_desc_splendor_fabled:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_9$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_8$#!"
+ interactive_bannermen_desc_splendor_glorious:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_8$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_7$#!"
+ interactive_bannermen_desc_splendor_famous:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_7$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_6$#!"
+ interactive_bannermen_desc_splendor_significant:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_6$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_5$#!"
+ interactive_bannermen_desc_splendor_wellknown:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_5$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_4$#!"
+ interactive_bannermen_desc_splendor_reputable:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_4$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_3$#!"
+ interactive_bannermen_desc_splendor_noteworthy:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_2$#!"
+ interactive_bannermen_desc_splendor_insignificant:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_1$#!"
+ interactive_bannermen_desc_splendor_obscure:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_0$#!"
+ interactive_bannermen_desc_splendor_base:0 "$MIV_P_YOUR_C$, il [Concept('dynasty_prestige_level', 'livello di splendore')|E] è #E $game_concept_dynasty_prestige_level_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [dynasty_prestige_level|E] is greater than $MIV_P_YOURS$"
+ interactive_bannermen_desc_splendor_they_exceed:0 "Il suo [Concept('dynasty_prestige_level', 'livello di splendore')|E] è superiore a $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [dynasty_prestige_level|E] is much greater than $MIV_P_YOURS$"
+ interactive_bannermen_desc_splendor_they_far_exceed:0 "Il suo [Concept('dynasty_prestige_level', 'livello di splendore')|E] è molto superiore a $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_8_flavor$#!"
+ interactive_bannermen_desc_legit_eternal:0 "$MIV_P_YOUR_C$, il [Concept('legitimacy_level', 'livello di legittimità')|E] è #E $default_legitimacy_level_8_flavor$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $mandate_legitimacy_level_7_flavor$#!"
+ interactive_bannermen_desc_legit_cosmic:0 "$MIV_P_YOUR_C$, il [Concept('legitimacy_level', 'livello di legittimità')|E] è #E $mandate_legitimacy_level_7_flavor$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_6_flavor$#!"
+ interactive_bannermen_desc_legit_destined:0 "$MIV_P_YOUR_C$, il [Concept('legitimacy_level', 'livello di legittimità')|E] è #E $default_legitimacy_level_6_flavor$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_5_flavor$#!"
+ interactive_bannermen_desc_legit_ordained:0 "$MIV_P_YOUR_C$, il [Concept('legitimacy_level', 'livello di legittimità')|E] è #E $default_legitimacy_level_5_flavor$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_4_flavor$#!"
+ interactive_bannermen_desc_legit_true:0 "$MIV_P_YOUR_C$, il [Concept('legitimacy_level', 'livello di legittimità')|E] è #E $default_legitimacy_level_4_flavor$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_3_flavor$#!"
+ interactive_bannermen_desc_legit_rightful:0 "$MIV_P_YOUR_C$, il [Concept('legitimacy_level', 'livello di legittimità')|E] è #E $default_legitimacy_level_3_flavor$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_2_flavor$#!"
+ interactive_bannermen_desc_legit_recognized:0 "$MIV_P_YOUR_C$, il [Concept('legitimacy_level', 'livello di legittimità')|E] è #E $default_legitimacy_level_2_flavor$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_1_flavor$#!"
+ interactive_bannermen_desc_legit_aspiring:0 "$MIV_P_YOUR_C$, il [Concept('legitimacy_level', 'livello di legittimità')|E] è #E $default_legitimacy_level_1_flavor$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_0_flavor$#!"
+ interactive_bannermen_desc_legit_illegitimate:0 "$MIV_P_YOUR_C$, il [Concept('legitimacy_level', 'livello di legittimità')|E] è #E $default_legitimacy_level_0_flavor$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_5$#!"
+ interactive_bannermen_desc_prestige_exalted:0 "$MIV_P_YOUR_C$, il [Concept('prestige_level', 'livello di fama')|E] è #E $prestige_level_5$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_4$#!"
+ interactive_bannermen_desc_prestige_high:0 "$MIV_P_YOUR_C$, il [Concept('prestige_level', 'livello di fama')|E] è #E $prestige_level_4$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_3$#!"
+ interactive_bannermen_desc_prestige_illustrious:0 "$MIV_P_YOUR_C$, il [Concept('prestige_level', 'livello di fama')|E] è #E $prestige_level_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_2$#!"
+ interactive_bannermen_desc_prestige_distinguished:0 "$MIV_P_YOUR_C$, il [Concept('prestige_level', 'livello di fama')|E] è #E $prestige_level_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_0$#!"
+ interactive_bannermen_desc_prestige_none:0 "$MIV_P_YOUR_C$, il [Concept('prestige_level', 'livello di fama')|E] è #E $prestige_level_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_1$#!"
+ interactive_bannermen_desc_prestige_low:0 "$MIV_P_YOUR_C$, il [Concept('prestige_level', 'livello di fama')|E] è #E $prestige_level_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_8$#!"
+ interactive_bannermen_desc_piety_godlike:0 "$MIV_P_YOUR_C$, il [Concept('piety_level', 'livello di devozione')|E] è #E $piety_level_8$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_7$#!"
+ interactive_bannermen_desc_piety_demigod:0 "$MIV_P_YOUR_C$, il [Concept('piety_level', 'livello di devozione')|E] è #E $piety_level_7$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_6$#!"
+ interactive_bannermen_desc_piety_divine:0 "$MIV_P_YOUR_C$, il [Concept('piety_level', 'livello di devozione')|E] è #E $piety_level_6$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_5$#!"
+ interactive_bannermen_desc_piety_exalted:0 "$MIV_P_YOUR_C$, il [Concept('piety_level', 'livello di devozione')|E] è #E $piety_level_5$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_4$#!"
+ interactive_bannermen_desc_piety_high:0 "$MIV_P_YOUR_C$, il [Concept('piety_level', 'livello di devozione')|E] è #E $piety_level_4$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_3$#!"
+ interactive_bannermen_desc_piety_devoted:0 "$MIV_P_YOUR_C$, il [Concept('piety_level', 'livello di devozione')|E] è #E $piety_level_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_2$#!"
+ interactive_bannermen_desc_piety_faithful:0 "$MIV_P_YOUR_C$, il [Concept('piety_level', 'livello di devozione')|E] è #E $piety_level_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_0$#!"
+ interactive_bannermen_desc_piety_none:0 "$MIV_P_YOUR_C$, il [Concept('piety_level', 'livello di devozione')|E] è #E $piety_level_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_5$#!"
+ interactive_bannermen_desc_influence_imperious:0 "$MIV_P_YOUR_C$, il [Concept('influence_level', 'livello d’influenza')|E] è #E $influence_level_5$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_4$#!"
+ interactive_bannermen_desc_influence_authoritative:0 "$MIV_P_YOUR_C$, il [Concept('influence_level', 'livello d’influenza')|E] è #E $influence_level_4$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_3$#!"
+ interactive_bannermen_desc_influence_controlling:0 "$MIV_P_YOUR_C$, il [Concept('influence_level', 'livello d’influenza')|E] è #E $influence_level_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_2$#!"
+ interactive_bannermen_desc_influence_persuasive:0 "$MIV_P_YOUR_C$, il [Concept('influence_level', 'livello d’influenza')|E] è #E $influence_level_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_1$#!"
+ interactive_bannermen_desc_influence_influential:0 "$MIV_P_YOUR_C$, il [Concept('influence_level', 'livello d’influenza')|E] è #E $influence_level_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_0$#!"
+ interactive_bannermen_desc_influence_impotent:0 "$MIV_P_YOUR_C$, il [Concept('influence_level', 'livello d’influenza')|E] è #E $influence_level_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $crown_authority_3$#!"
+ interactive_bannermen_desc_crown_absolute:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $crown_authority_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $crown_authority_2$#!"
+ interactive_bannermen_desc_crown_high:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $crown_authority_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $crown_authority_1$#!"
+ interactive_bannermen_desc_crown_limited:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $crown_authority_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $crown_authority_0$#!"
+ interactive_bannermen_desc_crown_autonomous:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $crown_authority_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $tribal_authority_3$#!"
+ interactive_bannermen_desc_authority_tribal_3:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $tribal_authority_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $tribal_authority_2$#!"
+ interactive_bannermen_desc_authority_tribal_2:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $tribal_authority_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $tribal_authority_1$#!"
+ interactive_bannermen_desc_authority_tribal_1:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $tribal_authority_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $tribal_authority_0$#!"
+ interactive_bannermen_desc_authority_tribal_0:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $tribal_authority_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $imperial_bureaucracy_3$#!"
+ interactive_bannermen_desc_authority_imperial_3:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $imperial_bureaucracy_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $imperial_bureaucracy_2$#!"
+ interactive_bannermen_desc_authority_imperial_2:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $imperial_bureaucracy_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $imperial_bureaucracy_1$#!"
+ interactive_bannermen_desc_authority_imperial_1:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $imperial_bureaucracy_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $imperial_bureaucracy_0$#!"
+ interactive_bannermen_desc_authority_imperial_0:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $imperial_bureaucracy_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $celestial_bureaucracy_3$#!"
+ interactive_bannermen_desc_authority_celestial_3:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $celestial_bureaucracy_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $celestial_bureaucracy_2$#!"
+ interactive_bannermen_desc_authority_celestial_2:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $celestial_bureaucracy_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $celestial_bureaucracy_1$#!"
+ interactive_bannermen_desc_authority_celestial_1:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $celestial_bureaucracy_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $celestial_bureaucracy_0$#!"
+ interactive_bannermen_desc_authority_celestial_0:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $celestial_bureaucracy_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $meritocratic_bureaucracy_3$#!"
+ interactive_bannermen_desc_authority_meritocratic_3:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $meritocratic_bureaucracy_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $meritocratic_bureaucracy_2$#!"
+ interactive_bannermen_desc_authority_meritocratic_2:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $meritocratic_bureaucracy_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $meritocratic_bureaucracy_1$#!"
+ interactive_bannermen_desc_authority_meritocratic_1:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $meritocratic_bureaucracy_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $meritocratic_bureaucracy_0$#!"
+ interactive_bannermen_desc_authority_meritocratic_0:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $meritocratic_bureaucracy_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $japanese_bureaucracy_3$#!"
+ interactive_bannermen_desc_authority_japanese_3:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $japanese_bureaucracy_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $japanese_bureaucracy_2$#!"
+ interactive_bannermen_desc_authority_japanese_2:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $japanese_bureaucracy_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $japanese_bureaucracy_1$#!"
+ interactive_bannermen_desc_authority_japanese_1:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $japanese_bureaucracy_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $japanese_bureaucracy_0$#!"
+ interactive_bannermen_desc_authority_japanese_0:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $japanese_bureaucracy_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $nomadic_authority_5$#!"
+ interactive_bannermen_desc_authority_nomadic_5:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $nomadic_authority_5$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $nomadic_authority_4$#!"
+ interactive_bannermen_desc_authority_nomadic_4:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $nomadic_authority_4$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $nomadic_authority_3$#!"
+ interactive_bannermen_desc_authority_nomadic_3:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $nomadic_authority_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $nomadic_authority_2$#!"
+ interactive_bannermen_desc_authority_nomadic_2:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $nomadic_authority_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $nomadic_authority_1$#!"
+ interactive_bannermen_desc_authority_nomadic_1:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $nomadic_authority_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $mandala_decree_expansion$#!"
+ interactive_bannermen_desc_decree_expansion:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $mandala_decree_expansion$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $mandala_decree_prosperity$#!"
+ interactive_bannermen_desc_decree_prosperity:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $mandala_decree_prosperity$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $mandala_decree_reverence$#!"
+ interactive_bannermen_desc_decree_reverence:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $mandala_decree_reverence$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] has #E $mandala_decree_none$#!"
+ interactive_bannermen_desc_decree_none:0 "$MIV_P_YOUR_C$, il [realm|E] ha #E $mandala_decree_none$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $church_authority_3$#!"
+ interactive_bannermen_desc_authority_church_3:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $church_authority_3$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $church_authority_2$#!"
+ interactive_bannermen_desc_authority_church_2:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $church_authority_2$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $church_authority_1$#!"
+ interactive_bannermen_desc_authority_church_1:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $church_authority_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $church_authority_0$#!"
+ interactive_bannermen_desc_authority_church_0:0 "$MIV_P_YOUR_C$, la [law|E] del [realm|E] è #E $church_authority_0$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_1$#!"
+ interactive_bannermen_desc_piety_low:0 "$MIV_P_YOUR_C$, il [Concept('piety_level', 'livello di devozione')|E] è #E $piety_level_1$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [realm|E] recently had a [civil_war|E]"
+ interactive_bannermen_desc_recent_civilwar:0 "$MIV_P_YOUR_C$, recente [Concept('civil_war', 'guerra civile')|E] nel [realm|E]"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [capital|E] is occupied"
+ interactive_bannermen_desc_liege_capital_occupied:0 "$MIV_P_YOUR_C$, la [capital|E] è occupata"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [close_family|E] is $MIV_P_YOUR$ [hostage|E]"
+ interactive_bannermen_desc_hostage_family:0 "Un membro dei suoi [Concept('close_family', 'parenti stretti')|E] è [hostage|E] $MIV_P_YOUR$"
+

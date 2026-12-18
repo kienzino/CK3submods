@@ -1,0 +1,13 @@
+{
+  "setting_miv_accolade_artifact_stealing_enabled_desc": {
+    "en": "When an [acclaimed_knight|E] is slain in [battle|E], their equipped [accolade|E] [artifacts|E] are taken by the opposing [knight|E]#E 's#! [liege|E], and the previous [liege|E] is given an [artifact|E] [claim|E].",
+    "it_corrupted": "Quando un [acclaimed_knight|E] viene ucciso in [battle|E], i [artifacts|E] dell’[accolade|E] che aveva equipaggiati vengono presi dal [liege|E] del [knight|E] avversario, e il precedente [liege|E] ottiene una [claim|E] sul [artifact|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Fix_Audit_Finale_MIV.yml",
+    "attempts": 2,
+    "ts": "2026-11-26T12:00:04"
+  }
+}

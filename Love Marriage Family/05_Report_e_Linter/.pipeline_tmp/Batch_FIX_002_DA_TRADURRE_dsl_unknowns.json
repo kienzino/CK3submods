@@ -1,0 +1,39 @@
+{
+  "total_unique": 3,
+  "tokens": [
+    {
+      "token": "first_spouse_remarkable_comment",
+      "kind": "custom",
+      "count": 2,
+      "reasons": {
+        "mixed_branches:bare+def_art": 2
+      },
+      "examples": [
+        "lmf_spouse.101.desc.hasrem1",
+        "lmf_spouse.101.desc.hasrem2"
+      ]
+    },
+    {
+      "token": "first_random_spouse_remarkable_comment",
+      "kind": "custom",
+      "count": 1,
+      "reasons": {
+        "mixed_branches:bare+def_art": 1
+      },
+      "examples": [
+        "lmf_spouse.101.desc.hasrem0"
+      ]
+    },
+    {
+      "token": "second_spouse_remarkable_comment",
+      "kind": "custom",
+      "count": 1,
+      "reasons": {
+        "mixed_branches:bare+def_art": 1
+      },
+      "examples": [
+        "lmf_spouse.101.desc.hasrem2"
+      ]
+    }
+  ]
+}

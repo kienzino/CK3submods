@@ -1,0 +1,1 @@
+[Batch 1 su 3.yml] setting_miv_faction_threshold_80: Soglia all’80%

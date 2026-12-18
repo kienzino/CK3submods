@@ -1,0 +1,54 @@
+{
+  "total_unique": 4,
+  "tokens": [
+    {
+      "token": "[CHARACTER.GetHerHisMy]",
+      "kind": "bracket",
+      "count": 3,
+      "reasons": {
+        "unresolved_bracket:GetHerHisMy": 3
+      },
+      "examples": [
+        "refused_to_spend_time_with_me_corresponding",
+        "reprimanded_me_unjustly__spouse_corresponding",
+        "reprimanded_me_unjustly_corresponding"
+      ]
+    },
+    {
+      "token": "[CharWereWas(CHARACTER)]",
+      "kind": "bracket",
+      "count": 2,
+      "reasons": {
+        "unresolved_bracket:CharWereWas": 2
+      },
+      "examples": [
+        "rival_forced_betrothal",
+        "searched_for_me_after_lost"
+      ]
+    },
+    {
+      "token": "[CharWereWas(TARGET_CHARACTER)]",
+      "kind": "bracket",
+      "count": 2,
+      "reasons": {
+        "unresolved_bracket:CharWereWas": 2
+      },
+      "examples": [
+        "rival_forced_betrothal_corresponding",
+        "searched_for_me_after_lost_corresponding"
+      ]
+    },
+    {
+      "token": "[TARGET_CHARACTER.GetHerHisMy]",
+      "kind": "bracket",
+      "count": 2,
+      "reasons": {
+        "unresolved_bracket:GetHerHisMy": 2
+      },
+      "examples": [
+        "reprimanded_me_unjustly",
+        "reprimanded_me_unjustly_spouse"
+      ]
+    }
+  ]
+}

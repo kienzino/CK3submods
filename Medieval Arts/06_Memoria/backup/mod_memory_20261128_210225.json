@@ -1,0 +1,3324 @@
+{
+  "MA_warning_palermo_napoli": {
+    "value": "\\n\\n@alert_icon! #alert_trial Costruire sia il [GetBuildingType('MA_palace_palermo2').GetName] a Palermo sia il [GetBuildingType('MA_maschio').GetName] a Napoli ti impedirà di completare la [decision|E] [GetDecisionWithKey('empower_sicilian_parliament_decision').GetName]!#!",
+    "prev_value": "\\n\\n@alert_icon! #alert_trial Costruire sia [GetBuildingType('MA_palace_palermo2').GetName] a Palermo sia il [GetBuildingType('MA_maschio').GetName] a Napoli ti impedirà di completare la [decision|E] [GetDecisionWithKey('empower_sicilian_parliament_decision').GetName]!#!",
+    "en": "\\n\\n@alert_icon! #alert_trial Constructing both the [GetBuildingType('MA_palace_palermo2').GetName] in Palermo and the [GetBuildingType('MA_maschio').GetName] in Napoli will prevent you from completing the [GetDecisionWithKey('empower_sicilian_parliament_decision').GetName] [decision|E]!#!",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "7ee67d4c241f",
+    "source": "argon",
+    "warnings": []
+  },
+  "game_rule_category_MedievalArts": {
+    "value": "Arti medievali",
+    "prev_value": null,
+    "en": "Medieval Arts",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "849bd826c5b6",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_alhambra1": {
+    "value": "Forte Rosso",
+    "prev_value": null,
+    "en": "Red Fort",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "85c26d859c40",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_alhambra2": {
+    "value": "Nuova Cittadella",
+    "prev_value": null,
+    "en": "New Citadel",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "fc9b89c532de",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_alhambra3": {
+    "value": "Cortili e giardini",
+    "prev_value": null,
+    "en": "Courtyards and Gardens",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "acb5e63b158b",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_alhambra4": {
+    "value": "Corte dei Leoni",
+    "prev_value": null,
+    "en": "Court of the Lions",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "d2d9de6e6bdd",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_ashoka_glossary": {
+    "value": "Il terzo imperatore Maurya, noto per la sua conversione da spietato guerrafondaio a sovrano illuminato che promosse il buddhismo e vaste attività missionarie.",
+    "prev_value": null,
+    "en": "The third Mauryan emperor, known for his conversion from a brutal warmonger to an ethical ruler who championed Buddhism and extensive missionary activities.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "8f8169e44dac",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_ashoka_palace1": {
+    "value": "Rovine del Palazzo di Ashoka",
+    "prev_value": null,
+    "en": "Ruins of Ashoka's Palace",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "a14d6ad295da",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_aula_regia_glossary": {
+    "value": "La grande sala delle udienze e del trono dei palazzi imperiali, ispirata a quelle un tempo presenti a Roma. Solitamente è un’ampia aula longitudinale a navata unica con un’abside a un’estremità.",
+    "prev_value": null,
+    "en": "The great audience and throne hall of imperial palaces, inspired by those once found in Rome. Typically a large, longitudinal, single-nave hall with an apse at one end.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "503a14454499",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_avignon_palace1": {
+    "value": "Palazzo Vecchio",
+    "prev_value": null,
+    "en": "Old Palace",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c4f58bb743e2",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_avignon_palace2": {
+    "value": "Palazzo Nuovo",
+    "prev_value": null,
+    "en": "New Palace",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "33fac72df83e",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_cassaro_glossary": {
+    "value": "Il nucleo più interno di Palermo, l’antico quartiere fenicio e greco fortificato su ogni lato. Il suo nome deriva dal termine latino per castello, #italic Castrum#!, ulteriormente adattato dall’arabo #italic al Qasr#!.",
+    "prev_value": null,
+    "en": "The innermost core of Palermo, the ancient Phoenician and Greek quarter fortified on each side. Its name comes from the latin word for castle, #italic Castrum#!, further adapted from the arabic #italic al Qasr#!.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6807260acb5a",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_cave_patriarchs2": {
+    "value": "Santuario dei Patriarchi",
+    "prev_value": null,
+    "en": "Sanctuary of the Patriarchs",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "662366b56d67",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_cavea_glossary": {
+    "value": "Dal termine latino che indica un recinto, è la gradinata semicircolare destinata agli spettatori di un teatro o anfiteatro romano.",
+    "prev_value": null,
+    "en": "From the latin word for enclosure, it is the tiered, semicircular seating area of a Roman theater or amphitheater.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "dd12741e5ec1",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_cologne_cathedral1": {
+    "value": "Vecchia Cattedrale di Colonia",
+    "prev_value": null,
+    "en": "Old Cathedral of Cologne",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "767a586fd370",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_cologne_cathedral2": {
+    "value": "Guglie gemelle di Colonia",
+    "prev_value": null,
+    "en": "Twin Spires of Cologne",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6cb7cc9d20b8",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_daulatabad_glossary": {
+    "value": "La Dimora della Ricchezza.",
+    "prev_value": null,
+    "en": "The Adobe of Wealth.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "96183b2bae3a",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_devagiri_glossary": {
+    "value": "Dal sanscrito, significa \\\"Collina degli Dèi\\\".",
+    "prev_value": null,
+    "en": "From Sanskrit, meaning \\\"Hill of the Gods\\\".",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "699ae15b5495",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_duomo_glossary": {
+    "value": "Derivante dal latino #italic domus#!, ossia \\\"casa\\\" di Dio, il Duomo è la chiesa principale di una città italiana. Spesso tradotto erroneamente come \\\"cattedrale\\\", non deve necessariamente ospitare un vescovo per ricevere tale titolo",
+    "prev_value": null,
+    "en": "Deriving from the Latin #italic domus#!, meaning the \\\"house\\\" of God, the Duomo is the main church of an Italian town. Often erroneously translated as \\\"cathedral\\\", it in fact does not necessarily have to host a bishop in order to receive the title",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "33954ed25672",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_gommateshwara2": {
+    "value": "Colosso di Gommateshwara",
+    "prev_value": null,
+    "en": "Gommateshwara Colossus",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "74218dbf606f",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_hypostyle_glossary": {
+    "value": "Un tipo di struttura architettonica in cui il tetto è sorretto da file di colonne, creando un ampio spazio interno aperto.",
+    "prev_value": null,
+    "en": "A type of architectural design where the roof is supported by rows of columns, creating a large, open interior space.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "e6b6117b1a89",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_ile_de_la_cite1": {
+    "value": "Palazzo Carolingio",
+    "prev_value": null,
+    "en": "Carolingian Palace",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "fdd0cfbfb169",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_ile_de_la_cite2": {
+    "value": "Palazzo Gotico",
+    "prev_value": null,
+    "en": "Gothic Palace",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "13eeeb7efb58",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_knossos_ruins": {
+    "value": "Rovine di Cnosso",
+    "prev_value": null,
+    "en": "Ruins of Knossos",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "fda12ad7e8ec",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_lysa_gora2": {
+    "value": "Monastero della Santa Croce",
+    "prev_value": null,
+    "en": "Holy Cross Monastery",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "d6c1a4710892",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_mainz_cathedral1": {
+    "value": "Quartiere episcopale",
+    "prev_value": null,
+    "en": "Episcopal Quarter",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b8c446099015",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_mainz_cathedral2": {
+    "value": "Duomo di Magonza",
+    "prev_value": null,
+    "en": "Dom of Mainz",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "8140e188b842",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_mandapa": {
+    "value": "Una sala o padiglione a pilastri nell’architettura indiana, che funge da spazio di transizione e ingresso a un tempio.",
+    "prev_value": null,
+    "en": "A pillared hall or pavilion in Indian architecture, acting as a transitional space, an entrance to a temple.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "93514732bef7",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_must_be_abrahamic": {
+    "value": "Il [holder|E] deve appartenere alla [religious_family|E] $rf_abrahamic$",
+    "prev_value": null,
+    "en": "The [holder|E] must be of the $rf_abrahamic$ [religious_family|E]",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "54c23284045b",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_orange_theater1": {
+    "value": "Rovine del Teatro di Orange",
+    "prev_value": null,
+    "en": "Ruins of the Orange Theater",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6cb5ce6f1d78",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_palace_balarm1": {
+    "value": "Ville di Balarm",
+    "prev_value": null,
+    "en": "Villas of Balarm",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "685711fe9eee",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_palace_balarm2": {
+    "value": "Palazzo di Balarm",
+    "prev_value": null,
+    "en": "Palace of Balarm",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "87e8485bcff8",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_palace_palermo1": {
+    "value": "Ville di Palermo",
+    "prev_value": null,
+    "en": "Villas of Palermo",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "5ea0c14e5fd2",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_palace_panormus1": {
+    "value": "Ville di Panormus",
+    "prev_value": null,
+    "en": "Villas of Panormus",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "87140ce2d6d0",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_palace_panormus2": {
+    "value": "Palazzo di Panormus",
+    "prev_value": null,
+    "en": "Palace of Panormus",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6e7fbc234416",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_peel_castle2": {
+    "value": "Sala di San Patrizio",
+    "prev_value": null,
+    "en": "Saint Patrick's Hall",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "74a86abf4aad",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_prague_castle1": {
+    "value": "Sede principesca di Praga",
+    "prev_value": null,
+    "en": "Princely Seat of Prague",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "453343dde0ef",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_prague_castle2": {
+    "value": "Castello Reale di Praga",
+    "prev_value": null,
+    "en": "Royal Castle of Prague",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b629b6e4a7a9",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_qutb_complex1": {
+    "value": "Pilastro di ferro",
+    "prev_value": null,
+    "en": "Iron Pillar",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "1f98b86cd257",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_qutb_complex2": {
+    "value": "Grande moschea di Delhi",
+    "prev_value": null,
+    "en": "Great Masjid of Delhi",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "4dadd86591bf",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_sigiriya1": {
+    "value": "Rovine di Sigiriya",
+    "prev_value": null,
+    "en": "Ruins of Sigiriya",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "506878eccc4d",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_sigiriya2": {
+    "value": "Sigiriya restaurata",
+    "prev_value": null,
+    "en": "Restored Sigiriya",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "610cbfa01424",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_sigiriya_glossary": {
+    "value": "Un termine singalese che si traduce letteralmente come \\\"la Roccia del Leone\\\".",
+    "prev_value": null,
+    "en": "A Sinhala word, literally translating to \\\"the Lion Rock\\\".",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c7b9af20601a",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 59 -> 79 car. (+20, soglia ~71)"
+    ]
+  },
+  "MA_spolia_glossary": {
+    "value": "Elementi architettonici reimpiegati da edifici più antichi, spesso usati per trasmettere un senso di continuità e legittimità. È un fenomeno tipico, ma non esclusivo, delle rovine romane in tutto il Mediterraneo",
+    "prev_value": null,
+    "en": "Architectural elements that have been repurposed from older buildings, often used to convey a sense of continuity and legitimacy. It is typical, but not exclusive, to Roman ruins across the Mediterranean",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "d64a9548d452",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_sripada_glossary": {
+    "value": "Un termine singalese che significa \\\"impronta sacra\\\", che secondo la tradizione fu lasciata sulla montagna dal Buddha stesso.",
+    "prev_value": null,
+    "en": "A Sinhala word, it means \\\"sacred footprint\\\", traditionally believed to have been left on the mountain by the Buddha himself.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "dd49b04d460a",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_strasbourg_cathedral1": {
+    "value": "Cattedrale di Strasburgo",
+    "prev_value": null,
+    "en": "Strasbourg Cathedral",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "19e6b3f83cf6",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_stupa_glossary": {
+    "value": "Una struttura a cupola contenente reliquie, utilizzata come luogo di meditazione e devozione nella pratica buddhista. I primi stupa erano semplici tumuli e la loro forma e funzione si sono evolute nel tempo fino a influenzare l’architettura buddhista in tutta l’Asia, incluse forse le pagode.",
+    "prev_value": null,
+    "en": "A dome-shaped structure containing relics, used as a place of meditation and devotion in Buddhist practice. Early stupas were simple mounds, and their shape and function has evolved over time to influence Buddhist architecture all over Asia, including, possibly, pagodas.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b96d55c3fa36",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_szekesfehervar_basilica1": {
+    "value": "Basilica Reale di Székesfehérvár",
+    "prev_value": null,
+    "en": "Royal Basilica of Székesfehérvár",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "e711d6dcd087",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_szekesfehervar_basilica2": {
+    "value": "Grande Coro di Székesfehérvár",
+    "prev_value": null,
+    "en": "Great Choir of Székesfehérvár",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "29c5e03b772f",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_trajan_arch2": {
+    "value": "Arco anconetano",
+    "prev_value": null,
+    "en": "Anconetan Arch",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "9becdeb2bdd0",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_tsarevets_glossary": {
+    "value": "Città degli Zar, un nome che evoca le aspirazioni imperiali e l’autorità divina dei sovrani che governano da questa roccaforte elevata.",
+    "prev_value": null,
+    "en": "City of the Tsars, a name that evokes the imperial aspirations and divine authority of the rulers who govern from this elevated stronghold.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "a43d99fd3f97",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_tsarevgrad1": {
+    "value": "Antica fortezza di Turnovo",
+    "prev_value": null,
+    "en": "Old Fort of Turnovo",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "4b0228d3d104",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_tumulus_glossary": {
+    "value": "Un cumulo di terra e pietre che forma una colossale cupola sopra una tomba. Utilizzati da molte culture, specialmente dalle società antiche, i #bold tumuli#! sono testimonianze austere e monumentali dello scorrere del tempo.",
+    "prev_value": null,
+    "en": "An earthen mound of ground and stone forming a colossal dome over a tomb. Used by many cultures - especially of Ancient societies - #bold tumuli#! are sombre and monumental testimonies to the passing of Time.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "275dde9641ce",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_vihara": {
+    "value": "Un tipo di tempio buddhista che offre alloggi per i monaci. Nell’architettura indiana indica più specificamente una sala centrale con celle collegate a essa.",
+    "prev_value": null,
+    "en": "A type of Buddhist temple offering living quarters for monks. In Indian architecture, it more specifically refers to a central hall with cells connected to it.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "9bf46473524c",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_vimana_glossary": {
+    "value": "Un’alta sovrastruttura curvilinea che si erge direttamente sopra il santuario interno dei templi indiani, spesso ornata da intricati intagli e decorazioni. Nel Nord questo stile è noto come #italic shikhara#!, mentre nell’India meridionale e nell’Odisha è chiamato #italic vimana#!.",
+    "prev_value": "Una alta sovrastruttura curvilinea che si erge direttamente sopra il santuario interno dei templi indiani, spesso ornata da intricati intagli e decorazioni. Nel Nord questo stile è noto come #italic shikhara#!, mentre nell’India meridionale e nell’Odisha è chiamato #italic vimana#!.",
+    "en": "A tall, curved superstructure that rises directly above the inner sanctum of Indian temples, often adorned with intricate carvings and decorations. In the North, this style is known as #italic shikhara#!, while in South India and Odisha it is referred to as #italic vimana#!.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "b8766fe25d19",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_walls_carcassonne1": {
+    "value": "Antiche mura di Carcassonne",
+    "prev_value": null,
+    "en": "Ancient Walls of Carcassonne",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3494d88f236a",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_walls_carcassonne2": {
+    "value": "Doppie mura di Carcassonne",
+    "prev_value": null,
+    "en": "Double Walls of Carcassonne",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c9c0eb77cb17",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_abu_simbel_desc": {
+    "value": "Statue colossali, scolpite dagli antichi faraoni molte generazioni fa, emergono da queste dune rocciose, con dimensioni ancora ineguagliate in tutto il mondo. \\nChiunque assista alla loro maestosità, che sia un semplice viaggiatore o un grande re, non può fare a meno di lasciarsi ispirare dalla storia che raccontano.",
+    "prev_value": null,
+    "en": "Colossal statues, carved by the ancient Pharaohs many generations ago, protrude from these rocky dunes, their size still unrivalled anywhere in the world. \\nAny witness to their majesty, be they simple travellers or great kings, cannot help but be inspired by the story they tell.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "7cf62ce13d5d",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_adina_mosque": {
+    "value": "Moschea Adina",
+    "prev_value": null,
+    "en": "Adina Mosque",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "384134510f91",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_adina_mosque_desc": {
+    "value": "Vasta moschea [Glossary('ipostila','MA_hypostyle_glossary')] in mattoni e pietra, l’Adina è organizzata attorno a un grande cortile rettangolare circondato da portici e file di campate a cupola. La sua sala di preghiera è coperta da una monumentale volta a botte, che richiama le forme imperiali della Persia. Pietre scolpite di [Glossary('spoglio','MA_spolia_glossary')] e fiori in terracotta adornano le mura esterne.",
+    "prev_value": null,
+    "en": "A vast [Glossary('hypostyle','MA_hypostyle_glossary')] mosque of brick and stone, the Adina is organized around a great rectangular courtyard surrounded by arcades and rows of domed bays. Its prayer hall is covered by a monumental barrel vaulting, recalling imperial forms of Persia. Carved stone [Glossary('spolia','MA_spolia_glossary')] and terracotta flowers adorn the outer walls.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "7c0145189c7d",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_aetna_desc": {
+    "value": "Il più grande dei vulcani ardenti del mondo antico, il monte Etna svetta trionfante sulla fertile isola di Sicilia, mentre le sue ceneri arricchiscono notevolmente il suolo circostante. \\nLeggende e miti permeano il suo respiro da millenni, narrando di come il dio Efesto forgiasse le sue divine creazioni nel cuore della montagna infernale.",
+    "prev_value": null,
+    "en": "The greatest of the fiery volcanoes of the ancient world, mount Aetna towers triumphant over the fertile island of Sicily, its ashes enriching the nearby soil significantly. \\nLegends and myths have been seeped in its breath for millenia, of how the god Hephaestus forged his divine creations in the heart of the infernal mountain.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "7e4a168338dc",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_alhambra1_desc": {
+    "value": "Sul dolce colle della Sabika, le mura rosse dell’Alhambra vegliano su Granada e sulla sua fertile pianura. Al loro riparo, i sovrani della città trovano rifugio dai nemici e dalla calura del sole estivo, mentre torri e merlature proclamano il loro dominio sulle terre sottostanti.",
+    "prev_value": null,
+    "en": "Upon the gentle Sabika hill, the red walls of the Alhambra watch over Granada and its fertile plain. Within their embrace, the rulers of the city find shelter from their foes and the heat of the summer sun, while towers and battlements proclaim their command over the lands below.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "91dd055bfd4f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_alto_douro": {
+    "value": "Vigneti dell’Alto Douro",
+    "prev_value": null,
+    "en": "Alto Douro Vineyards",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f82e0a65be01",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_alto_douro_desc": {
+    "value": "Vigneti terrazzati scavati nelle ripide colline della valle del Douro, dove muretti a secco trattengono la terra e incanalano il sole. Impiantati per la prima volta in epoca romana, questi vigneti producono da lungo tempo vini scuri e corposi, trasportati lungo il fiume verso i mercati costieri e le corti straniere.",
+    "prev_value": null,
+    "en": "Terraced vineyards carved into the steep hills of the Douro Valley, where stone walls hold the earth and channel the sun. First planted in Roman times, the vineyards have long produced strong, dark wines, carried downriver to coastal markets and foreign courts.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "05a06950eaf4",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_alturaif": {
+    "value": "Palazzo di al-Turaif",
+    "prev_value": null,
+    "en": "Al-Turaif Palace",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "1c3a3ec87bc8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_alturaif_desc": {
+    "value": "Edificato nel corso delle generazioni in uno dei luoghi più inospitali del Creato, questo palazzo è un simbolo di determinazione e pietà. \\nCircondato da una lunga cinta muraria, alti palazzi in mattoni crudi e un giardino irrigato offrono riparo anche dal calore più torrido e fungono da importante deposito di rifornimenti per il suo detentore.",
+    "prev_value": null,
+    "en": "Built through generations in one of the most unhospitable places in Creation, this palace is a symbol of determination and piety. \\nSurrounded by a long set of walls, tall mudbrick palaces and an irrigated garden offer refuge from even the most scorching heat, and work as an important supply depot for its holder.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f9a7db4db58e",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_amaravati_stupa_desc": {
+    "value": "Un grande e antico [Glossary('stupa','MA_stupa_glossary')] rivestito di lastre di calcare bianco, il più maestoso dell’India dravidica. Vivaci rilievi narrativi sono scolpiti nella muratura e raffigurano la vita del Buddha e scene di devozione entro medaglioni e fregi, mentre portali segnano gli accessi cardinali, regolando il percorso rituale attorno al tumulo sacro.",
+    "prev_value": null,
+    "en": "A great, ancient [Glossary('stupa','MA_stupa_glossary')] clad in white limestone panels, the greatest in Dravidian India. Colourful narrative reliefs are carved into the brickwork, depicting the life of the Buddha and scenes of devotion within medallions and friezes, while gateways mark the cardinal approaches, organizing ritual movement around the sacred mound.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "400f805d232f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_aquae_sulis_ruins": {
+    "value": "Rovine di Aquae Sulis",
+    "prev_value": null,
+    "en": "Ruins of Aquae Sulis",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3c3c230d7d7e",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_aquae_sulis_ruins_desc": {
+    "value": "#low L’opera dei giganti va in rovina#! \\nAttorno alla sorgente sacra fumante giacciono i resti infranti di Aquae Sulis, dove un tempo i Romani eressero grandi terme e templi in pietra squadrata. Mura diroccate, archi crollati e sale allagate tracciano ancora la pianta ordinata dell’antico complesso, mentre le sue acque calde continuano a scorrere fra pellegrini e abitanti radunati tra le rovine.",
+    "prev_value": null,
+    "en": "#low The work of giants is decaying#! \\nAround the steaming sacred spring lie the shattered remains of Aquae Sulis, where the Romans once raised great baths and temples of dressed stone. Broken walls, fallen arches, and flooded chambers still mark the ordered plan of the ancient complex, its warm waters continuing to flow as pilgrims and townsfolk gather among the ruins.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "150e75a6857b",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ararat_desc": {
+    "value": "Vasto massiccio vulcanico che si erge con due vette gemelle sulle pianure circostanti, il monte Ararat domina l’orizzonte con le nevi perenni sulla cima. Venerato da regni e fedi diverse, è legato dall’antica tradizione al luogo in cui si posò l’Arca di Noè, conferendo sacra autorità e solenne presenza alle terre ai piedi dei suoi pendii.",
+    "prev_value": null,
+    "en": "A vast volcanic massif rising in twin peaks above the surrounding plains, Mount Ararat dominates the horizon with perpetual snow upon its summit. Revered across kingdoms and faiths, it is bound to ancient tradition as the resting place of Noah’s Ark, lending sacred authority and solemn presence to the lands beneath its slopes.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "9c41a8243feb",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_arles_amphiteatre_desc": {
+    "value": "Costruita secoli fa, questa imponente arena rimane il centro della vita di Arles. \\nDalle sue mura di pietra i cittadini hanno ricavato torri, cappelle e abitazioni, vivendo sul terreno sabbioso dove un tempo i gladiatori si massacravano per spettacolo.",
+    "prev_value": null,
+    "en": "Constructed centuries ago, this massive arena remains the centre of life in Arles. \\nOut of its stone walls the townsmen have carved towers, chapels and their homes, living on the sandy field where the gladiators once slaughtered each other for sport.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "9f066b5b0fbe",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ashoka_palace1": {
+    "value": "Palazzo di Ashoka",
+    "prev_value": null,
+    "en": "Ashoka's Palace",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "1820f2fcea8b",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_athenaion_desc": {
+    "value": "Edificata all’interno dell’antico Tempio di Atena, questa chiesa conserva gran parte della struttura classica originaria. Le pareti interne del tempio sono state aperte per ricavare un’ampia navata, mentre le grandi colonne doriche e i muri perimetrali restano ben visibili, racchiudendo uno dei più insigni monumenti del passato classico della Sicilia.",
+    "prev_value": null,
+    "en": "Built within the ancient Temple of Athena, this church preserves much of the original ancient structure. The inner walls of the temple have been opened to create a broad nave, while the great Doric columns and outer walls remain clearly visible, enclosing one of the finest monuments of Sicily's classical past.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ba5375b6592d",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_aula_palatina_desc": {
+    "value": "Una colossale aula in mattoni fatta costruire da Costantino il Grande per il proprio #italic palatium#!. \\nDi dimensioni imponenti, con pochi eguali nel continente, dimostra un livello di maestria ingegneristica che può sempre fungere da fonte d’ispirazione.",
+    "prev_value": null,
+    "en": "A colossal brick hall constructed by Constantine the Great for his own #italic palatium#!. \\nIt is massive in size, with few equals in the continent, and shows a level of engineering prowess that can always be a source of inspiration.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "51c89a5e6f58",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_avignon_palace1": {
+    "value": "Palazzo di Avignone",
+    "prev_value": null,
+    "en": "Palace of Avignon",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "be5a4b8519ce",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_avignon_palace1_desc": {
+    "value": "Erto su uno sperone roccioso sopra il Rodano, questo grande palazzo-fortezza è sede di una corte raffinata e potente. Le sue sale, le torri e le cappelle a volta uniscono solidità ed eleganza nelle linee, mentre messi, artigiani e mercanti affollano le vie sottostanti, attratti dalla ricchezza e dall’autorità dei suoi signori.",
+    "prev_value": null,
+    "en": "Rising on a rocky outcrop above the Rhône, this great palace-fortress is the seat of a refined and powerful court. Its halls, towers and vaulted chapels are strong and elegant in their lines, while envoys, artisans and merchants crowd the streets below, drawn by the wealth and authority of its rulers.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6fd6e5868823",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_axum_stelae": {
+    "value": "Campo delle stele",
+    "prev_value": null,
+    "en": "Stelae Field",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "a5661226a693",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_axum_stelae_desc": {
+    "value": "Tre stele colossali sono tutto ciò che resta della un tempo potente Axum, eppure proiettano ancora una lunga ombra sulla cultura regale di queste terre. \\nScolpite in pietra lavorata, mostrano tuttora sulla superficie i rilievi che secondo alcuni raffigurano le #italic Porte del Paradiso#!.",
+    "prev_value": null,
+    "en": "Three colossal stelae are all that remains of the once mighty Aksum, and yet they still cast a long shadow over the regnal culture of these lands. \\nCarved out of dressed stone, one can still see the reliefs on their surface, to some showing the #italic Gates of Heaven#!.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "4222d0a8b58e",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_baalbek": {
+    "value": "Tempio di Giove",
+    "prev_value": null,
+    "en": "Temple of Jupiter",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "a8a6eb8e681a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_baalbek_desc": {
+    "value": "Il tempio principale di Baalbek era un tempo uno dei più grandi al mondo e dominava la fertile valle. \\nDa allora numerose incursioni e assedi hanno danneggiato il gigantesco santuario, spezzandone le colonne o portandole verso città lontane, ma le rovine incantano ancora i viaggiatori provenienti da ogni angolo della terra.",
+    "prev_value": null,
+    "en": "The main temple of Baalbek was once one of the largest in the world, towering over the fertile valley. \\nSince then many raids and sieges have damaged the gargantuan temple, its columns shattered or carried to distant cities, but the ruin still enchants travellers from every corner of the world.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "5a6cccf12e46",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_bahla_fort": {
+    "value": "Forte di Bahla",
+    "prev_value": null,
+    "en": "Bahla Fort",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3615edf7ea2f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_bahla_fort_desc": {
+    "value": "Questo immenso castello in mattoni crudi è stato costruito sulle alture circostanti per proteggere la preziosa oasi di Bahla. \\nLe sue mura intricate riparano dai nemici e dal caldo torrido una rete di canali d’irrigazione e un magnifico palmeto da datteri, destinati a conferire grande prestigio al suo protettore.",
+    "prev_value": null,
+    "en": "This immense mudbrick castle has been constructed to protect the precious Bahla oasis, from atop the heights of the approaching highlands. \\nIts intricate walls shield from enemies and the scorching heat a series of irrigation systems and a magnificent plantation of dates palm trees, sure to grant great prestige to its protector.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ee07ff239d46",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_baths_hisham": {
+    "value": "Terme di Hisham",
+    "prev_value": null,
+    "en": "Baths of Hisham",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "cfd6a5465121",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_baths_hisham_desc": {
+    "value": "Parte di un più ampio complesso palaziale, queste terme si articolano in una sequenza di ambienti freddi, tiepidi e caldi, alimentati da un sistema a ipocausto e coperti da volte in pietra. I pavimenti sono riccamente decorati con mosaici geometrici e figurativi, tra cui spicca il grande tappeto musivo con alberi e animali, eseguito con tessere finissime e composizione accurata.",
+    "prev_value": null,
+    "en": "Part of a larger palace complex, these baths are laid out in a sequence of cold, warm, and hot chambers, supplied by a hypocaust system and vaulted in stone. Their floors are richly covered in geometric and figural mosaics, most notably the great pavement of trees and animals, executed with fine tesserae and careful composition.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "edb7a18ca9fc",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_belfort": {
+    "value": "Torre civica di Bruges",
+    "prev_value": null,
+    "en": "Belfry of Bruges",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6c676eb4f511",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_belfort_desc": {
+    "value": "La splendida torre civica gotica che svetta sulla piazza del mercato di Bruges, scandendo la vita dell’intera città. È un’enorme torre adorna di guglie e statue, costruita in mattoni e pietra con pianta rettangolare che si eleva in un ordine superiore ottagonale, dove sono custodite le campane.",
+    "prev_value": null,
+    "en": "The stunning Gothic belfry soaring over the marketplace of Bruges, dictating life for the entire city. It is an enormous tower covered in spires and statues and has been constructed out of brick and stone with a rectangular plan rising into an octagonal upper stage, where the bells are held.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "40fd4d576aad",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_belogradchik_fort": {
+    "value": "Fortezza di Belogradchik",
+    "prev_value": null,
+    "en": "Belogradchik Fortress",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "54dff34ce25a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_belogradchik_fort_desc": {
+    "value": "Incastonata tra imponenti formazioni rocciose, questa fortezza sembra emergere dalla terra stessa, con le mura che crescono senza soluzione di continuità dalla fredda pietra rossa della montagna. Gli eleganti pinnacoli si innalzano maestosi avvolgendo la rocca su tre lati e rendendola pressoché inespugnabile. \\nLa gente del posto narra una storia antica quanto il tempo, di un gigante della foresta vicina che ammassò le pietre a mani nude, e di un monastero inghiottito dalle rocce per castigo divino.",
+    "prev_value": null,
+    "en": "Nestled among towering rock formations, this fortress seems to emerge from the earth itself, its walls seamlessly growing out of the mountain's cold, red stone. The elegant chimneys rise tall and engulf the fortress from three sides, rendering it virtually impregnable. \\nLocals tell of a tale as old as time, of a giant from the nearby forest who piled the stones high up with his bare hands, and of a monastery that was devoured by the rocks as divine punishment.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "aa6c3d4f202a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_boyana_church": {
+    "value": "Chiesa di Boyana",
+    "prev_value": null,
+    "en": "Boyana Church",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "dd8fd08758e5",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_boyana_church_desc": {
+    "value": "Questa umile chiesa può apparire dimessa a un primo sguardo, appartata in un villaggio rurale sperduto tra campi dorati, con i suoi semplici mattoni che si fondono con il paesaggio circostante. \\nEppure, dietro l’aspetto modesto si cela un tesoro impareggiabile, nascosto agli occhi del mondo: il cuore del tempio è ornato da affreschi di bellezza mozzafiato, ogni pennellata testimonianza d’ispirazione divina. Le tonalità azzurre, rosse e dorate si fondono e i santi danzano al tremolio delle fiamme delle candele, nel più mistico degli spettacoli.",
+    "prev_value": null,
+    "en": "This humble church might seem unassuming at first glance, secluded in a rural town lost between golden fields, its simple brickwork blending with the surrounding landscape. \\nYet within its modest exterior lies a treasure beyond compare, hidden from the eyes of the world, the heart of the temple is adorned with frescoes of breathtaking beauty, each brushstroke a testament to divine inspiration. The blue, red, golden hues blend together and the saints dance with the flaking of the candles' flames, in the most mystical of spectacles.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "9dfd034837a8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_burgos_cathedral": {
+    "value": "Cattedrale di Burgos",
+    "prev_value": null,
+    "en": "Burgos Cathedral",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "2009b46f13b8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_burgos_cathedral_desc": {
+    "value": "Edificata da maestranze provenienti da entrambi i versanti dei Pirenei, questa magnifica cattedrale è uno dei massimi esempi di questo nuovo e moderno stile architettonico. \\nLe sue torri si slanciano alte verso il cielo, mentre le ampie cappelle e i deambulatori guidano i pellegrini da una reliquia all’altra, ricoperte d’oro e offerte e vegliate dallo sguardo austero dei numerosi santi scolpiti.",
+    "prev_value": null,
+    "en": "Constructed by artisans from both sides of the Pyrenees, this magnificent cathedral is one of the foremost examples of this new, modern style of church-building. \\nIts towers rise far into the sky, and its cavernous chapels and corridors guide pilgrims from one relic to another, covered in offerings and gold and overseen by the alterous sight of the many sculpted saints.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "36f2ae46cdd9",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_carnac_stones_desc": {
+    "value": "Centinaia di enormi pietre sono sparse per la pianura, disposte in file ordinate che si estendono verso l’orizzonte. Erette in un’epoca remota oltre la memoria, il loro vero scopo si è perduto tra leggende e racconti.",
+    "prev_value": null,
+    "en": "Hundres of massive stones are scattered across the plain, set in ordered rows stretching toward the horizon. Raised in a distant age beyond memory, their true purpose has been lost to legends and tales.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "e9aed3e01fbc",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_castel_monte_desc": {
+    "value": "Un elegante padiglione di caccia sulla cima di una dolce collina pugliese. \\nPresenta un disegno unico a pianta ottagonale con torri ottagonali a ogni angolo, in una sintesi di architettura classica e gotica. \\nIl suo esterno austero e geometrico contrasta nettamente con gli interni sfarzosamente arredati di arazzi, tappeti, dipinti e capitelli.",
+    "prev_value": null,
+    "en": "An elegant hunting lodge atop a gentle Apulian hill. \\nIt has a unique design with an octagonal plan and octagonal towers at each corner, a mixture of Classical and Gothic architecture. \\nIts sombre, geometrical exterior is in stark contrast to the lavishly furnished interior of tapestries, rugs, paintings and capitals.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ea4eb619b55a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_cave_patriarchs1": {
+    "value": "Tomba dei Patriarchi",
+    "prev_value": null,
+    "en": "Cave of the Patriarchs",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "805d20e6ad23",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_cave_patriarchs1_desc": {
+    "value": "Sopra la grotta in cui si ritiene riposino Abramo, Isacco, Giacobbe e le loro famiglie si erge il grande recinto erodiano in pietra calcarea finemente lavorata. Entro le sue solide mura, templi e luoghi di preghiera testimoniano la devozione di ebrei, cristiani e musulmani, attirando pellegrini verso le sacre sepolture sottostanti.",
+    "prev_value": null,
+    "en": "Above the cave where Abraham, Isaac, Jacob, and their families are believed to rest rises the great Herodian enclosure of finely dressed limestone. Within its sturdy walls, temples and places of prayer mark the devotion of Jews, Christians, and Muslims alike, drawing pilgrims to the sacred tombs beneath.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6b474bf95dd5",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_cefalu_duomo_desc": {
+    "value": "Dominando le rupi calcaree di Cefalù, questo [Glossary('Duomo','MA_duomo_glossary')] fonde le forme possenti dell’architettura normanna con decorazioni bizantine e islamiche. Le sue massicce torri gemelle fiancheggiano un’ampia facciata occidentale, mentre lo spazioso interno culmina in un grande mosaico sopra il presbiterio, dall’oro scintillante, che proclama sia l’autorità regale sia la maestà divina.",
+    "prev_value": null,
+    "en": "Towering over the limestone cliffs of Cefalù, this [Glossary('Duomo','MA_duomo_glossary')] combines the robust forms of Norman architecture with Byzantine and Islamic decorations. Its massive twin towers flank a broad west front, while the spacious interior culminates in a great mosaic above the sanctuary, of shimmering gold, proclaiming both royal authority and divine majesty.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "d6f5912bdef9",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_chartres_cathedral": {
+    "value": "Cattedrale di Chartres",
+    "prev_value": null,
+    "en": "Chartres Cathedral",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "039dca320b5f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_chartres_cathedral_desc": {
+    "value": "Uno degli esempi più eleganti e armoniosi dell’ambizione del Gotico maturo, Chartres si distingue per l’ampia navata, i possenti pilastri e il profondo coro. Le sue pareti si dissolvono in gran parte in vetrate istoriate inserite in una solida ossatura strutturale, mentre le torri gemelle e gli alzati sapientemente proporzionati esprimono stabilità, chiarezza e intento teologico.",
+    "prev_value": null,
+    "en": "One of the most elegant and ordered examples of High Gothic ambition, Chartres is distinguished by its broad nave, strong piers, and deep choir. Its walls are largely dissolved into stained glass set within a robust skeletal framework, while the twin towers and carefully proportioned elevations express stability, clarity, and theological intent.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "298a8d1e6fcc",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_chateau_gaillard_desc": {
+    "value": "Costruito su uno sperone calcareo sopra la Senna, Château Gaillard è una fortezza in pietra compatta e sofisticata, progettata per la difesa attiva. Le sue mura concentriche, le torri angolate e le opere d’ingresso avanzate riducono al minimo gli angoli ciechi e concentrano il tiro lungo le vie d’accesso. Edificato con rapidità e precisione, incarna i più avanzati principi dell’architettura militare, assicurando il controllo del fiume e della frontiera di Normandia.",
+    "prev_value": null,
+    "en": "Constructed atop a limestone spur above the Seine, Château Gaillard is a compact and sophisticated stone fortress designed for active defense. Its concentric walls, angled towers, and forward-facing gateworks minimize blind spots and concentrate fire along the approaches. Built with speed and precision, it embodies the latest principles available of military architecture, securing control of the river and the frontier of Normandy.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "d6ab783e1cc7",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_chittorgarh_desc": {
+    "value": "Sulla sommità di una lunga collina isolata, la fortezza di Chittor è uno dei più grandiosi monumenti militari dell’India. Imponenti mura seguono per miglia il bordo dell’altopiano, racchiudendo palazzi, templi e torri in una cittadella autosufficiente.",
+    "prev_value": null,
+    "en": "Occupying the summit of a long, isolated hill, the fort of Chittor is one of the largest martial monuments in India. Massive walls follow the edge of the plateau for miles, enclosing palaces, temples and towers within a self-contained citadel.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b8cfeb9c2579",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_church_nativity": {
+    "value": "Basilica della Natività",
+    "prev_value": null,
+    "en": "Church of the Nativity",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b4ec9a1d6cba",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_church_nativity_desc": {
+    "value": "Commissionata dapprima dalla santa madre di Costantino e poi ricostruita per ordine di Giustiniano, questa chiesa celebra uno dei luoghi più sacri della cristianità, il sito della natività di Cristo. \\nLa chiesa è una lunga basilica a cinque navate, con un ingresso trionfale e decorata da mosaici dorati e antiche colonne romane di marmi variopinti. Custodisce numerose reliquie sacre e opere d’arte che, secondo la leggenda, l’hanno salvata da molteplici invasioni.",
+    "prev_value": "Commissionata dapprima dalla santa madre di Costantino e poi ricostruita per ordine di Giustiniano, questo tempio celebra uno dei luoghi più sacri della cristianità, il sito della natività di Cristo. \\nLa chiesa è una lunga basilica a cinque navate, con un ingresso trionfale e decorata da mosaici dorati e antiche colonne romane di marmi variopinti. Custodisce numerose reliquie sacre e opere d’arte che, secondo la leggenda, l’hanno salvata da molteplici invasioni.",
+    "en": "First commissioned by the saintly mother of Constantine and then rebuilt under orders of Justinian, this temple celebrates one of the holiest sites of Christianity, the place of the nativity of Christ. \\nThe church is a long basilica of five naves, with a triumphal entrance and decorated by golden mosaics and ancient Roman columns of colorful marbles. It houses several holy relics and works of art, which have - legends claim - saved her from multiple invasions before.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "15b9dd5ba153",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_circus_merida": {
+    "value": "Circo di Mérida",
+    "prev_value": null,
+    "en": "Circus of Mérida",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "8ddd14b0b580",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_circus_merida_desc": {
+    "value": "I resti di un antico circo romano si estendono lunghi e sottili nella pianura fuori Mérida, con il profilo ancora segnato da mura diroccate e piste erbose, dolcemente ombreggiate da pochi cipressi sparsi. Poco distante, una piccola chiesa con un tranquillo cimitero è sorta accanto alle rovine, trovando un nuovo scopo laddove non ve n’era più alcuno.",
+    "prev_value": null,
+    "en": "The remains of an ancient Roman circus stretch long and thin across the plain outside Mérida, its outline still marked by crumbling walls and grassy tracks, the shade gently offered by spare few cipresses. Nearby, a small church with a quiet graveyard has risen outside the ruins, finding new purpose where there was no more.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "bcde22efa9f7",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_clonmacnoise_desc": {
+    "value": "Un grande monastero fondato sulle rive dell’ampio fiume Shannon, con la sua chiesa in pietra e l’alta torre circolare che si ergono solenni tra le pianure spazzate dal vento. Col tempo è divenuto uno dei più importanti centri del sapere dell’isola, attirando eruditi e pellegrini da ogni dove.",
+    "prev_value": null,
+    "en": "A great monastery founded on the banks of the broad River Shannon, its stone church and tall round tower rising solemn amid the windswept plains. With time it has become one of the most important centers of learning of the island, drawing scholars and pilgrims from far and wide.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "4ae0de82e71a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_cologne_cathedral1_desc": {
+    "value": "La grande chiesa di Colonia, sede del suo arcivescovo e simbolo dell’orgoglio cittadino. Ampliata e riedificata nel corso dei secoli, custodisce reliquie di valore inestimabile che attirano pellegrini da ogni parte, mentre le sue possenti mura sovrastano i tetti della città.",
+    "prev_value": null,
+    "en": "The great church of Cologne, seat of its archbishop and a symbol of the city's pride. Expanded and built upon over centuries, it holds relics of untold value, drawing pilgrims from far and wide, while its mighty walls triumph over the roofs of the city.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "51ceb52a3fdf",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_dakhma": {
+    "value": "Dakhma di Gurganj",
+    "prev_value": null,
+    "en": "Dakhma of Gurganj",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ecc6375ab614",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_dakhma_desc": {
+    "value": "Questa grande #italic Dakhma#! circolare, o torre del silenzio, corona un’altura solitaria sulla pianura. Un tempo era utilizzata dagli zoroastriani per esporre i propri defunti al cielo e al sole purificatori, ma poiché i fedeli diminuiscono a ogni estate che passa, la torre vede sempre meno riti funebri e sempre più sentinelle, poiché la sua altezza e la sua forma si prestano ormai più alla sorveglianza che al culto. \\n\\n#help La torre conferisce effetti aggiuntivi se detenuta o popolata da una [faith|E] che pratica #game_link Sepolture a Cielo Aperto#!#!",
+    "prev_value": "Questa grande #italic Dakhma#! circolare, o torre del silenzio, corona un’altura solitaria sulla pianura. Un tempo era utilizzata dagli zoroastriani per esporre i propri defunti al cielo e al sole purificatori, ma poiché i fedeli diminuiscono a ogni estate che passa, la torre vede sempre meno riti funebri e sempre più sentinelle, poiché la sua altezza e la sua forma si prestano ormai più alla sorveglianza che al culto. \\n\\n#help La torre conferisce effetti aggiuntivi se detenuta o popolata da una [faith|E] che pratica #game_link Sepoltura celeste#!#!",
+    "en": "This great circular #italic Dakhma#!, or tower of silence, tops a lonely rise above the plain. It was once used by the Zoroastrians to expose their dead to the cleansing sky and sun, but as the faithful grow fewer with each passing summer, the tower sees fewer funerary rites—and more sentries, for its height and shape now lend themselves better to watchfulness than worship. \\n\\n#help The tower grants additional effects if held or populated by a [faith|E] practicing #game_link Sky Burials#!#!",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "df518ccc0f92",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_dam_sheba": {
+    "value": "Diga di Saba",
+    "prev_value": null,
+    "en": "Dam of Sheba",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "30f9d8578fce",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_dam_sheba_desc": {
+    "value": "Solitarie nell’arida terra di Ma’rib, dove il sole implacabile punisce chiunque osi sfidarlo, queste magnifiche rovine mormorano storie del grande regno della Regina di Saba, che trasformò le sabbie in campi fertili e portò ricchezza e vita dove regnavano carestia e morte.",
+    "prev_value": null,
+    "en": "Alone in the barren land of Ma'rib, where the scorching sun punishes all those that dare face it, this magnificent ruins murmur tales of the great kingdom of the Queen of Sheba, that turned sands into fertile fields, that brought wealth and life where there was scarcity and death.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "4b08c1914589",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_devagiri_desc": {
+    "value": "Una grande collina vulcanica si erge bruscamente dalle pianure, con i suoi oscuri pendii basaltici solcati da stretti sentieri che serpeggiano verso la cima. Nota come [Glossary('Devagiri','MA_devagiri_glossary')], la montagna ripara antiche grotte e santuari, mentre le sue alture dominanti offrono un formidabile rifugio a chi la detiene.",
+    "prev_value": null,
+    "en": "A great volcanic hill rises abruptly from the plains, its dark basalt slopes cut by narrow paths that wind toward the summit. Known as [Glossary('Devagiri','MA_devagiri_glossary')], the mountain shelters ancient caves and shrines, while its commanding heights offer a formidable refuge to those who hold it.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "40b226bd7751",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_diocletian_palace": {
+    "value": "Palazzo di Diocleziano",
+    "prev_value": null,
+    "en": "Palatium of Diocletian",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "da6d88e6be11",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_diocletian_palace_desc": {
+    "value": "Questo palazzo, edificato durante il regno del Tetrarca, fu concepito come una monumentale città utopica in miniatura, con vie colonnate, archi, mura e sale. \\nCon la caduta dell’Impero, è stato occupato dai cittadini e trasformato nel cuore urbano della città.",
+    "prev_value": null,
+    "en": "This palace, built during the Tetrarch's reign, was constructed as a monumental, miniature utopian city, with colonnaded streets, arches, walls and halls. \\nWith the fall of the Empire, it has been taken over by the townsmen and transformed into the urban heart of the city.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "9bbcb8080aaf",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_dongola_hall": {
+    "value": "Sala del Trono di Dongola",
+    "prev_value": null,
+    "en": "Dongola Throne Hall",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "82d9e1aac517",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_dongola_hall_desc": {
+    "value": "Un grande palazzo costruito su una collina rocciosa con vista completa sulla pianura circostante e sul Nilo. \\nLa sua funzione è cerimoniale: stupire gli inviati e i viaggiatori che, attraverso uno scalone monumentale decorato da splendidi affreschi dipinti da artisti nubiani e greci, vengono condotti alla maestosa sala del trono al piano superiore.",
+    "prev_value": null,
+    "en": "A great palace constructed atop a rocky hill with a complete view of the surrounding plain and the Nile. \\nIts use is ceremonial, to impress the envoys and travelers that, through a monumental staircase decorated by splendid frescoes painted by Nubian and Greek artists, are lead to the majestic throne hall of the upper floor.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "802cb6633d24",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_dover_castle": {
+    "value": "Castello di Dover",
+    "prev_value": null,
+    "en": "Dover Castle",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "213bf5e1ff61",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_dover_castle_desc": {
+    "value": "Posta sulle bianche scogliere che dominano lo stretto canale, la fortezza presidia la principale via d’accesso tra l’Inghilterra e il continente. Il suo massiccio mastio in pietra, le cortine murarie e i corpi di guardia stratificati formano un formidabile complesso difensivo che controlla il porto e le strade verso l’interno, fungendo al contempo da roccaforte e residenza reale.",
+    "prev_value": null,
+    "en": "Set upon the white cliffs that overlook the narrow channel, the fortress commands the principal gateway between England and the continent. Its massive stone keep, curtain walls, and layered gatehouses form a formidable defensive complex, controlling the harbor and the roads inland while serving as a royal stronghold and residence.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "909f3054d282",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_duomo_brescia_desc": {
+    "value": "Una rotonda in pietra nel cuore della #italic Cittanuova#!, il nuovo centro del potere di Brescia a ovest dell’antico nucleo romano. Le sue spesse mura e il sobrio disegno romanico furono ispirati dai racconti su Gerusalemme, mentre al suo interno, nella penombra, affreschi e reliquie narrano secoli di devozione e potere.",
+    "prev_value": null,
+    "en": "A rotunda of stone in the heart of the #italic Cittanuova#!, the new centre of power of Brescia west of the ancient Roman core. Its thick walls and simple Romanesque design were inspired by tales of Jerusalem, while within its dimly lit interior, frescoes and relics tell of centuries of devotion and power.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "1a2614d14ebe",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_durham_cathedral": {
+    "value": "Cattedrale di Durham",
+    "prev_value": null,
+    "en": "Durham Cathedral",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "86ea175ec9d2",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_durham_cathedral_desc": {
+    "value": "La grandiosa cattedrale di Durham svetta sulla penisola paludosa del fiume Wear, dove secondo la leggenda due lattaie scoprirono l’inamovibile tomba di San Cutberto. La sua volta a costoloni, progettata da maestranze provenienti da entrambe le sponde della Manica, è un capolavoro d’ingegneria senza precedenti in Inghilterra, edificato sopra i boschi e le rive della città con pietra estratta dalle scogliere sottostanti.",
+    "prev_value": null,
+    "en": "The grand cathedral of Durham towers high over the river Wear's marshy peninsula, where legends say two milk maids discovered the immovable tomb of saint Cuthbert. Its ribbed vault, planned by artisans from both sides of the Channel, is a masterful feat of engineering, without precedence in England, and was built above the woodlands and riverbanks of the town using stone cut from the cliffs below.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "72015ae90806",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ephesus_basilica_desc": {
+    "value": "Una grandiosa basilica costruita sul luogo di sepoltura di #italic Giovanni l’Apostolo#! ai tempi di Giustiniano. \\nLe sue mura in mattoni e pietra squadrata sono sorrette da eleganti colonne di marmo del Proconneso e sfarzosamente decorate con mosaici dorati.",
+    "prev_value": null,
+    "en": "A massive basilica constructed over the burial site of #italic John the Apostle#! in the time of Justinian. \\nIts bricks-and-ashlar walls are supported by elegant marble columns from the Proconnesus and lavishly decorated with golden mosaics.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "cd327654c997",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_eye_sahara": {
+    "value": "Occhio del Sahara",
+    "prev_value": null,
+    "en": "The Eye of the Sahara",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "93f6277e26e1",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_eye_sahara_desc": {
+    "value": "Una vasta formazione circolare nel cuore del deserto, i cui anelli rocciosi si estendono per miglia nella sabbia. Da lontano appare come un enorme occhio scavato dal tempo rivolto al cielo, un punto di riferimento noto ai nomadi e alle carovane che attraversano le aride distese circostanti. \\nAntiche leggende lo collegano a quella che un tempo era una città fiorente, rigogliosa e ricca d’acqua, ora inghiottita dalle sabbie.",
+    "prev_value": null,
+    "en": "A vast circular formation in the heart of the desert, its rocky rings stretching for miles across the sand. From afar it seems an enormous, weathered eye gazing skyward, a landmark known to nomads and caravans who cross the barren wastes around it. \\nAncient legends link it to what was once a thriving city, lush and flowing with water, but now swallowed by the sands.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "a9cb4e9f75c1",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_gagikashen_desc": {
+    "value": "Una grande chiesa circolare dedicata a San Gregorio, che svetta sulle alture di Ani. I suoi costruttori si ispirarono alle forme in rovina della Cattedrale di Zvart’nots. Il suo alto tamburo si eleva su tre gradoni sopra anelli di colonne e cappelle laterali, circondando uno spazio centrale di grande armonia e limpidezza.",
+    "prev_value": null,
+    "en": "A large circular church dedicated to Saint Gregory, towering over the high ground of Ani. Its builders were inspired by the ruined forms of Zvart'nots Cathedral. Its tall drum rises in three steps over rings of columns and side chapels, surrounding a central space of great harmony and clarity.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "d74de4c54580",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ghazni_palace": {
+    "value": "Palazzo Ghaznavide",
+    "prev_value": null,
+    "en": "Ghaznavid Palace",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "de6eef2aa527",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ghazni_palace_desc": {
+    "value": "Situata fuori dalle mura di Ghazni, questa residenza reale funge da centro del potere del sultano della città. Le sue sale, che si irradiano dal cortile quadrangolare a #italic iwan#!, sono finemente intagliate e riccamente ornate di stucchi e piastrelle policrome, ispirate all’arte della Persia.",
+    "prev_value": null,
+    "en": "Set outside the walls of Ghazni, this royal residence serves as the center of power of the sultan of the city. Its halls, radiating from the quadrangular #italic iwan#! courtyard, are expertly carved and richly adorned with stucco and polychrome tiles, inspired by the artistry of Persia.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "2bf70742d500",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_gommateshwara1": {
+    "value": "Collina di Vindhyagiri",
+    "prev_value": null,
+    "en": "Vindhyagiri Hill",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "763b9e8c027f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_gommateshwara1_desc": {
+    "value": "Erte sopra la città di Shravanabelagola, le alture granitiche di Vindhyagiri sono coronate da santuari e cortili della devozione giainista. I pellegrini ne salgono a piedi nudi i gradini scolpiti, mentre l’aria risuona del tintinnio delle campane e profuma di pietra scaldata dal sole.",
+    "prev_value": null,
+    "en": "Rising steeply above the town of Shravanabelagola, the granite heights of Vindhyagiri are crowned with shrines and courtyards of Jain devotion. Pilgrims ascend its carved steps barefoot, the air filled with the chime of bells and the scent of stone warmed by the sun.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6da6b60b0b2f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_gravensteen_desc": {
+    "value": "Questo imponente castello in pietra funge da sede dei conti di Fiandra e da simbolo dell’autorità comitale sulla città. Imperniato su un massiccio mastio e racchiuso da spesse cortine murarie, unisce sale residenziali ad aule giudiziarie e difese militari, affermando il potere signorile nel fitto tessuto urbano di Gand.",
+    "prev_value": null,
+    "en": "This imposing stone castle serves as the seat of the counts of Flanders and a symbol of comital authority over the city. Centered on a massive donjon and enclosed by thick curtain walls, it combines residential halls with judicial chambers and military defenses, asserting lordly power amid the dense urban fabric of Ghent.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "1eca48348955",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_guadalquivir_fortifications": {
+    "value": "Fortificazioni sul Guadalquivir",
+    "prev_value": null,
+    "en": "Fortifications on the Guadalquivir",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f29cf5a7ff27",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_guadalquivir_fortifications_desc": {
+    "value": "Estendendosi lungo le rive del Guadalquivir, le fortificazioni proteggono il vivace porto di Siviglia con torri e porte a ogni svolta. Spicca su tutte la Torre del Oro, una torre di guardia dodecagonale rivestita di una calce dorata che brilla sulle acque del fiume, fungendo al contempo da faro per le navi in arrivo e da monito della forza della città.",
+    "prev_value": null,
+    "en": "Stretching along the banks of the Guadalquivir, fortifications guard the bustling port of Seville with towers and gates at every turn. Most striking is the Torre del Oro, a twelve-sided watchtower clad in a golden-hued limewash that gleams over the waters of the river, both a beacon for approaching ships and a warning of the city's strength.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "bfb12ca7a85a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_guerande_salt_marshes_desc": {
+    "value": "Lungo le basse distese costiere nei pressi di Guérande si estende una rete di saline, argini e canali utilizzati per estrarre dal mare la celebre prelibatezza del #italic fleur de sel#!. L’acqua marina viene convogliata in bacini poco profondi dove il sole fa affiorare il sale bianco, sostenendo le città e i commerci della regione grazie a un mestiere tramandato di generazione in generazione.",
+    "prev_value": null,
+    "en": "Along the low coastal flats near Guérande spreads a network of salt pans, dikes, and channels used to extract from the sea the famed delicacy of the #italic fleur de sel#!. Seawater is guided through shallow basins where the sun draws out white salt, sustaining the towns and trade of the region through a craft passed down across generations.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "865adb8ef90c",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_hegra_desc": {
+    "value": "Una tomba monumentale scavata in profondità in un’unica roccia monolitica, vestigia di un’antica città pagana un tempo ricca e potente. \\nSi erge solitaria dal deserto, isolata e sferzata dai venti, inducendo gli abitanti del luogo a chiamarla il #italic Castello Solitario#!.",
+    "prev_value": null,
+    "en": "A monumental tomb carved deep into a monolithic rock, remnant of a once wealthy and powerful pagan city. \\nIt rises from the desert all alone, solitary and dashing the winds, prompting the locals to name it the #italic Lonely Castle#!.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "e77d28753c51",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_hexamilion_desc": {
+    "value": "Edificate dall’imperatore Teodosio per proteggere il Peloponneso, queste mura hanno presidiato per secoli lo stretto passaggio dell’Istmo, estendendosi dal golfo di Corinto al Saronico e incanalando commerci, viaggiatori e incursioni ostili verso punti obbligati a nord e a sud.",
+    "prev_value": null,
+    "en": "Constructed by the emperor Theodosius to protect the Peloponnese, these walls have guarded the narrow entry point of the Isthmus for centuries, stretching from the gulf of Corinth to the Saronic, channeling trade, travelers and hostile raids into chokepoints north and south.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "720178cef927",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_hildesheim_cathedral": {
+    "value": "San Michele di Hildesheim",
+    "prev_value": null,
+    "en": "Saint Michael of Hildesheim",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c16b3f442a3f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_hildesheim_cathedral_desc": {
+    "value": "Questa basilica fu edificata per mostrare la potenza e il prestigio del suo re romano, con un soffitto ligneo dipinto e archi a tutto sesto che le conferiscono un aspetto grandioso e imperiale. Manovali e maestri provenienti dal Reno e dall’Italia parteciparono alla sua costruzione, e custodisce un portale e una massiccia colonna entrambi lavorati in bronzo e finemente decorati a rilievo.",
+    "prev_value": null,
+    "en": "This basilica was constructed to show the might and prestige of its Roman king, with a painted wooden ceiling and round arches giving it a grandiose, imperial appearance. Labourers and masters from the Rhine and Italy participated in its construction, and it holds a set of doors and a massive column both worked in bronze and carefully decorated with reliefs.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ca384ec50fa9",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_hill_tara_desc": {
+    "value": "Una collina erbosa protetta da terrapieni e fossati e cinta da antiche pietre scolpite, sacra sede dei Re Supremi d’Irlanda. Sebbene non vi si ergano mura, la terra stessa detiene potere e attira visitatori da tutta l’isola.",
+    "prev_value": null,
+    "en": "A grassy hill protected by dykes and earthworks and ringed by ancient carved stones, holy seat of the High Kings of Ireland. Though no walls stand upon it, the land itself holds power, and attracts visitors from all over the island.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "90256b23a52b",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ile_de_la_cite1_desc": {
+    "value": "Dopo la caduta di Roma, i cittadini avevano trovato riparo sull’isola, circondata dalle acque fluviali di un’ansa della Senna. Da allora, tuttavia, l’Île è divenuta vivace, splendida e fiera, ed è oggi il cuore politico, intellettuale e commerciale di Parigi e, con essa, della Francia.",
+    "prev_value": null,
+    "en": "After the fall of Rome, the townsmen had found safety within the island, encircled by the riverine waters of a bend of the Seine. Since then however, the Île has grown vibrant, beautiful and proud, and is now the political, intellectual and commercial heart of Paris, and with it, of France.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3de44c197513",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ingelheim_palace": {
+    "value": "Palazzo di Ingelheim",
+    "prev_value": null,
+    "en": "Ingelheim Palace",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c6054a353a49",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ingelheim_palace_desc": {
+    "value": "Tra le numerose residenze e i palazzi costruiti dai re franchi, ben pochi possono rivaleggiare per dimensioni e storia con Ingelheim. Il palazzo, edificato nei pressi del Reno, segue un’insolita pianta semicircolare che racchiude sia l’[Glossary('Aula Regia','MA_aula_regia_glossary')] sia gli edifici amministrativi, residenziali e religiosi annessi. Con i suoi archi eleganti e la posizione immersa nella campagna, ricorda ai numerosi visitatori un’antica villa romana.",
+    "prev_value": null,
+    "en": "Of the many residences and palaces built by the Frankish kings, very few can rival the size and history of Ingelheim. The palace, constructed near the Rhine, follows an unusual semicircular design, enclosing both the [Glossary('Aula Regia','MA_aula_regia_glossary')] and its satellite administrative, residential and religious buildings. In its elegant arches and countryside setting, it reminds its many visitors of an ancient Roman villa.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c1bee46fcab4",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_iron_gate": {
+    "value": "Porta di Ferro",
+    "prev_value": null,
+    "en": "Iron Gate",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c24460f2c6c2",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_iron_gate_desc": {
+    "value": "A guardia del passo montano che collega la pianura dell’Oronte alla catena montuosa sovrastante, la Porta di Ferro costituisce uno degli accessi più nevralgici ad Antiochia. Qui le mura si restringono in una gola fortificata di torri in pietra, porte e muri di contenimento ancorati direttamente nella roccia. La cittadella funge anche da diga, regolando il torrente Parmenio per proteggere la città.",
+    "prev_value": null,
+    "en": "Guarding the mountain pass that links the Orontes plain to the mountain range high above, the Iron Gate forms one of the most critical entrances into Antioch. Here the walls narrow into a fortified defile of stone towers, gates, and retaining walls anchored directly into the rock. The citadel also works as a sort of dam, controlling the torrent of the Parmenios to protect the city.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "8de3fe0d70c2",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_jebel_hafeet_desc": {
+    "value": "Una montagna lunga, sottile e solitaria, l’ultima prima delle dune di sabbia e la prima alle porte della catena dell’Hajar. \\nI suoi ripidi pendii rocciosi sono abitati da lungo tempo dalle genti della regione e ai suoi piedi si trovano tombe ad alveare.",
+    "prev_value": "Una montagna lunga, sottile e solitaria, l’ultima prima delle dune di sabbia e la prima prima della catena dell’Hajar. \\nI suoi ripidi pendii rocciosi sono abitati da lungo tempo dalle genti della regione e ai suoi piedi si trovano tombe ad alveare.",
+    "en": "A long and slender, lonely mountain, the last before the sand dunes and the first before the Hajar chain. \\nIts steep rocky slopes have long been inhabited by the people of the region, and beehive tombs can be found set at its feet.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "3bd2ea97f96d",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_jokhang_desc": {
+    "value": "Il tempio più antico e mistico dell’intero Tibet, un maestoso complesso di cortili e santuari nel cuore stesso della Terra degli Dèi.",
+    "prev_value": null,
+    "en": "The most ancient and mystical temple in the whole of Tibet, a majestic assemble of courtyards and shrines in the very heart of the Land of the Gods.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b67310942313",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_karabalgasun": {
+    "value": "Rovine Nere",
+    "prev_value": null,
+    "en": "Black Ruins",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "0c7e6490e80a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_karabalgasun_desc": {
+    "value": "Mura di terra diroccate e colonne spezzate sono tutto ciò che resta del palazzo un tempo possente che sorgeva al cuore di uno dei più grandi imperi della steppa. Il vento ulula attraverso i cortili vuoti e le pietre scolpite giacciono semisepolte tra l’erba e la polvere, ma i viaggiatori continuano a passarvi e le chiamano #italic Karabalgasun#!, le Rovine Nere.",
+    "prev_value": null,
+    "en": "Shattered earthen walls and broken columns are all that remain of the once-mighty palace that sat at the heart of one of the greatest empires of the steppe. Wind howls through the empty courtyards and carved stones lie half-buried in grass and dust, but travelers still pass through, and call them the #italic Karabalgasun#!, the Black Ruins.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "50d658a1a8ed",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_karla_caves": {
+    "value": "Grotte di Karla",
+    "prev_value": null,
+    "en": "Karla Caves",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "2b2bd1b25f80",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_karla_caves_desc": {
+    "value": "Scavate direttamente nel fianco della collina, le grotte di Karla formano un complesso di [Glossary('vihara','MA_vihara')] e santuari rupestri incentrati su una grande sala chaitya. Questo vasto ambiente è definito da un alto soffitto a volta con costoloni scolpiti, una lunga navata fiancheggiata da colonnati e uno [Glossary('stupa','MA_stupa_glossary')] posto nell’estremità absidale. La facciata d’ingresso è articolata da un grande arco a ferro di cavallo e da rilievi scolpiti, segnando il passaggio dal mondo esterno allo spazio ordinato del movimento rituale e della devozione.",
+    "prev_value": null,
+    "en": "Cut directly into the hillside, the Karla Caves form a complex of rock-hewn [Glossary('viharas','MA_vihara')] and shrines centered around a great chaitya hall. This vast space is defined by a high vaulted ceiling with carved ribs, a long nave lined with colonnades, and a [Glossary('stupa','MA_stupa_glossary')] set at the apsidal end. The entrance façade is articulated with a large horseshoe arch and sculpted reliefs, marking the transition from the outer world into the ordered interior of ritual movement and devotion.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "8aed32489968",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_karnak_desc": {
+    "value": "Il più magnifico degli antichi templi dei faraoni, Karnak si erge dopo millenni a testimonianza della potenza e della ricchezza dei re del Nilo.",
+    "prev_value": null,
+    "en": "The most magnificent of the ancient Pharaoh's temples, Karnak stands after millennia as a testament to the power and wealth of the kings of the Nile.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3aa0c037bd04",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_khan_tengri_desc": {
+    "value": "Chiamata #italic Signore del Cielo#! dalle genti della steppa, questa imponente piramide di marmo si erge in perfetta simmetria sopra le montagne circostanti. I suoi pendii sono ammantati di nevi eterne, che si tingono di rosso al tramonto e d’oro all’alba, formando un asse sacro tra terra e cielo sotto la limpida volta azzurra.",
+    "prev_value": null,
+    "en": "Called the #italic Lord Sky#! by the people of the steppe, this towering pyramid of marble rises in perfect symmetry above the surrounding mountains. Its slopes are draped in eternal snow, glowing red at dusk and gold at dawn, and it forms a sacred axis between earth and heaven beneath the clear blue vault of the sky.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "10bfe99d8038",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_knin_fortress": {
+    "value": "Fortezza di Knin",
+    "prev_value": null,
+    "en": "Knin Fortress",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f59eb9bc21c7",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_knossos_ruins": {
+    "value": "Palazzo di Cnosso",
+    "prev_value": null,
+    "en": "Palace of Knossos",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "964886ffc7ea",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_knossos_ruins_desc": {
+    "value": "Affacciato sullo splendido mare, l’antico palazzo di Cnosso custodisce la memoria dei re e dei miti del passato. Le sue grandi sale, le colonne e gli affreschi narrano di un’epoca remota di ricchezza e potenza, incantando i viaggiatori e ispirando coloro che avanzano una pretesa su un posto tra i potenti sovrani di Creta.",
+    "prev_value": null,
+    "en": "Overlooking the splendid sea, the ancient palace of Knossos holds the memory of kings and myths of old. Its great halls, columns and frescoes tell of a distant age of wealth and power, enchanting travelers and inspiring those who would claim a place among the mighty rulers of Crete.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "48956b7930a8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_koutoubia": {
+    "value": "Moschea della Koutoubia",
+    "prev_value": null,
+    "en": "Koutoubia Mosque",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "10d4530fa86a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_koutoubia_desc": {
+    "value": "Capolavoro esemplare dell’architettura moresca, il minareto di questa moschea è fonte d’ispirazione per i costruttori di tutto il mondo islamico.",
+    "prev_value": null,
+    "en": "An exemplary masterpiece of Moorish architecture, the minaret of this mosque is a source of inspiration for builders all over the Islamic world.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6922e2a28562",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_kurgan": {
+    "value": "Kurgan del Cavaliere",
+    "prev_value": null,
+    "en": "Kurgan of the Rider",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "49ea01c50eb8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_kurgan_desc": {
+    "value": "La gente del posto narra di un grande cavaliere che un tempo percorreva queste terre e il cui spirito cavalca ancora la steppa. \\nSi dice che il suo kurgan, un grande tumulo di terra, sia il luogo in cui fu sepolto, ed è circondato da un cerchio di pietre che segnano i confini del suo dominio. Sempre meno persone ricordano il suo nome, ma il kurgan resiste comunque al vento e al tempo.",
+    "prev_value": null,
+    "en": "Locals tell of a great rider who once roamed these lands, and whose spirit still rides the steppe. \\nHis Kurgan, a great mound of earth, is said to be the place where he was buried, and it is surrounded by a circle of stones that mark the boundaries of his domain. Ever fewer remember his name, but the kurgan nonetheless stands against the wind and time.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "bf562da22e76",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_lejre_hall": {
+    "value": "Grande Sala di Hleiðr",
+    "prev_value": null,
+    "en": "Great Hleiðr Hall",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "38b6ebc5e3a1",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_lejre_hall_desc": {
+    "value": "Una grandiosa sala dell’idromele costruita dagli antichi re con alti tronchi e magnifiche sculture. \\nLe saghe trarranno di certo ispirazione dalle gesta dei grandi eroi e dei re che banchettarono e combatterono in questa sala.",
+    "prev_value": null,
+    "en": "A grandiose mead hall constructed by kings of old with tall trees and magnificent sculptures. \\nSagas are sure to be inspired by the tales of the great heroes and kings who dined and fought in this hall.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "94f5eea3a85d",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_leptis_magna_desc": {
+    "value": "Gemma della Tripolitania, Leptis Magna fu fondata dagli antichi imperatori. \\nQuando il sole impietoso raggiunge lo zenit a mezzogiorno, le ombre che proietta sulle rovine di templi, mercati e teatri svaniscono, e non si può fare a meno di sentirsi smarriti in questa terra senza tempo.",
+    "prev_value": null,
+    "en": "The gem of Tripolitania, Leptis Magna was founded by the ancient Emperors. \\nAs the cruel Sun reaches its zenith at midday, the shadows it casts over the ruins of temples, markets and theaters disappear, and one cannot help but feel lost in this land without time.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6a8477fcc9c8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_lingaraj_temple": {
+    "value": "Tempio di Lingaraj",
+    "prev_value": null,
+    "en": "Lingaraj Temple",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "7e769f5fb952",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_lingaraj_temple_desc": {
+    "value": "Uno dei massimi esempi dell’architettura templare in India, il complesso di Lingaraj è organizzato lungo un unico asse di spazi via via più sacri che conducono verso l’imponente [Glossary('vimana','MA_vimana_glossary')] curvilineo di Shiva. Ogni superficie è arricchita da divinità scolpite, ornamenti floreali e rilievi narrativi.",
+    "prev_value": null,
+    "en": "One of the greatest examples of temple architecture in India, the Lingaraj complex is organized along a single axis of increasingly sacred spaces leading toward the towering curvilinear [Glossary('vimana','MA_vimana_glossary')] of Shiva. Every surface is enriched with sculpted deities, floral ornament, and narrative reliefs.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "10d532a78c80",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_lorsch_gate": {
+    "value": "Torhalle di Lorsch",
+    "prev_value": null,
+    "en": "Lorsch Gate",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3e42ac836434",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_lorsch_gate_desc": {
+    "value": "Il monumentale corpo di guardia dell’abbazia di Lorsch è un raro e raffinato esempio di architettura carolingia. Costruito in pietra finemente tagliata e mattoni, presenta una facciata simmetrica scandita da semicolonne, archi ciechi e ornamenti classici che riecheggiano gli antichi modelli romani.",
+    "prev_value": "Il monumentale corpo di guardia dell’abbazia di Lorsch è un raro e raffinato esempio di architettura carolingia. Costruito in pietra finemente tagliata e mattoni, la sua facciata simmetrica è scandita da semicolonne, archi ciechi e ornamenti classici che riecheggiano gli antichi modelli romani.",
+    "en": "The monumental gatehouse of Lorsch Abbey is a rare and carefully constructed example of Carolingian architecture. Built of finely cut stone and brick, its symmetrical facade is articulated by engaged columns, blind arches, and classical ornament echoing ancient Roman models.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "e94c84adb41a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_lysa_gora1_desc": {
+    "value": "Sopra i pendii boscosi di Łysa Góra si trova un’antica vetta sacra, cinta da un grande anello di bastioni in pietra che separa il mondo profano degli uomini dal suolo santo al di là. Qui preghiere e offerte portano le speranze di coloro che scalano la montagna, le cui cime solenni ispirano reverenza attraverso il succedersi di sovrani e fedi.",
+    "prev_value": null,
+    "en": "Above the forested slopes of Łysa Góra lies an ancient sacred summit, encircled by a great ring of stone ramparts separating the profane world of men from the holy ground beyond. Here prayers and offerings carry the hopes of those who climb the mountain, whose solemn heights inspire reverence through the passing of rulers and faiths.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3f8d6fb9b6fc",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_madara_rider": {
+    "value": "Cavaliere di Madara",
+    "prev_value": null,
+    "en": "Madara Rider",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "28061b045bb8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_madara_rider_desc": {
+    "value": "Scolpito in profondità nel freddo ed eterno abbraccio di una parete rocciosa verticale, questo antico rilievo raffigura un cavaliere che trionfa su un leone. Il cavaliere, lancia in pugno, sembra balzare fuori dalla pietra stessa, eternamente vittorioso. Più in basso, alcune iscrizioni narrano di imprese gloriose compiute nella steppa sconfinata dei pascoli, prima che il popolo di questa terra si stanziasse a occidente.",
+    "prev_value": null,
+    "en": "Carved deep into the cold, eternal embrace of a vertical cliff, this ancient relief depicts a horseman triumphing over a lion. The rider, spear in hand, seems to leap out from the stone itself, forever victorious. Below, inscriptions tell of glorious deeds, achieved in the grazing, infinite steppe, before the people of this land had ever settled west.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "00bee9230b8a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_madinat_alzahra_desc": {
+    "value": "Una vasta città-palazzo edificata ai dolci piedi delle colline nella campagna di Cordova, eretta per mostrare lo splendore della corte del califfo. I suoi giardini, i padiglioni e le sale di ricevimento si dispongono su ampie terrazze, con pareti di marmo e diaspro intagliate con estrema finezza, la cui bellezza e magnificenza ispirano i poeti a cantare i piaceri più raffinati della vita.",
+    "prev_value": null,
+    "en": "A vast palace-city built near the gentle foothills of the Córdoba countryside, raised to display the splendor of the Caliph's court. Its gardens, pavilions, and reception halls are laid out across broad terraces, with walls of marble and jasper carved in fine detail, its beauty and splendor inspiring poets to write of the finest pleasures of life.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "e60fd5aa3085",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_mahdia_mosque": {
+    "value": "Grande Moschea di Mahdia",
+    "prev_value": null,
+    "en": "Great Mosque of Mahdia",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b2d5bca82368",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_mahdia_mosque_desc": {
+    "value": "Eretta sulla penisola dalle coste rocciose di Mahdia, questa austera moschea ha l’aspetto di una fortezza con le sue torri di pietra chiara. \\nAl suo interno, due eleganti cortili porticati conducono alle sale di preghiera dove i fedeli si raccolgono sotto archi di pietra pallida.",
+    "prev_value": null,
+    "en": "Raised upon the peninsula of Mahdia's rocky shores, this austere mosque appears fortress-like with its pale stone towers. \\nWithin it, two elegant, arcaded courtyards lead to the prayer halls where the faithful gather beneath pale stone arches.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "1604c0ccb290",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_mainz_cathedral1": {
+    "value": "Sede arcivescovile di Magonza",
+    "prev_value": null,
+    "en": "Archiepiscopal Seat of Mainz",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6c5aa9419f99",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_mainz_cathedral1_desc": {
+    "value": "Nel cuore di Magonza, la grande cattedrale e le sale, le cappelle e i cortili che la circondano formano la sede del suo potente arcivescovo. Qui si ricevono gli inviati e si dirimono gli affari della terra, mentre le campane chiamano i fedeli alla preghiera. Le sue mura in pietra proclamano la ricchezza e l’autorità di un signore il cui potere si estende ben oltre l’altare.",
+    "prev_value": null,
+    "en": "At the heart of Mainz, the great cathedral and the halls, chapels and courtyards surrounding it form the seat of its powerful archbishop. Here envoys are received and the affairs of the land settled, while the bells call the faithful to prayer. Its stone walls proclaim the wealth and authority of a lord whose power reaches far beyond the altar.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "a4d8c429bd1a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_martand_sun_temple": {
+    "value": "Tempio del Sole di Martand",
+    "prev_value": null,
+    "en": "Martand Sun Temple",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "9147f28eb86a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_martand_sun_temple_desc": {
+    "value": "Eretto su un alto altopiano nella valle del Kashmir, il tempio è uno dei più antichi dedicati alla divinità solare. Il grande santuario si trova al centro ed è circondato da una moltitudine di sacelli minori e da file di rilievi raffiguranti divinità e figure celesti. Il cortile peristilio racchiude una vasca tranquilla che risplende alla luce del sole.",
+    "prev_value": null,
+    "en": "Raised upon a high plateau in the Vale of Kashmir, the temple is one of the most ancient to be devoted to the Sun divine. Its great sanctum lies at its center, and is surrounded by a multitude of smaller shrines and rows of carvings of deities and celestial figures. The peristyle courtyard contains a peaceful pool, beaming in the sunlight.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b4976fecb97a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_maschio_desc": {
+    "value": "Un imponente castello di pietra e tufo vulcanico che si erge sul golfo scintillante di Napoli, con merlature e possenti torri circolari che dominano terra e mare con pugno di ferro. \\nUn vasto sistema di celle e segrete scende in profondità nella roccia, alcune antiche quanto gli antichi Greci. $MA_warning_palermo_napoli$",
+    "prev_value": null,
+    "en": "A massive castle of stone and volcanic tuff rising over the glimmering bay of Naples, its battlements and imposing round towers ruling both land and sea with an iron fist. \\nA great system of cells and dungeons burrow deep into the rock, some as old as the ancient Greeks. $MA_warning_palermo_napoli$",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "7755df26426f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_mauretanian_mausoleum": {
+    "value": "Tomba della Numidia",
+    "prev_value": null,
+    "en": "Tomb of Numidia",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "a1ab48ea83ac",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_mauretanian_mausoleum_desc": {
+    "value": "Un antico e colossale mausoleo edificato dai re berberi di Numidia, prima della conquista romana. \\nInteramente costruito in pietra e arroccato su una collina rivolta verso il mare, è visibile da grandi distanze, risplendendo alla luce del sole sull’orizzonte.",
+    "prev_value": null,
+    "en": "An ancient, colossal mausoleum built by the Berber kings of Numidia, before their conquest by the Romans. \\nEntirely made of stone and perched atop a hill facing the sea, it can be seen from great distances, gleaming with the sunlight over the horizon.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3358588d2b3a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_meroe_pyramids_desc": {
+    "value": "Incastonate tra le sabbie dorate della Nubia, le enigmatiche piramidi si ergono come guardiani dimenticati, con i loro segreti sussurrati dai venti del deserto, invitando le menti curiose a svelare i misteri di una civiltà perduta attraverso le loro strutture inquietantemente belle e finemente ornate.",
+    "prev_value": null,
+    "en": "Nestled amidst the golden sands of Nubia, the enigmatic Pyramids rise like forgotten guardians, their secrets whispered by desert winds, beckoning curious minds to unravel the mysteries of a lost civilization through their hauntingly beautiful and intricately adorned structures.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f9f67b3e67c5",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_nikaea_walls": {
+    "value": "Mura di Nicea",
+    "prev_value": null,
+    "en": "Nikaea Walls",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "367cfa0b2784",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_nikaea_walls_desc": {
+    "value": "Costruite dai Cesari secoli fa, queste inespugnabili doppie mura proteggono la via verso Costantinopoli.",
+    "prev_value": null,
+    "en": "Constructed by the Caesars centuries ago, these impregnable double walls protect the route to Constantinople.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "e0d5c2bbad17",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_nilometer_desc": {
+    "value": "Una stretta camera in pietra costruita lungo la riva fangosa del fiume per misurare con maggiore precisione le piene e le magre del Nilo e pianificare i raccolti. Fu commissionata dai nuovi governanti islamici per proseguire un’antica usanza del paese, legando l’inondazione e la fortuna all’ordine dello Stato.",
+    "prev_value": null,
+    "en": "A narrow stone chamber built along the muddy riverbank to better measure the rise and fall of the Nile and help plan crops. It was commissioned by the new islamic rulers to continue an ancient custom of the land, binding flood and fortune to the order of the state.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "1403ee391d9a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_olympus_desc": {
+    "value": "Una montagna imponente nel cuore della Tessaglia, la cui vetta frastagliata, la più alta dell’intera Grecia, proietta lunghe ombre sul mare e sui dolci e fertili pendii. \\nRitenuta la dimora degli Dèi, ha ispirato reverenza e timore per millenni, e si narra che la sua cima sia coronata dal loro palazzo invisibile.",
+    "prev_value": "Una montagna imponente nel cuore della Tessaglia, la cui vetta frastagliata — la più alta dell’intera Grecia — proietta lunghe ombre sul mare e sui dolci e fertili pendii. \\nRitenuta la dimora degli Dèi, ha ispirato reverenza e timore per millenni, e si narra che la sua cima sia coronata dal loro palazzo invisibile.",
+    "en": "A towering mountain in the heart of Thessaly, its jagged peak - the tallest in all of Greece - casting long shadows over the sea and the gentle, fertile slopes. \\nBelieved to be the home of the Gods, it has inspired reverence and awe for millenia, its summit said to be crowned by their invisible palace.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "7f340a4ade2d",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_orange_theater1": {
+    "value": "Teatro di Orange",
+    "prev_value": null,
+    "en": "Orange Theater",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b5cc8abcdaf1",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_orange_theater1_desc": {
+    "value": "L’imponente muro scenico romano di Orange si erge sopra un grande semicerchio in pietra, monumentale ricordo dell’antica gloria della città. I suoi archi, le colonne e la muratura scolpita testimoniano la maestria dei costruttori dei Cesari, plasmando ancora la vita dei cittadini secoli dopo la fine del loro dominio.",
+    "prev_value": null,
+    "en": "The towering Roman stage wall of Orange rises above a great semicircle of stone, a monumental reminder of the city's ancient glory. Its arches, columns and sculpted masonry bear witness to the skill of the Caesars' builders, still shaping the life of the townsmen centuries after their rule has passed.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "0718658a7e9b",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ordu": {
+    "value": "Città dell’Esercito",
+    "prev_value": null,
+    "en": "City of the Army",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "049dd4e90df7",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ordu_desc": {
+    "value": "All’incrocio delle rotte tra Europa e Asia sorge una grande città di mercanti, cortigiani e cavalli. \\nProtetta da bastioni in terra battuta e circondata da un ampio fossato, ospita numerose tende e templi sparsi lungo un viale colonnato che conduce alla tenda dorata del grande signore della steppa che governa da tale sede.",
+    "prev_value": null,
+    "en": "A great city of merchants, courtiers and horses is found at the crossroad of the routes of Europe and Asia. \\nProtected by earthen walls and surrounded by a wide moat, one can found many tents and temples strewn along a colonnaded avenue, leading to the gilded tent of the great lord of the Steppe that rules from such a seat.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f3df966918c5",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_paestum": {
+    "value": "Rovine di Paestum",
+    "prev_value": null,
+    "en": "Ruins of Paestum",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "2c5d930e5e1f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_paestum_desc": {
+    "value": "I resti dell’antica città un tempo grandiosa giacciono avvolti dall’erba selvatica e dal silenzio, con le colossali colonne dei suoi templi spezzate e infrante. La città fu lentamente abbandonata dopo che il fiume vicino ebbe trasformato la zona in palude, e oggi ben pochi osano avventurarsi in quella terra malsana.",
+    "prev_value": null,
+    "en": "The remains of the once great ancient city lie surrounded by wild grass and silence, the colossal columns of its temples broken and shattered. The city was slowly abandoned after the nearby river turned the land to swamp, and today few dare venture into the malaised land.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "8a0e73ae6a41",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_palace_arechis": {
+    "value": "Palazzo di Arechi",
+    "prev_value": null,
+    "en": "Palace of Arechis",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f55763663714",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_palace_arechis_desc": {
+    "value": "Un vasto complesso palaziale ricavato nell’antica città romana di Benevento, protetto da una cerchia di mura e da una torre quadrangolare. Edificato dal primo principe dei Longobardi, è divenuto il simbolo della fierezza e della tenace indipendenza di questo popolo.",
+    "prev_value": null,
+    "en": "A vast palatial complex of buildings carved into the ancient Roman city of Beneventum, protected by a circle of walls and a quadrangular tower. Built by the first Prince of the Lombards, it has become a symbol of this people's defiance and stubborn independence.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "adcb19f3eef6",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_palace_naranco": {
+    "value": "Palazzo del Naranco",
+    "prev_value": null,
+    "en": "Palace of Naranco",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ac9d8ef9003b",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_palace_naranco_desc": {
+    "value": "Questo splendido palazzo funse per generazioni da residenza dei santi re delle Asturie, dominando la vista su Oviedo dall’alto del monte Naranco. I suoi archi eleganti e la volta, quali non si vedevano nella penisola dai tempi dei Romani, testimoniano l’ambizione e il potere dei suoi sovrani.",
+    "prev_value": null,
+    "en": "This beautiful palace served as the residence of the holy kings of Asturia for generations, dominating the view of Oviedo from atop the mount Naranco. Its elegant arches and vault, as were not seen in the peninsula since the rule of the Romans, are a testament to the ambition and power of its rulers.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ea933ffc5164",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_palace_palermo1": {
+    "value": "Palazzo di Palermo",
+    "prev_value": null,
+    "en": "Palace of Palermo",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "346da0e6f52c",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_palace_palermo1_desc": {
+    "value": "I palazzi e le ville di Palermo sono rinomati per i giardini, i frutteti e i cortili ombrosi. Le loro mura luminose e le ampie sale custodiscono la memoria dei numerosi sovrani della città, il cui mecenatismo ha riunito le tradizioni artistiche del Mediterraneo in una sede di ricchezza e raffinatezza.",
+    "prev_value": null,
+    "en": "The palaces and villas of Palermo are renowned for their gardens, orchards and shaded courtyards. Their bright walls and spacious halls hold the memory of the city's many rulers, whose patronage has brought together the artistic traditions of the Mediterranean in a seat of wealth and refinement.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "2f7c374e8f33",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_parigoritissa_desc": {
+    "value": "La pianta di questa chiesa, dedicata a Maria Santissima, si ispira agli ideali classici di simmetria e compiutezza geometrica: un quadrato quasi perfetto, imperniato su una cupola ottagonale sorretta da pilastri e affiancata da una cappella minore su ciascuno dei quattro angoli.",
+    "prev_value": null,
+    "en": "The plan of this church, dedicated to the Most Holy Mary, is inspired by Classical ideas of symmetry and geometric completeness. An almost perfect square, centred around an octagonal dome supported by piers and surrounded by a minor chapel on each of the four angles.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "302898219311",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_peel_castle1": {
+    "value": "Isola di San Patrizio",
+    "prev_value": null,
+    "en": "Saint Patrick's Island",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c5b5d659be6f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_peel_castle1_desc": {
+    "value": "Sull’isola rocciosa di San Patrizio, chiese, sale e luoghi di sepoltura si affacciano sul mare circostante. Qui le più antiche tradizioni locali e la fede dei nuovi coloni convivono fianco a fianco, mentre clero e sovrani condividono uno stretto rifugio le cui rive riparate legano insieme culto e potere terreno.",
+    "prev_value": null,
+    "en": "Upon the rocky isle of Saint Patrick, churches, halls and burial grounds look out over the surrounding sea. Here older local traditions and the faith of new settlers meet side by side, while clergy and rulers share a narrow refuge whose sheltered shores bind worship and worldly power together.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "adcabe3140c8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_pharos_alexandria_desc": {
+    "value": "Erto sopra l’istmo, il faro è rinomato in tutto il mondo come una delle #italic Sette Meraviglie#! di Antipatro. \\nSecoli sono trascorsi dalla posa della sua prima pietra, e una nuova cupola, commissionata dai califfi, corona la struttura, ma la sua altezza ineguagliata, la solida muratura e il faro splendente continuano a scolpire la leggenda del Faro di Alessandria in ogni cuore che lo ammira.",
+    "prev_value": "Erto sopra l’istmo, il faro è rinomato in tutto il mondo come una delle #italic Sette Meraviglie#! di Antipatro. \\nSecoli sono trascorsi dalla posa della sua prima pietra, e una nuova cupola — commissionata dai califfi — corona la struttura, ma la sua altezza ineguagliata, la solida muratura e il faro splendente continuano a scolpire la leggenda del Faro di Alessandria in ogni cuore che lo ammira.",
+    "en": "Rising high above the isthmus, the lighthouse is renowned all over the world as one of Antipater's #italic Great Seven Wonders#!. \\nCenturies have passed since its first stone was laid down, and a new dome - commissioned by the caliphs - crowns the structure, but its unparalleled height, sturdy masonry and shining beacon continue to cement the Pharos' legend in every heart that sees it.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "4decdc44e123",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_piliers": {
+    "value": "Pilastri di Guascogna",
+    "prev_value": null,
+    "en": "Pillars of Gascony",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "31e4ec49e764",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_piliers_desc": {
+    "value": "Posti nel punto più alto della città, affacciati sul fiume e baciati dal sole, questi pilastri sono tanto eleganti quanto misteriosi. Alcuni sostengono che un tempo facessero parte di un grande palazzo appartenuto al Cesare Tito, mentre altri affermano che siano sorti dalla roccia ben prima dell’arrivo dei Romani.",
+    "prev_value": null,
+    "en": "Laid upon the highest point of the city, overlooking the river and blessed by the sun, these pillars are as elegant as they are mysterious. Some say they might have once been part of a great palace belonging to the Caesar Titus, but others say they rose from the rock long before the Romans ever came.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "39e18c1dbe8a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_prague_castle1": {
+    "value": "Castello di Praga",
+    "prev_value": null,
+    "en": "Prague Castle",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "60281410e6ad",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_prague_castle1_desc": {
+    "value": "Sulla lunga cresta sopra la Moldava, le sale, le chiese e i cortili del Castello di Praga dominano la città sottostante. Artigiani, seguaci e membri del clero si raccolgono attorno a questa sede dei sovrani di Boemia, la cui ricchezza e ambizione hanno reso il colle il cuore politico e sacro delle loro terre.",
+    "prev_value": null,
+    "en": "Upon the long ridge above the Vltava, the halls, churches and courtyards of Prague Castle command the city below. Craftsmen, retainers and clergy gather around this seat of the rulers of Bohemia, whose wealth and ambition have made the hill the political and sacred heart of their lands.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "01af7ff77dfc",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_pula_amphiteater": {
+    "value": "Anfiteatro di Pola",
+    "prev_value": null,
+    "en": "Pula Amphitheater",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "4952c8d23de8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_pula_amphiteater_desc": {
+    "value": "Costruito in pietra calcarea finemente lavorata, questo anfiteatro conserva intatta la forma di un’arena romana, con mura ellittiche, gradinate e un sistema di corridoi voltati sotterranei. Le quattro torri angolari e le robuste arcate riflettono le fiere tradizioni ingegneristiche che lo eressero, mentre la struttura continua a fungere da fulcro di autorità, raduno e spettacolo nella città medievale.",
+    "prev_value": null,
+    "en": "Built of finely cut limestone, this amphitheater preserves the full form of a Roman arena, with elliptical walls, tiered seating, and a system of vaulted corridors beneath. Its four corner towers and robust arcades reflect the proud engineering traditions that raised it, while the structure continues to serve as a focal point of authority, gathering, and spectacle within the medieval city.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "17bf25141dd4",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_qutb_complex1": {
+    "value": "Complesso di Qutb",
+    "prev_value": null,
+    "en": "Qutb Complex",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "4448e9d4717e",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_qutb_complex1_desc": {
+    "value": "Nel cuore di Delhi sorge un antico recinto sacro, dove i sovrani hanno eretto monumenti e templi per proclamare la propria fede e potenza. Colonne scolpite e cortili circondano il grande pilastro di ferro dei Gupta, il cui fusto scuro resiste al passare delle dinastie e degli dèi.",
+    "prev_value": null,
+    "en": "At the heart of Delhi lies an ancient sacred precinct, where rulers have raised monuments and temples to proclaim their faith and might. Carved columns and courtyards surround the great iron pillar of the Guptas, its dark shaft enduring through the passing of dynasties and gods.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "d02e841fa0a3",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_red_white_monasteries": {
+    "value": "Monasteri Rosso e Bianco",
+    "prev_value": null,
+    "en": "Red and White Monasteries",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3bb39eeca581",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_red_white_monasteries_desc": {
+    "value": "Due antichi monasteri copti presso le rive del Nilo, le cui mura costruite con pietre dalle tonalità suggestive danno loro il nome: l’uno di un rosso intenso e terroso, l’altro pallido e luminoso. Isolati ma non dimenticati, tra cappelle che echeggiano di antichi canti e pareti ornate di affreschi sbiaditi, custodiscono una dotta e devota tradizione cristiana risalente a prima che i sovrani musulmani attraversassero i deserti e le rocce del Sinai per conquistare queste terre.",
+    "prev_value": null,
+    "en": "Two ancient Coptic monasteries near the banks of the Nile, their walls built from stones of striking hue granting them their names, one deep and earthen red, the other pale and luminous. Isolated but not forgotten, within their chapels echoing with old chants and their walls adorned with fading frescoes, they preserve a learned and devout Christian tradition dating from before the Muslim rulers crossed the deserts and rocks of the Sinai to conquer these lands.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "93b2bade9348",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_reims_cathedral_desc": {
+    "value": "Una vasta cattedrale gotica caratterizzata dall’alta navata, dagli slanciati pilastri a fascio e dall’ampio impiego di volte a costoloni e archi rampanti. La facciata occidentale è riccamente articolata con portali scolpiti e profondi archivolti, mentre l’interno è racchiuso da pareti di vetrate istoriate che esaltano altezza, luce e grandiosità cerimoniale, degne del suo ruolo centrale nelle incoronazioni reali di Francia.",
+    "prev_value": null,
+    "en": "A vast Gothic cathedral defined by its tall nave, slender clustered piers, and extensive use of ribbed vaulting and flying buttresses. Its west front is richly articulated with sculpted portals and deep archivolts, while the interior is enclosed by walls of stained glass that emphasize height, light, and ceremonial grandeur, befitting its central role in the royal coronations of France.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "30a8de908e71",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_rock_canossa": {
+    "value": "Rupe di Canossa",
+    "prev_value": null,
+    "en": "Rock of Canossa",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "5e235dbfbb1f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_rock_canossa_desc": {
+    "value": "Questo formidabile castello fu costruito sulla cima di un ripido sperone roccioso quale fulcro di un imponente sistema di fortificazioni a guardia dei passi appenninici. Da questa roccaforte isolata, i suoi signori vegliano sulle valli sottostanti, al sicuro nel loro rifugio di pietra e cielo.",
+    "prev_value": null,
+    "en": "This formidable castle was constructed atop a steep, rocky crag as the center of an impressive system of fortifications to guard the Appenine passes. From this isolated stronghold, its lords watch over the valleys below, secure in their refuge of stone and sky.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "42aa49e58ac1",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_rock_cashel_desc": {
+    "value": "Edificata su una collina rocciosa e circondata da verdi pascoli, la Rocca è un’inespugnabile fortezza in pietra cinta da numerose mura e capace di fungere sia da castello sia da palazzo. Ospita inoltre uno dei monasteri più influenti d’Irlanda e possiede una Cappella Palatina la cui volta è decorata da splendidi affreschi raffiguranti la vita di San Patrizio.",
+    "prev_value": null,
+    "en": "Constructed over a rocky hill and surrounded by green pastures, the Rock is an impregnable stone fortress surrounded by many walls and capable of serving both as a castle and a palace. It also contains one of the most influential monasteries in Ireland, and has a Palatine Chapel whose vault is decorated by beautiful frescoes depicting the life of St Patrick.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "84cfc997d0ab",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_romuliana_desc": {
+    "value": "#italic Felix Romuliana#! fu fondata come città modello dai grandi Cesari e protetta nel corso degli anni da mura colossali. \\nEsse non bastarono tuttavia a resistere alle invasioni dei secoli, e oggi tutto ciò che resta delle sue passate glorie sono gli scheletri cavi delle torri di guardia e l’umile manto di vegetazione che le ha avvolte.",
+    "prev_value": null,
+    "en": "#italic Felix Romuliana#! was founded as a model-city by the great Caesars and protected through the years by colossal walls. \\nThey were not enough to withstand the centuries' invasions, however, and now all that remains of its past glories are the hollow skeletons of the watchtowers, and the humbling mound of vegetation that has engulfed them.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "cdcd840e0983",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_rotunda": {
+    "value": "Rotonda di Salonicco",
+    "prev_value": null,
+    "en": "Rotunda of Thessaloniki",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ee4ad14e57c3",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_rotunda_desc": {
+    "value": "Un colossale edificio a cupola ispirato al Pantheon di Roma. \\nI suoi interni sono decorati con mosaici di straordinaria arte e bellezza, le cui #italic tessere#! dorate scintillano nella luce solare che filtra dall’oculo. \\nLa struttura è collegata tramite un colonnato a un imponente arco marmoreo fatto erigere dal defunto Cesare Galerio.",
+    "prev_value": null,
+    "en": "A colossal domed building inspired by the Pantheon in Rome. \\nIts interiors are decorated with mosaics of unique artistry and beauty, their golden #italic tesserae#! shimmering in the sunlight coming from the oculus. \\nThe structure is connected by a colonnade to a massive marble Arch built by the Late Caesar Galerius.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6b40665e9903",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_saccargia_basilica": {
+    "value": "Basilica di Saccargia",
+    "prev_value": null,
+    "en": "Basilica of Saccargia",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c73e176a5a83",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_saccargia_basilica_desc": {
+    "value": "Una suggestiva basilica in pietra bianca e nera che sorge da una costa arida e battuta dalle intemperie della Sardegna, con il campanile a fasce visibile per miglia dal mare. Furono chiamate maestranze dall’Italia per contribuire alla costruzione, e la loro influenza stilistica è profonda.",
+    "prev_value": null,
+    "en": "A striking black-and-white stone basilica rising from a dry, weather-beaten coast of Sardinia, its striped tower visible for miles from the sea. Craftsmen from Italy were brought to aid in the construction, and their stylistic influence is profound.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6da767434647",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_saint_denis_basilica1_desc": {
+    "value": "Eretta sul luogo di sepoltura di San Dionigi, questa grande basilica è un santuario di devozione regale. La sua ampia navata guida i pellegrini verso il reliquiario del santo, mentre pareti dipinte e capitelli scolpiti vegliano sui re che riposano al di sotto. Qui l’autorità della Corona e quella della Chiesa sono unite nella pietra.",
+    "prev_value": null,
+    "en": "Raised on the burial site of Saint Denis, this great basilica is a sanctuary of royal devotion. Its broad nave guides pilgrims toward the saint's shrine, while painted walls and sculpted capitals watch over the kings that lie below in their rest. Here the authority of the Crown and the Church are bound together in stone.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "84ea9e041654",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_saint_gall_desc": {
+    "value": "Un grande complesso monastico fondato sul luogo dell’eremo di San Gallo, ai margini delle terre alemanniche. Noto per disciplina e organizzazione, ospita uno #italic scriptorium#! e una biblioteca di qualità eccezionale, dove i monaci copiano, traducono e conservano testi classici e sacri a beneficio degli eruditi di tutta la cristianità.",
+    "prev_value": null,
+    "en": "A major monastic complex founded on the site of Saint Gallus' hermitage, at the edge of the Alemannic lands. Known for its discipline and organization, it houses a #italic scriptorium#! and library of exceptional quality, where monks copy, translate, and preserve classical and sacred texts for the use of scholars across Christendom.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "bcc3b6b639b1",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_saint_martin_desc": {
+    "value": "Luogo di sepoltura definitivo delle spoglie di San Martino, questa grande basilica fu edificata per la prima volta quando i Merovingi governavano ancora queste terre. \\nÈ lunga centosessanta piedi e larga sessanta, decorata con antiche colonne e marmi variopinti, e attira pellegrini da ogni dove lungo il cammino per Santiago.",
+    "prev_value": null,
+    "en": "Final resting place to the body of Saint Martin, this great basilica was first constructed when the Merovingians still ruled these lands. \\nIt is one hundred and sixty feet long and sixty feet wide, decorated with ancient columns and colourful marbles, and attracts pilgrims from far and wide on the road to Santiago.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "df72c820c94b",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_sanchi_stupa": {
+    "value": "Grande Stupa di Sanchi",
+    "prev_value": null,
+    "en": "Great Sanchi Stupa",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3291f6f8157b",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_sanchi_stupa_desc": {
+    "value": "Questa imponente cupola in pietra e mattoni fu eretta per la prima volta per ordine del potente imperatore Ashoka. Da allora il complesso è stato ampliato dai suoi successori e segnato dal tempo. Sorge su una terrazza sopraelevata, cinta da balaustre scolpite e da #italics torana#! decorati, portali attorno ai quali i pellegrini compiono giri rituali in perenne devozione.",
+    "prev_value": null,
+    "en": "This massive dome of stone and brick was first constructed on the orders of the mighty emperor Ashoka. Since then, the complex has been enlarged by his successors, and ravaged by the times. It is set on a raised terrace, encircled by carved railings and decorated #italics toranas#!, gateways around which pilgrims circle in endless devotion.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "1a25d8885b76",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_santillana": {
+    "value": "Ospizio di Santa Giuliana",
+    "prev_value": null,
+    "en": "Hospice of Santa Juliana",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "a4bd1a23f645",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_santillana_desc": {
+    "value": "Le grandi volte, i pilastri in pietra, le reliquie e gli alloggi di questa collegiata ne fanno una tappa obbligata per i numerosi pellegrini lungo il cammino per Santiago. \\nFinanziato dal magnate locale e dal costante afflusso di offerte, l’ospizio è divenuto ricco e splendido, ornato da magnifiche statue e rilievi scolpiti.",
+    "prev_value": null,
+    "en": "The great vaults, stone pillars, relics and accomodations of this colegiate make for an obligatory stop to the many pilgrims on the road to Santiago. \\nFunded by the local magnate and the constant flow of offers, the hospice has grown rich and beautiful, decorate with magnificent statues and sculpted reliefs.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "5a5b8bda3e1a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_sarkel": {
+    "value": "Fortezza Bianca",
+    "prev_value": null,
+    "en": "White Fortress",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3dc21d3c7c97",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_sarkel_desc": {
+    "value": "Grandiosa roccaforte costruita in pietra calcarea bianca e mattoni, #italic Sark-el#!, la Fortezza Bianca, fu edificata sulla riva sinistra del fiume Don quando il Khagan chiese all’imperatore romano degli ingegneri per rafforzare il confine settentrionale del proprio reame. Ora controlla lo strategico punto di trasbordo tra il Don e il Volga, esercitando la potenza militare fin nelle terre del nord e proteggendo le importanti rotte commerciali che attraversano la regione.",
+    "prev_value": "Grandiosa roccaforte costruita in pietra calcarea bianca e mattoni, #italic Sark-el#! — la Fortezza Bianca — fu edificata sulla riva sinistra del fiume Don quando il Khagan chiese all’imperatore romano degli ingegneri per rafforzare il confine settentrionale del proprio reame. Ora controlla lo strategico punto di trasbordo tra il Don e il Volga, esercitando la potenza militare fin nelle terre del nord e proteggendo le importanti rotte commerciali che attraversano la regione.",
+    "en": "A grand stronghold made of white limestone-and-brick, #italic Sark-el#! – the White Fortress – was built on the left bank of the Don River when the Khagan solicited from the Roman emperor engineers to reinforce his realm's northern border. Now it commands the strategic portage between the Don and Volga, exerting military might far into the northern lands and protecting the important trade routes that flow through the region.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "c960a7f10ebd",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_school_preslav": {
+    "value": "Scuola di Preslav",
+    "prev_value": null,
+    "en": "School of Preslav",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "dc8c4f4312b8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_school_preslav_desc": {
+    "value": "Sostenuti da un flusso costante di donazioni, gli scriptoria monastici e le sale palaziali di Preslav lavorano instancabilmente per tradurre manoscritti e produrre nuovo sapere. Il profumo d’inchiostro e pergamena permea l’aria, mentre affreschi di santi e mecenati adornano le pareti. L’influenza della scuola si avverte ben oltre le sue sale in pietra, ed è divenuta un faro della liturgia e del pensiero romano per l’intera regione.",
+    "prev_value": null,
+    "en": "Supported by a stable stream of donations, the monastic scriptoria and palatial halls of Preslav labor tirelessly to translate manuscripts and produce new knowledge. The scent of ink and parchment permeates the air, and frescoes of saints and patrons adorn the walls. The school's influence is felt far beyond its stone halls, and it has become a beacon of Roman liturgy and thought for the region.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "7a3f90b4223b",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_se_lisbon": {
+    "value": "Sé di Lisbona",
+    "prev_value": null,
+    "en": "Sé of Lisbon",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c40d0fca7f15",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_se_lisbon_desc": {
+    "value": "Una massiccia cattedrale romanica costruita sui pendii sopra il porto, con mura spesse e finestre strette che riflettono i tempi travagliati della lotta iberica. Eretta dopo la riconquista cristiana della città, sorge sulle rovine di un’antica moschea e custodisce nelle sue volte in pietra le reliquie di San Vincenzo, accogliendo le processioni lungo la navata echeggiante.",
+    "prev_value": null,
+    "en": "A heavy Romanesque cathedral built on the slopes above the harbor, its thick walls and narrow windows a reflection of the troubled times of this Iberian struggle. Raised after the Christian reconquest of the city, it stands atop the ruins of an old mosque, with relics of Saint Vincent housed within its stone vaults, welcoming processions along its echoing nave.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c037f615ed9b",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_sigiriya1_desc": {
+    "value": "Una possente rupe solitaria si erge dalla fitta giungla, con la sommità sede dell’antica cittadella reale di [Glossary('Sigiriya','MA_sigiriya_glossary')]. Scalinate salgono oltre pareti affrescate e la colossale Porta del Leone, sopra giardini terrazzati e vasche, testimoniando l’ambizione dei re che posero la propria dimora nel cielo.",
+    "prev_value": null,
+    "en": "A mighty, lonely rock rises from the deep jungle, its summit the seat of the ancient royal citadel of [Glossary('Sigiriya','MA_sigiriya_glossary')]. Stairways climb past frescoed walls and the colossal Lion Gate, above terraced gardens and pools, bearing witness to the ambition of the kings who made their home in the sky.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b2136422099e",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_singing_dunes": {
+    "value": "Dune Cantanti",
+    "prev_value": null,
+    "en": "Singing Dunes",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ad836b8b3a33",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_singing_dunes_desc": {
+    "value": "A non molta marcia dall’oasi, una grande mezzaluna di sabbia si erge dall’arida steppa, dove il vento trae dalla terra stessa note lunghe e suggestive. I nomadi che percorrono le antiche rotte dell’Asia si fermano ad ascoltare credendo che il canto delle dune sia voce degli spiriti, e i poeti giunti da lontano traggono ispirazione dalla sua musica.",
+    "prev_value": null,
+    "en": "Not too long a march from the oasis, a great crescent of sand rises from the barren steppe, where the wind draws long, haunting notes from the earth itself. Nomads crossing the ancient routes of Asia pause to listen believing the song of the dunes to be a voice of the spirits, and poets from afar are inspired by its music.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "03e3ae76d3ff",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_skara_brae_desc": {
+    "value": "Affacciato timidamente da una collina erbosa sulla costa sferzata dal vento, questo gruppo di antiche dimore in pietra giace semisepolto sotto terra. \\nBagnato dalla brezza pungente dell’oceano, resiste in silenzio, con le mura basse ed erose dalle intemperie e i focolari spenti da innumerevoli secoli, eppure ancora echeggiante della memoria di vite scomparse da tempo.",
+    "prev_value": null,
+    "en": "Timidly peeking out of a grassy hill on the wind-lashed coast, this cluster of ancient stone dwellings lies half-buried beneath the earth. \\nWashed by the stinging breeze of the ocean, it endures in silence, its walls low and weathered, its hearths cold for countless centuries, yet still echoing with the memory of lives long vanished.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3facc3890cc5",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_somnath_temple": {
+    "value": "Tempio di Somnath",
+    "prev_value": null,
+    "en": "Somnath Temple",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f48f1beb6f31",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_somnath_temple_desc": {
+    "value": "Importante tempio in pietra dedicato al Dio della Luna, Somnath è organizzato lungo un asse longitudinale di [Glossary('mandapa','MA_mandapa')] che conducono a un santuario coronato da uno slanciato [Glossary('shikhara','MA_vimana_glossary')]. Le sue pareti e i pilastri sono riccamente scolpiti con figure di divinità, accoliti e fasce ornamentali. Importante meta di pellegrinaggio, attira devoti da tutta la regione, ma anche gli sguardi avidi degli eserciti pagani al di là dell’Indo.",
+    "prev_value": "Importante tempio in pietra dedicato al Dio della Luna, Somnath è organizzato lungo un asse longitudinale di [Glossary('mandapa','MA_mandapa')] che conducono a un santuario coronato da uno slanciato [Glossary('shikhara','MA_vimana_glossary')]. Le sue pareti e i pilastri sono riccamente scolpiti con figure di divinità, attendenti e fasce ornamentali. Importante meta di pellegrinaggio, attira devoti da tutta la regione, ma anche gli sguardi avidi degli eserciti pagani al di là dell’Indo.",
+    "en": "A major stone temple dedicated to the Moon God, Somnath is organized along a longitudinal axis of [Glossary('mandapas','MA_mandapa')] leading to a sanctum crowned by a soaring [Glossary('shikhara','MA_vimana_glossary')]. Its walls and pillars are richly carved with sculptures of deities, attendants, and ornamental bands. As a prominent pilgrimage center, it draws devotees from across the region, but also jealous eyes from heathen armies across the Indus.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "b0c636716ae3",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_sri_pada_desc": {
+    "value": "Figura imponente sopra le foreste di Lanka, la ripida vetta granitica del Malaya domina il paesaggio circostante. Sulla sua sommità sorge un piccolo santuario costruito attorno allo [Glossary('Sri Pada','MA_sripada_glossary')], che attira un’interminabile processione di pellegrini intenti a risalirne i sentieri tortuosi per offrire preghiere sopra le nuvole.",
+    "prev_value": null,
+    "en": "A prominent figure over the forests of Lanka, the steep granite peak of Malaya dominates the surrounding landscape. Upon its summit stands a small shrine built around the [Glossary('Sri Pada','MA_sripada_glossary')], drawing an endless procession of pilgrims who climb its winding paths to offer prayers above the clouds.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "9ae799c97fcd",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_st_donatus": {
+    "value": "San Donato di Zara",
+    "prev_value": null,
+    "en": "Saint Donatus of Zadar",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "eb8af8ea7db5",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_st_donatus_desc": {
+    "value": "Una magnifica chiesa a pianta circolare costruita in pietra bianca, che risplende alla luce del sole sulle onde dell’Adriatico. Fu ispirata dalla Cappella Palatina del palazzo di Carlo Magno ed è decorata da uno splendido mosaico dorato.",
+    "prev_value": null,
+    "en": "A magnificent round church constructed of white stone, glimmering with the sunlight over the Adriatic waves. It was inspired by the Palatine Chapel of Charlemagne's palace and is decorated by a beautiful golden mosaic.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c5bd450cdbf4",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_st_nicholas": {
+    "value": "Basilica di San Nicola",
+    "prev_value": null,
+    "en": "Basilica of Saint Nicholas",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ee921de82ef4",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_st_nicholas_desc": {
+    "value": "Una massiccia basilica romanica costruita in solida pietra locale, dal candore scintillante sul mare colore del vino. Entro le sue mura, le reliquie di San Nicola attirano pellegrini e grandi ricchezze da tutta la cristianità, spingendoli a salpare verso la Terra Santa.",
+    "prev_value": null,
+    "en": "A bulky Romanesque basilica built of solid local stone, a glimmering white color striking over the wine-blue sea. Within its walls, the relics of Saint Nicholas attract pilgrims and great riches from all over Christendom, daring them to cross into the Holy Land.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "32cd35e827da",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_strasbourg_cathedral1": {
+    "value": "Cattedrale di Strasburgo",
+    "prev_value": null,
+    "en": "Strasbourg Cathedral",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "19e6b3f83cf6",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_strasbourg_cathedral1_desc": {
+    "value": "Ispirata alle grandi chiese della Francia occidentale e orientale, la cattedrale di Strasburgo deve la sua grandiosità alla ricchezza degli abitanti e al mecenatismo del loro signore. Edificata in arenaria rosata, le sue mura brillano al sole del tardo pomeriggio, incombendo sulla stretta piazza e sulle case a graticcio, mentre le campane di bronzo intonano la loro melodia ai venti.",
+    "prev_value": null,
+    "en": "Inspired by the great churches of West and East Francia, the cathedral of Strasbourg owes its grandeur to the wealth of the townsfolk and the patronage of their lord. Built out of pinkish sandstone, its walls shine in the late day sun, looming over the narrow square and its timber houses, while bronze bells chant their melody to the winds.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "d576e3bc0434",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_studenica": {
+    "value": "Monastero di Studenica",
+    "prev_value": null,
+    "en": "Studenica Monastery",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "64eb0c0ecade",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_studenica_desc": {
+    "value": "Il più magnifico dei monumenti della Serbia, faro di fede e tranquillità per gli abitanti del luogo, questo monastero giace appartato in una valle solitaria. \\nLe sue mura recano tracce delle tradizioni sia dell’Occidente latino sia dell’Oriente greco; le lastre di marmo bianco scolpite da mano esperta e l’imponente cupola poggiata su un tamburo rosso vivo testimoniano la perizia e la pietà dei mecenati del monastero.",
+    "prev_value": null,
+    "en": "The most magnificent of the monuments of Serbia, and a beacon of faith and tranquility to the locals, this monastery lies tucked away in a secluded valley. \\nIts walls show traces of the traditions of both the Latin west and the Greek east, the white slabs of marble carved with expert hand and the imposing dome sitting atop a bright red drum are testaments to the skill and piety of the monastery's patrons.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "dd32b9c27314",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_stupas_anuradhapura": {
+    "value": "Stupa di Anuradhapura",
+    "prev_value": null,
+    "en": "Stupas of Anuradhapura",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "416b57ac6ceb",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_stupas_anuradhapura_desc": {
+    "value": "Sparsi attorno all’antica città-tempio di Anuradhapura si ergono i vasti [Glossary('stupa','MA_stupa_glossary')] in mattoni dei re singalesi, costruiti per custodire reliquie del Buddha. Le forme imbiancate a calce dei monasteri e dei centri del sapere della città risplendono sotto il sole, mentre nelle loro sale e nei cortili si tengono dispute dottrinali.",
+    "prev_value": null,
+    "en": "Scattered around the ancient temple-city of Anuradhapura rise the vast brick [Glossary('stupas','MA_stupa_glossary')] of the Sinhalese kings, built to enshrine relics of the Buddha. The whitewashed forms of the monasteries and centers of learning of the city gleam beneath the sun, while debates are carried in their halls and courtyards.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "190575680aba",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_szekesfehervar_basilica1": {
+    "value": "Basilica di Székesfehérvár",
+    "prev_value": null,
+    "en": "Basilica of Székesfehérvár",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "bb95ac984803",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_szekesfehervar_basilica1_desc": {
+    "value": "Questa grande basilica in pietra funge da cuore cerimoniale e dinastico del reame ungherese. Nella sua ampia navata i re vengono incoronati e sepolti, unendo regalità, legge e fede sotto le volte del principale santuario regio del regno.",
+    "prev_value": null,
+    "en": "This great stone basilica serves as the ceremonial and dynastic heart of the Hungarian realm. Within its broad nave, kings are crowned and laid to rest, binding kingship, law and faith beneath the vaults of the foremost royal sanctuary of the kingdom.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "91a950072d34",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_thracian_tomb": {
+    "value": "Tomba del re trace",
+    "prev_value": null,
+    "en": "Tomb of the Thracian King",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "278ba6c8c2ad",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_thracian_tomb_desc": {
+    "value": "Nascosta nel tempo e nello spazio, circondata da una calma prateria dorata, un’antica tomba riposa sotto un imponente [Glossary('tumulo','MA_tumulus_glossary')] di terra, con l’ingresso segnato da un portale monolitico e cinto da una selva di pietre. Le leggende sussurrano che qui fu sepolto un grande re del passato, il cui nome è da tempo dimenticato ma il cui spirito cavalca ancora nei cieli. \\nUn cipresso solitario monta di sentinella davanti all’ingresso, proiettando una lunga ombra silenziosa sulla tomba.",
+    "prev_value": null,
+    "en": "Hidden in time and space, surrounded by a calm, golden prairie, an ancient tomb rests beneath a massive earthen [Glossary('tumulus','MA_tumulus_glossary')], its entrance marked by a monolithic gate and circled by a forest of stones. Legends whisper that a great king of old was laid to rest here, his name long forgotten, but his spirit still riding in the skies. \\nA lone cypress stands sentinel before the entrance, casting a silent, long shadow over the tomb.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f509f0a9826a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_toulouse_basilica_desc": {
+    "value": "Una grandiosa basilica, tra le più vaste cattedrali a nord delle Alpi. È costruita in mattoni, materiale abbondante nella zona, ed è un autentico edificio romanico, ispirato alle antiche rovine romane della Francia meridionale e decorato con archetti pensili, archi a tutto sesto e colonne di spoglio.",
+    "prev_value": null,
+    "en": "A grandiose basilica, one of the largest cathedrals north of the Alps. It is made of bricks, a material abundant in the local area, and is a truly Romanesque building, inspired by the ancient Roman ruins of Southern France and decorated with lombard bands, round arches and spolia columns.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "cd033c545ebb",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_tower_pisa_desc": {
+    "value": "L’elegante #italic campanile#! della fiera città di Pisa, i cui raffinati archi e la pietra bianca scintillante sono divenuti celebri in tutta la cristianità e oltre. Fin dalla sua costruzione il terreno sottostante ha mostrato frequenti cedimenti, facendolo inclinare sempre più.",
+    "prev_value": null,
+    "en": "The elegant #italic campanile#! of the proud city of Pisa, whose elegant arches and shimmering white stone have become known all over Christendom and beyond. Since its construction the ground beneath it has shown to often shift, causing it to increasingly lean.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "0460a3bb9832",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_trajan_arch1": {
+    "value": "Arco di Traiano",
+    "prev_value": null,
+    "en": "Trajan Arch",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f0b6c162bf8a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_trajan_arch1_desc": {
+    "value": "Il grande imperatore Traiano, che avviò le sue campagne in #italic Dacia#! proprio da questa città, ordinò per commemorare il proprio trionfo la costruzione di un magnifico arco, che ancora oggi accoglie ogni nave che entra nel porto di Ancona con memorie di orgoglio e potenza.",
+    "prev_value": null,
+    "en": "The great Emperor Trajan, who begun his campaigns in #italic Dacia#! from this city, to commemorate his triumph ordered the construction of a most magnificent Arch, still greeting any ship that enters Ancona's harbour with memories of pride and might.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "037bfbaf6947",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_tsarevgrad1_desc": {
+    "value": "Le alture scoscese sopra lo Jantra dominano gli accessi attraverso le valli circostanti. Su questi colli, mura, torri e templi formano una roccaforte le cui difese naturali e le alte sale offrono una degna sede ai sovrani della terra.",
+    "prev_value": null,
+    "en": "The craggy heights above the Yantra command the approaches through the surrounding valleys. Upon these hills, walls, towers and temples form a stronghold whose natural defenses and lofty halls offer a worthy seat to the rulers of the land.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "7d119f282a87",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_txindoki_desc": {
+    "value": "È difficile per i pellegrini che attraversano queste terre non notarne l’imponente vetta innevata. Ergendosi maestoso e improvviso, il Txindoki incarna la maestà e la misteriosa bellezza di queste regioni da ben prima che l’uomo vi posasse lo sguardo.",
+    "prev_value": null,
+    "en": "It is difficult for the pilgrims traveling the land not to notice its striking, snow-covered peak. Rising prominently and suddenly, Txindoki has embodied the majesty and mysterious beauty of these lands long before Man ever set its eyes on it.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "767f910f1fed",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ustyurt_cliffs": {
+    "value": "Scogliere di Ustyurt",
+    "prev_value": null,
+    "en": "Cliffs of Ustyurt",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "38bfbf971a9a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ustyurt_cliffs_desc": {
+    "value": "Queste scogliere modellate dalle intemperie segnano il passaggio da un altopiano desolato alle coste del mare interno e sono attraversate da canyon e scavate da grotte. La terra è aspra e priva d’acqua, e ha costretto i cacciatori ad adattarsi creando gli #italic aran#!, trappole di pietra usate per incanalare le mandrie selvatiche verso punti stretti, trasformando le rupi in un silenzioso teatro di morte.",
+    "prev_value": null,
+    "en": "These weather-shaped cliffs mark the transition from a desolate plateau to the coasts of the inland sea, and are traversed by canyons and burrowed by caves. The land is harsh and waterless, and has forced the hunters to adapt and create #italic arans#!, stone traps used to funnel wild herds into narrow points, turning the cliffs into a silent theatre of death.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "0648521bd6a1",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_vatican_desc": {
+    "value": "La più santa tra le antiche basiliche volute da Costantino a Roma, sorge sulla tomba dell’Apostolo su cui fu fondata la Chiesa. \\nLa chiesa è tanto monumentale quanto elegante, e le sue alte navate ornate di mosaici dorati e marmi esotici accolgono migliaia di pellegrini da tutta la cristianità, con tutta la ricchezza e il potere che ne derivano.",
+    "prev_value": null,
+    "en": "The holiest of the ancient basilicas ordered by Constantine in Rome, it rises over the tomb of the Apostle upon whom the Church was founded. \\nThe church is as monumental as it is elegant, its tall naves adorned in golden mosaics and exotic marbles welcoming thousands of pilgrims from all over Christendom, and all the wealth and power they entail.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "925f1cdb6aa3",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_wadirum_desc": {
+    "value": "Questa grande e antica valle è da lungo tempo fonte di miti e leggende, e ancora oggi è avvolta nel misticismo. \\nDa essa, un’imponente parete di roccia rossa si erge contro i venti del deserto, alta e massiccia, forte e fuori dalla portata di qualsiasi esercito, offrendo un sicuro riparo nei momenti più bui.",
+    "prev_value": null,
+    "en": "This great and ancient valley has long been the source of myths and legends, and still today is shrouded in mysticism. \\nFrom it, a massive wall of red rock rises against the winds of the desert, tall and heavy, strong and beyond the reach of any army, providing safe reapair in the worst of times.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "67d8393de05f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_walls_balkh": {
+    "value": "Mura di Balkh",
+    "prev_value": null,
+    "en": "Walls of Balkh",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "aeca0a6559a0",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_walls_balkh_desc": {
+    "value": "Per secoli la cittadella di Balkh è stata protetta da due grandi mura circolari lungo l’intero perimetro, l’una dentro l’altra. I loro bastioni in terra battuta e le torri formano un baluardo contro gli eserciti che dilagano nella steppa e proteggono i mercati e le botteghe all’interno della città.",
+    "prev_value": null,
+    "en": "For centuries the citadel of Balkh has been protected by two great circular walls around the entire perimeter, one within the other. Their earthen ramparts and towers form a bulwark against the armies that sweep across the steppe, and protect the markets and workshops within the city.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "d3297ee189b5",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_walls_carcassonne1": {
+    "value": "Mura di Carcassonne",
+    "prev_value": null,
+    "en": "Walls of Carcassonne",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b86ba7929b46",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_walls_carcassonne1_desc": {
+    "value": "Le antiche mura di Carcassonne proteggono la valle e le vie tra le terre iberiche e quelle franche. Torri e possenti opere d’ingresso coronano la cinta, custodendo le case all’interno e i campi sottostanti, una formidabile roccaforte su una frontiera a lungo contesa da re e fedi.",
+    "prev_value": null,
+    "en": "The ancient walls of Carcassonne protect the valley and the roads between the Iberian and Frankish lands. Towers and strong gateworks crown the circuit, guarding the houses within and the fields below, a formidable stronghold on a frontier long contested by kings and faiths.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "387e1c563d07",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_walls_mesembria": {
+    "value": "Mura di Mesembria",
+    "prev_value": null,
+    "en": "Walls of Mesembria",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3cd208d2e76b",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_walls_mesembria_desc": {
+    "value": "Le mura che cingono la penisola rocciosa vantano una lunga storia, edificate su fondamenta greche e grazie ai grandi sforzi degli imperatori romani e bizantini. Le massicce cortine in pietra, le torri aggettanti e le porte saldamente difese proteggono il porto e lo stretto istmo che collega la città alla terraferma, rendendo l’insediamento uno dei porti fortificati più imprendibili del Mar Nero occidentale.",
+    "prev_value": null,
+    "en": "The walls that encircle the rocky peninsula have a long history, built upon Greek foundations and great efforts by Roman and Byzantine emperors. The massive stone curtains, projecting towers, and strongly defended gates protect the harbor and the narrow isthmus linking the city to the mainland, making the settlement one of the strongest fortified ports on the western Black Sea.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6000d177fb09",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_walls_sanaa": {
+    "value": "Mura di Sana’a",
+    "prev_value": null,
+    "en": "Walls of Sana'a",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "44a8b3c0cd99",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_walls_sanaa_desc": {
+    "value": "Una cerchia di possenti bastioni cinge il cuore di Sana’a, ergendosi impervia dall’intricato labirinto dei monti Sarawat, mentre la sua grandiosità segnata dal tempo sussurra racconti di terribili battaglie e grandi imprese di uomini e dèi.",
+    "prev_value": null,
+    "en": "A circle of strong rampants encircle the heart of Sana'a, rising impervious from the intricate labyrinth of the Sarawat mountains, their weathered grandeur whispering tales of terrible fights and great deeds of men and gods.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "7b8aa1f35675",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_westminster_abbey_desc": {
+    "value": "Edificata accanto al Tamigi e riccamente dotata dai re d’Inghilterra, l’Abbazia di Westminster è una grande chiesa monastica in pietra, con la lunga navata e lo slanciato coro ornati di capitelli scolpiti e pareti dipinte. Qui i re vengono incoronati e sepolti, e l’abbazia funge da sacro palcoscenico in cui autorità regale e favore divino si uniscono.",
+    "prev_value": null,
+    "en": "Built beside the Thames and richly endowed by the kings of England, Westminster Abbey is a great monastic church of stone, its long nave and soaring choir adorned with sculpted capitals and painted walls. Here kings are crowned and laid to rest, and the abbey serves as a sacred stage where royal authority and divine favor are bound together.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "96bc970dde5c",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_white_stupa": {
+    "value": "Stupa Bianco di Gaochang",
+    "prev_value": null,
+    "en": "White Stupa of Gaochang",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "ae53d70c169a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_white_stupa_desc": {
+    "value": "Commissionato dalle autorità imperiali per segnare i confini del Regno di Mezzo, questo [Glossary('stupa','MA_stupa_glossary')] splendente si erge solitario sulle sabbie roventi del deserto. Il suo disegno attinge ampiamente ai templi tibetani e indiani con la grande cupola bianca arrotondata e la guglia dorata, ma incorpora anche elementi tradizionali cinesi come le fondamenta in legno.",
+    "prev_value": null,
+    "en": "Commissioned by the imperial authorities to mark the reach of the Middle Kingdom, this gleaming [Glossary('stupa','MA_stupa_glossary')] rises alone above the scorched sands of the desert. Its design draws heavily from Tibetan and Indian temples with its great, rounded white dome and gilded spire, but also incorporates traditional Chinese elements such as its wooden foundation.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b9c73f90847f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_whitehorse_hill": {
+    "value": "Collina del Cavallo Bianco",
+    "prev_value": null,
+    "en": "Whitehorse Hill",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "a33af186593b",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 15 -> 26 car. (+11, soglia ~25)"
+    ]
+  },
+  "building_type_MA_whitehorse_hill_desc": {
+    "value": "#flavor Vicino alla città di Abinton vi è un monte con la figura di uno stallone su di esso, ed è bianco. Nulla vi cresce sopra.#!",
+    "prev_value": null,
+    "en": "#flavor Near to the town of Abinton there is a mountain with a figure of a stallion upon it, and it is white. Nothing grows upon it.#!",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "5b4ca1fd2555",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_winchester_minster_desc": {
+    "value": "La grande cattedrale è una vasta basilica in pietra e legno, con un’ampia navata dipinta e numerosi campanili. Domina la città reale, ben più grande di qualsiasi altra sua costruzione, e funge da custode delle tombe reali del Wessex.",
+    "prev_value": null,
+    "en": "The great Minster is a vast basilica of stone and timber, with a broad painted nave and multiple bell towers. It dominates the royal city, much larger than any of its other constructions, and acts as guardian of the Wessex royal tombs.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "604f987aa6c3",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_worms_jewish_quarter": {
+    "value": "Quartiere ebraico di Worms",
+    "prev_value": null,
+    "en": "Jewish Quarter of Worms",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "b0e2d6165bc9",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_worms_jewish_quarter_desc": {
+    "value": "Sede di una delle più importanti comunità ebraiche della Renania, la stretta via è fiancheggiata da case, botteghe e una sinagoga in pietra finemente lavorata. Insieme a Magonza e Spira, la città è un rinomato centro di studi ebraici, che contribuisce allo sviluppo delle tradizioni religiose e intellettuali ashkenazite in tutta Europa.",
+    "prev_value": null,
+    "en": "One of the most important Jewish communities of the Rhineland, the narrow street is lined with houses, workshops, and a synagogue of finely dressed stone. Together with Mainz and Speyer, the city is a renowned center of Jewish scholarship, contributing to the development of Ashkenazi religious and intellectual traditions all across Europe.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "186961d493e1",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ypres_cloth_hall": {
+    "value": "Mercato dei tessuti di Ypres",
+    "prev_value": null,
+    "en": "Ypres Cloth Hall",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6c28af03b337",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 16 -> 28 car. (+12, soglia ~26)"
+    ]
+  },
+  "building_type_MA_ypres_cloth_hall_desc": {
+    "value": "Questo vasto palazzo civico in pietra e legno fu costruito per ospitare la regolamentazione, il deposito e il commercio dei panni di lana che sostengono la ricchezza della città. La sua lunga e ordinata facciata è scandita da arcate, timpani e un’imponente torre civica, coniugando funzione mercantile e autorità urbana. Nelle sue sale a volta mercanti, ufficiali delle corporazioni e magistrati sovrintendono a contratti, misure e dazi nel cuore dell’economia cittadina.",
+    "prev_value": null,
+    "en": "This vast civic hall of stone and timber is constructed to house the regulation, storage, and trade of woolen cloth that sustains the wealth of the city. Its long, orderly façade is articulated by arcades, gables, and a commanding belfry, combining mercantile function with urban authority. Within its vaulted halls, merchants, guild officials, and magistrates oversee contracts, measures, and taxes at the heart of the city’s economy.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "af49ced03569",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_zagreb_church": {
+    "value": "San Marco di Zagabria",
+    "prev_value": null,
+    "en": "Saint Mark's of Zagreb",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "e33c505c4575",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_zagreb_church_desc": {
+    "value": "Costruita con l’aiuto di artigiani italiani e tedeschi, la chiesa di San Marco sovrasta il resto della città. La sua pianta romanica è impreziosita da aggiunte gotiche, e i suoi portali e le pareti sono riccamente dipinti con storie bibliche.",
+    "prev_value": null,
+    "en": "Constructed with the help of Italian and German artisans, the church of Saint Mark towers over the rest of the city. Its Romanesque plan is embellished with Gothic additions, and its portals and walls richly painted with biblical stories.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "2d8de3820cc8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_zalavar_basilica_desc": {
+    "value": "Centro di un insediamento fortificato carolingio nelle paludi dello Zala, la Basilica di Sant’Adriano è un’importante fondazione ecclesiastica della prima cristianizzazione della regione. Costruita come chiesa in pietra a tre navate con un presbiterio pronunciato e strutture occidentali, funge sia da centro missionario sia da chiesa principesca, utilizzata per accrescere la portata diplomatica del suo protettore sulle regioni di confine.",
+    "prev_value": null,
+    "en": "Center of a Carolingian fortified settlement within the marshlands of the Zala, Saint Adrian’s Basilica is a major ecclesiastical foundation of the early Christianization of the region. Built as a three-aisled stone church with a pronounced sanctuary and western structures, it serves as both a missionary center and princely church, used to enhance the diplomatic reach of its protector over the borderland regions.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3bf3de5cb2a8",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_MA_ahistorical_monuments_no": {
+    "value": "Monumenti non plausibili esclusi",
+    "prev_value": null,
+    "en": "Implausible Monuments out",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "6db902df0672",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_MA_ahistorical_monuments_no_desc": {
+    "value": "Gli [special_buildings|E] che potrebbero essere considerati #italic non plausibili#! #bold non#! sono consentiti.",
+    "prev_value": null,
+    "en": "[special_buildings|E] that might be considered #italic implausible#! are #bold not#! allowed.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "3c2d25e0a494",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 53 -> 73 car. (+20, soglia ~64)"
+    ]
+  },
+  "setting_MA_ahistorical_monuments_yes": {
+    "value": "Monumenti non plausibili inclusi",
+    "prev_value": null,
+    "en": "Implausible Monuments in",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f3fabaeade39",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_MA_ahistorical_monuments_yes_desc": {
+    "value": "#help Consigliato:#! Gli [special_buildings|E] che potrebbero essere considerati #italic non plausibili#! sono consentiti.",
+    "prev_value": null,
+    "en": "#help Suggested:#! [special_buildings|E] that might be considered #italic implausible#! are allowed.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "333999c6c517",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 60 -> 82 car. (+22, soglia ~72)"
+    ]
+  },
+  "setting_MA_creator_pack_no_desc": {
+    "value": "In caso di conflitto, gli [special_buildings|E] di #V $game_rule_category_MedievalArts$#! hanno la precedenza su quelli dei #V DLC#!.",
+    "prev_value": null,
+    "en": "When conflicting, [special_buildings|E] from #V $game_rule_category_MedievalArts$#! are preferred over those from #V DLCs#!.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "7fa92e75935a",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_MA_creator_pack_yes": {
+    "value": "DLC favoriti",
+    "prev_value": null,
+    "en": "DLCs Favored",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "030fc9adfdcb",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_MA_creator_pack_yes_desc": {
+    "value": "#help Consigliato:#! Gli [special_buildings|E] dei #V DLC#!, come #V Holy Buildings#!, se attivi, hanno la precedenza su quelli di $game_rule_category_MedievalArts$.",
+    "prev_value": "#help Consigliato:#! Gli [special_buildings|E] dei #V DLC#!, come #V Holy Buildings#! — se attivi — hanno la precedenza su quelli di $game_rule_category_MedievalArts$.",
+    "en": "#help Suggested:#! [special_buildings|E] from #V DLCs#! such as #V Holy Buildings#! - when enabled - are preferred over those from $game_rule_category_MedievalArts$.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "9726fdb7f0f3",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_MA_monuments_all": {
+    "value": "$game_rule_category_MedievalArts$ favorito",
+    "prev_value": null,
+    "en": "$game_rule_category_MedievalArts$ Favored",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "f682b0d05b03",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_MA_monuments_all_desc": {
+    "value": "#help Consigliato:#! In caso di conflitto, gli [special_buildings|E] di #V $game_rule_category_MedievalArts$#! hanno la precedenza su quelli del gioco base.",
+    "prev_value": null,
+    "en": "#help Suggested:#! When conflicting, [special_buildings|E] from #V $game_rule_category_MedievalArts$#! are preferred over the base game.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "a985ac86c6fc",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_MA_monuments_selection": {
+    "value": "Gioco base favorito",
+    "prev_value": null,
+    "en": "Base Game Favored",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "9d147c5c83e3",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_MA_monuments_selection_desc": {
+    "value": "In caso di conflitto, gli [special_buildings|E] del #V gioco base#! hanno la precedenza su quelli di $game_rule_category_MedievalArts$.",
+    "prev_value": null,
+    "en": "When conflicting, [special_buildings|E] from the #V base game#! are preferred over $game_rule_category_MedievalArts$.",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-25T22:09:22",
+    "en_hash": "c5bf2da6c6ae",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 57 -> 75 car. (+18, soglia ~68)"
+    ]
+  },
+  "building_type_MA_ashoka_palace1_desc": {
+    "value": "Il palazzo del grande [Glossary('Ashoka','MA_ashoka_glossary')] testimonia la ricchezza e la potenza degli antichi re dell’India. Le sue ampie corti e le sale colonnate hanno ispirato racconti di straordinario splendore, e la loro imponenza e raffinatezza rappresentano un degno modello per chiunque voglia restaurare le glorie del passato.",
+    "prev_value": "Il palazzo del grande [Glossary('Ashoka','MA_ashoka_glossary')] testimonia la ricchezza e la potenza degli antichi re dell’India. Le sue ampie corte e le sale colonnate hanno ispirato racconti di straordinario splendore, e la loro imponenza e raffinatezza rappresentano un degno modello per chiunque voglia restaurare le glorie del passato.",
+    "en": "The palace of the great [Glossary('Ashoka','MA_ashoka_glossary')] bears witness to the wealth and power of the ancient kings of India. Its broad courts and colonnaded halls have inspired tales of uncommon splendour, their scale and refinement a worthy model for those who would restore the glories of old.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:52:01",
+    "en_hash": "0e5dc698c10f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_knin_fortress_desc": {
+    "value": "Estesa lungo una stretta cresta calcarea sopra la valle del Cherca, la fortezza di Knin forma un lungo complesso difensivo articolato in mura, torri e corti recintate. La sua posizione controlla le vie tra la costa e le pianure interne, affermandola come una delle principali roccaforti regie della regione.",
+    "prev_value": "Estesa lungo una stretta cresta calcarea sopra la valle del Cherca, la fortezza di Knin forma un lungo complesso difensivo articolato in mura, torri e corte recintate. La sua posizione controlla le vie tra la costa e le pianure interne, affermandola come una delle principali roccaforti regie della regione.",
+    "en": "Extended along a narrow limestone ridge above the Krka valley, the fortress of Knin forms a long, segmented defensive complex of walls, towers, and enclosed courts. Its position controls the routes between the coast and the inland plains, establishing it as a principal royal stronghold in the region.",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "91a1e9d25866",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_peel_castle3": {
+    "value": "Castello di Peel",
+    "prev_value": null,
+    "en": "Peel Castle",
+    "file": "Batch_Quarantena_Da_Correggere_Rifinito.yml",
+    "ts": "2026-11-25T22:18:44",
+    "en_hash": "6aeeda8a856a",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_athenaion": {
+    "value": "Athenaion di Siracusa",
+    "prev_value": null,
+    "en": "Athenaion of Syracuse",
+    "file": "Batch_Quarantena_Da_Correggere_Rifinito.yml",
+    "ts": "2026-11-25T22:18:44",
+    "en_hash": "e6937798a200",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_parigoritissa": {
+    "value": "Panagia Parigoritissa",
+    "prev_value": null,
+    "en": "Panagia of Parigoritissa",
+    "file": "Batch_Quarantena_Da_Correggere_Rifinito.yml",
+    "ts": "2026-11-25T22:18:44",
+    "en_hash": "b76f923d1808",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_hegra": {
+    "value": "Qasr al-Farid",
+    "prev_value": null,
+    "en": "Qasr al-Farid",
+    "file": "gemini-code-1795640927223.yml",
+    "ts": "2026-11-26T11:47:51",
+    "en_hash": "6d307af1c8e9",
+    "source": "argon",
+    "warnings": []
+  },
+  "rule_MA_monuments": {
+    "value": "$game_rule_category_MedievalArts$: Monumenti",
+    "prev_value": null,
+    "en": "$game_rule_category_MedievalArts$: Monuments",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "ea9e8704bbd3",
+    "source": "argon",
+    "warnings": []
+  },
+  "rule_MA_ahistorical_monuments": {
+    "value": "$game_rule_category_MedievalArts$: Plausibilità",
+    "prev_value": null,
+    "en": "$game_rule_category_MedievalArts$: Implausibility",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "193131a07278",
+    "source": "argon",
+    "warnings": []
+  },
+  "rule_MA_creator_pack": {
+    "value": "$game_rule_category_MedievalArts$: DLC",
+    "prev_value": null,
+    "en": "$game_rule_category_MedievalArts$: DLCs",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "edc926fda5a1",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_toulouse_basilica": {
+    "value": "Basilica di Tolosa",
+    "prev_value": null,
+    "en": "Toulouse Basilica",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "0084e58d6431",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ephesus_basilica": {
+    "value": "Basilica di Efeso",
+    "prev_value": null,
+    "en": "Ephesus Basilica",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "9c3fea7e85f6",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_arles_amphiteatre": {
+    "value": "Anfiteatro di Arles",
+    "prev_value": null,
+    "en": "Arles Amphiteatre",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "5f73040ef900",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_pharos_alexandria": {
+    "value": "Faro di Alessandria",
+    "prev_value": null,
+    "en": "Pharos",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "c4e2ae59638f",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_meroe_pyramids": {
+    "value": "Piramidi di Meroe",
+    "prev_value": null,
+    "en": "Meroë Pyramids",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "8cd835f26e9e",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_saint_martin": {
+    "value": "Basilica di San Martino",
+    "prev_value": null,
+    "en": "Basilica of Saint Martin",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "8abf1dc4d121",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_jebel_hafeet": {
+    "value": "Jebel Hafeet",
+    "prev_value": null,
+    "en": "Jebe Hafeet",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "498ab12d98af",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_aetna": {
+    "value": "Etna",
+    "prev_value": null,
+    "en": "Aetna",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "9ab3dc315b05",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_duomo_brescia": {
+    "value": "Duomo di Brescia",
+    "prev_value": null,
+    "en": "Brescia Duomo",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "47e5f2d432bd",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_nilometer": {
+    "value": "Nilometro",
+    "prev_value": null,
+    "en": "Nilometer",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "b1d840715525",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_saint_gall": {
+    "value": "San Gallo",
+    "prev_value": null,
+    "en": "Saint Gall",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "35a90b834e7c",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_gommateshwara1": {
+    "value": "Templi di Vindhyagiri",
+    "prev_value": null,
+    "en": "Vindhyagiri Temples",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "ec9191319f42",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_winchester_minster": {
+    "value": "Cattedrale di Winchester",
+    "prev_value": null,
+    "en": "Winchester Minster",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "6bb732db5c64",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_guerande_salt_marshes": {
+    "value": "Saline di Guérande",
+    "prev_value": null,
+    "en": "Guérande Salt Marshes",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "eca7b706521d",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_saint_denis_basilica1": {
+    "value": "Basilica di Saint-Denis",
+    "prev_value": null,
+    "en": "Basilica of Saint-Denis",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "2c8ca3a1410c",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_saint_denis_basilica1": {
+    "value": "Basilica Reale di Saint-Denis",
+    "prev_value": null,
+    "en": "Royal Basilica of Saint-Denis",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "692558489cc8",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_saint_denis_basilica2": {
+    "value": "Grande Coro di Saint-Denis",
+    "prev_value": null,
+    "en": "Great Choir of Saint-Denis",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "4d0336e629d9",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_olympus": {
+    "value": "Olimpo",
+    "prev_value": null,
+    "en": "Olympus",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "2d62f5e41e71",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_ararat": {
+    "value": "Monte Ararat",
+    "prev_value": null,
+    "en": "Mount Ararat",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "d1e692ec5702",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_zalavar_basilica": {
+    "value": "Basilica di Sant’Adriano",
+    "prev_value": null,
+    "en": "Saint Adrian's Basilica",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "d64f7d90cd88",
+    "source": "argon",
+    "warnings": []
+  },
+  "MA_peel_castle1": {
+    "value": "Monastero dell’Isola di San Patrizio",
+    "prev_value": null,
+    "en": "Saint Patrick’s Isle Monastery",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "fe3c47416cae",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_amaravati_stupa": {
+    "value": "Stupa di Amaravati",
+    "prev_value": null,
+    "en": "Amaravati Stupa",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "a278434a9ce8",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_devagiri": {
+    "value": "Devagiri",
+    "prev_value": null,
+    "en": "Devagiri",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "8fe9ecbdf565",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_sri_pada": {
+    "value": "Monte Malaya",
+    "prev_value": null,
+    "en": "Mount Malaya",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "b4da14bb0111",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_cefalu_duomo": {
+    "value": "Duomo di Cefalù",
+    "prev_value": null,
+    "en": "Cefalù Duomo",
+    "file": "Fix_Audit_Finale_MA.yml",
+    "ts": "2026-11-26T11:47:52",
+    "en_hash": "1e5e6ec99237",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_carnac_stones": {
+    "value": "Allineamenti di Carnac",
+    "prev_value": null,
+    "en": "Carnac Stones",
+    "file": "gemini-code-1795895037842.yaml",
+    "ts": "2026-11-28T20:44:34",
+    "en_hash": "73efe05c5f87",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_hill_tara": {
+    "value": "Collina di Tara",
+    "prev_value": null,
+    "en": "Hill of Tara",
+    "file": "gemini-code-1795895037842.yaml",
+    "ts": "2026-11-28T20:44:34",
+    "en_hash": "6bbfcf12c177",
+    "source": "argon",
+    "warnings": []
+  },
+  "building_type_MA_rock_cashel": {
+    "value": "Rocca di Cashel",
+    "prev_value": null,
+    "en": "Rock of Cashel",
+    "file": "gemini-code-1795895037842.yaml",
+    "ts": "2026-11-28T20:44:34",
+    "en_hash": "d31da38320ae",
+    "source": "argon",
+    "warnings": []
+  }
+}

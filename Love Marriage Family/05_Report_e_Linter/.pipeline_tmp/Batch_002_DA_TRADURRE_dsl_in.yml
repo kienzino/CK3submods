@@ -1,0 +1,1029 @@
+﻿l_spanish:
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# BATCH 002 - Progetto: Love Marriage Family - Categoria: DA_TRADURRE (150 stringhe)
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 24 car.; max consigliato: ~34 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse.1330.t:0 "Remembering Those Passed"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: NO articolo/prep davanti a [ROOT.Char.GetPrimarySpouse.GetFaith.HouseOfWorship] (include già articolo/prep) | PRONOME OGGETTO [ROOT.Char.GetPrimarySpouse.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'la', 'lo')); usa [ROOT.Char.GetPrimarySpouse.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [ROOT.Char.GetPrimarySpouse.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.Char.GetPrimarySpouse.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(dead_relative.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(dead_relative.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PARENTELA: integra direttamente con articolo/possessivo via Select_CString/LocalPlayerString (mai tra parentesi dopo 'genitore')
+# [TIER]: T2
+ lmf_spouse.1330.desc.start:0 "I was passing through a town near {N1:Toponym} on business when a local magistrate informed me that my {F1:wife/husband} was visiting a local {W1:HouseOfWorship}.... which was a surprise, though I didn't tell the magistrate that.\n\nSure enough, I later found {C1:her/him} there, merely sitting there by the altar, looking sad. \"{C1}? Is something amiss?\" I asked.\n\nMy presence took {C1:her/him} by surprise, but {C1:she/he} quickly recovered {C1:her/his} composure. \"I... was just thinking of my {U1:LMF_RelationToMeShort}.\"\n\nAh, that made sense. {U2:direct_address_by_familiarity} died "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME OGGETTO [dead_relative.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(dead_relative.IsFemale, 'la', 'lo')); usa [dead_relative.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [ROOT.Char.GetPrimarySpouse.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse.1330.desc.6month:0 "some months ago. Odd that {C1} would be here now, the funeral long past, but then I didn't know {Q1:her/him} as {C1:she/he} did.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 26 car.; max consigliato: ~36 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse.1330.desc.default:0 "I saw no reason not to, so "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 35 car.; max consigliato: ~45 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PARENTELA: integra direttamente con articolo/possessivo via Select_CString/LocalPlayerString (mai tra parentesi dopo 'genitore')
+# [TIER]: T2
+ lmf_spouse.1330.desc.friend:0 "My {F1:wife/husband} happens to also be my friend, so "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 28 car.; max consigliato: ~38 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse.1330.desc.lover:0 "This was my dearest love, so "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 42 car.; max consigliato: ~52 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [dead_relative.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO SU NOME PROPRIO [ROOT.Char.GetPrimarySpouse.GetFirstNamePossessive*]: inverti con 'di [ROOT.Char.GetPrimarySpouse.GetFirstName*]', MAI ITA_del_Char_* davanti a GetFirstName* | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_spouse.1330.desc.month:0 "just recently. Of course {Q1:she/he} would be on {C1}'s mind.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 50 car.; max consigliato: ~60 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PARENTELA: integra direttamente con articolo/possessivo via Select_CString/LocalPlayerString (mai tra parentesi dopo 'genitore')
+# [TIER]: T2
+ lmf_spouse.1330.desc.rival:0 "My {F1:wife/husband} and I are hardly on friendly terms, yet even so "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME OGGETTO [dead_relative.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(dead_relative.IsFemale, 'la', 'lo')); usa [dead_relative.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [ROOT.Char.GetPrimarySpouse.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse.1330.desc.year:0 "almost a year ago, I think. Odd that {C1} would be here now, after so long, but then I didn't know {Q1:her/him} as {C1:she/he} did.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: company = Compagnia
+# [ATTENZIONE]: PRONOME OGGETTO [dead_relative.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(dead_relative.IsFemale, 'la', 'lo')); usa [dead_relative.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [ROOT.Char.GetPrimarySpouse.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PARENTELA: integra direttamente con articolo/possessivo via Select_CString/LocalPlayerString (mai tra parentesi dopo 'genitore')
+# [TIER]: T2
+ lmf_spouse.1330.desc.end:0 "I sat and listened to my {F1:wife/husband} talk about {Q1:her/him}. It was hours before {C1} was ready to depart, and I could tell that {C1:she/he} was grateful for my company."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 26 car.; max consigliato: ~36 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME OGGETTO [ROOT.Char.GetPrimarySpouse.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'la', 'lo')); usa [ROOT.Char.GetPrimarySpouse.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_spouse.1330.a:0 "I'm glad I was there for {Q1:her/him}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 15 car.; max consigliato: ~25 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVO [ROOT.Char.GetPrimarySpouse.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse.1340.t:0 "A Thorn in {Q1:her/his} Side"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [CONTESTO CUSTOM]: GetDaughterSon -> es. "figlia" / "figlio" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: PRONOME OGGETTO [bastard_child.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(bastard_child.IsFemale, 'la', 'lo')); usa [bastard_child.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [ROOT.Char.GetPrimarySpouse.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.Char.GetPrimarySpouse.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | FALSO AMICO 'actually' = in realtà (MAI "attualmente") | PARENTELA: integra direttamente con articolo/possessivo via Select_CString/LocalPlayerString (mai tra parentesi dopo 'genitore')
+# [TIER]: T2
+ lmf_spouse.1340.desc.start:0 "\"I want {C1:her/him} #EMP gone#!.\"\n\nThis wasn't the first time my {F1:wife/husband} had brought up the presence of my bastard {F2:daughter/son} at my court in {N1:Toponym}, but it was the first time {Q1:she/he}'d actually demanded that I send {C1} away. I sighed, seeing that {Q1:she/he} was determined to have {Q1:her/his} way. "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 48 car.; max consigliato: ~58 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [CONTESTO CUSTOM]: GetDaughterSon -> es. "figlia" / "figlio" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: PRONOME SOGGETTO [bastard_child.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PARENTELA: integra direttamente con articolo/possessivo via Select_CString/LocalPlayerString (mai tra parentesi dopo 'genitore')
+# [TIER]: T2
+ lmf_spouse.1340.desc.adult:0 "\"{Q1:she/he} my #EMP {F1:daughter/son} #!, {C1},\" I objected.\n\n\"{Q1:she/he} a fully grown {F2:woman/man}! "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [bastard_child.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse.1340.desc.child:0 "\"{Q1:she/he} a #EMP child #!, {C1},\" I objected.\n\n\"That's the point! {Q1:she/he} is not #EMP my #! child! "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: PRONOME OGGETTO [bastard_child.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(bastard_child.IsFemale, 'la', 'lo')); usa [bastard_child.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [ROOT.Char.GetPrimarySpouse.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse.1340.desc.end:0 "Do you have any idea how keeping {Q1:her/him} at court makes me look? Do you #EMP care #!?!\"\n\nWith that, {Q2:she/he} turned and stormed out of the room... though I could tell that wasn't going to be the last I'd hear on the topic."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 37 car.; max consigliato: ~47 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: PRONOME OGGETTO [bastard_child.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(bastard_child.IsFemale, 'la', 'lo')); usa [bastard_child.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_spouse.1340.a:0 "\"Very well, I'll send {Q1:her/him} to {U1:direct_address_by_familiarity} court.\""
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 35 car.; max consigliato: ~45 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [bastard_child.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse.1340.b:0 "\"Fine. Out {Q1:she/he} goes. Are you happy?!\""
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 41 car.; max consigliato: ~51 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [CONTESTO CUSTOM]: GetDaughterSon -> es. "figlia" / "figlio" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: PRONOME SOGGETTO [bastard_child.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PARENTELA: integra direttamente con articolo/possessivo via Select_CString/LocalPlayerString (mai tra parentesi dopo 'genitore')
+# [TIER]: T2
+ lmf_spouse.1340.c:0 "\"No. {Q1:she/he} my {F1:daughter/son} and thus my responsibility.\""
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME OGGETTO [ROOT.GetCharacter.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.GetCharacter.IsFemale, 'la', 'lo')); usa [ROOT.GetCharacter.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PARENTELA: integra direttamente con articolo/possessivo via Select_CString/LocalPlayerString (mai tra parentesi dopo 'genitore')
+# [TIER]: T2
+ lmf_spouse_court_arrogant:0 "somehow saw {Q1:herself/himself} as above it all. Especially now that {Q1:she/he} was my {F1:wife/husband} and their new {F2:lady/lord}. {Q1:her/his} sudden airs certainly earned {Q1:her/him} no fans at my court"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME OGGETTO [ROOT.GetCharacter.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.GetCharacter.IsFemale, 'la', 'lo')); usa [ROOT.GetCharacter.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_court_benevolent:0 "was hesitant at first. Yet the sheer gentleness of {Q1:her/his} nature was obvious for all to see, and it wasn't long before half the court adored {Q1:her/him} and {Q1:she/he} moved among them with a kind and familiar smile as if {Q1:she/he}'d been here for ages"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME OGGETTO [ROOT.GetCharacter.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.GetCharacter.IsFemale, 'la', 'lo')); usa [ROOT.GetCharacter.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_spouse_court_depressed:0 "appeared to be mostly numb to it all. {Q1:her/his} melancholy clung to {Q1:her/him} like a shroud, a sadness that everyone remarked upon... shouldn't a newlywed {F1:woman/man} be joyous? Alas, it was not so"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_court_diligent:0 "was vocal about how serious {C1:she/he} considered the duty of being their {C1}. It was clear to all this was not something {C1:she/he} would shy away from, and everyone knew it"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte | personality = Personalità
+# [ATTENZIONE]: PRONOME OGGETTO [ROOT.GetCharacter.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.GetCharacter.IsFemale, 'la', 'lo')); usa [ROOT.GetCharacter.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_court_dominant:0 "met the challenge with the strength I expected of {Q1:her/him}. {Q1:she/he} looked the court in the eye and did not waver, immediately winning over a great many through sheer determination and the force of her personality. As is {Q1:her/his} way"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_court_drunkard:0 "was... mostly drunk. {Q1:she/he} overindulged at the welcome dinner, during {Q1:her/his} first court, and honestly at almost every other occasion. No-one wanted to say anything, but I was all too aware of {Q1:her/his} grand display"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME OGGETTO [ROOT.GetCharacter.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.GetCharacter.IsFemale, 'la', 'lo')); usa [ROOT.GetCharacter.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_court_dull:0 "was not really up to the task. At {Q1:her/his} first court, everyone who spoke to {Q1:her/him} quickly absented themself from {Q1:her/his} dull conversation until, finally, {Q1:she/he} stood there awkward and all alone. It has not improved since"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PRONOME OGGETTO [ROOT.GetCharacter.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.GetCharacter.IsFemale, 'la', 'lo')); usa [ROOT.GetCharacter.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_spouse_court_dumb:0 "was not really up to the task. {Q1:she/he} blinked vapidly when I tried to explain the duties before {Q1:her/him}, and mostly stumbled about the {N1:FortifiedBuilding}... constantly forgetting where {Q1:she/he} was going and what {Q1:she/he} was supposed to be doing"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: courtiers = Cortigiani
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PRONOME OGGETTO [ROOT.GetCharacter.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.GetCharacter.IsFemale, 'la', 'lo')); usa [ROOT.GetCharacter.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_spouse_court_fallthrough:0 "did {Q1:her/his} best. Thankfully, while {Q1:she/he} impressed no-one, neither did {Q1:she/he} offend or make any notable mistakes. My courtiers mostly ignored {Q1:her/him}, truth be told, and perhaps that was for the best"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_court_gregarious:0 "quickly became the life of the {N1:FortifiedBuilding}. {Q1:her/his} quick smile and exuberant nature won over even those who didn't want to be won over. {Q1:her/his} laugh during the feasts could be heard from the courtyard, I'm told"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | FALSO AMICO 'attend' = partecipare / assistere (MAI "attendere")
+# [TIER]: T2
+ lmf_spouse_court_introverted:0 "found it all rather overwhelming. When not expressly called to attend court or a dinner, {Q1:she/he} hid in {Q1:her/his} bedchambers. Even when {Q1:she/he} did come out, {Q1:she/he} mostly hung back and spoke to no-one"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PRONOME OGGETTO [ROOT.GetCharacter.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.GetCharacter.IsFemale, 'la', 'lo')); usa [ROOT.GetCharacter.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_court_levelheaded:0 "approached the matter with a level head. {Q1:she/he} clearly appreciated the duty that lay before {Q1:her/him}, and {Q1:her/his} practical nature was evident to all"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PRONOME OGGETTO [ROOT.GetCharacter.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.GetCharacter.IsFemale, 'la', 'lo')); usa [ROOT.GetCharacter.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_spouse_court_lunatic:0 "was... not at {Q1:her/his} best. {Q1:she/he} often acted as if {Q1:she/he} didn't know where {Q1:she/he} was. At one point, {Q1:she/he} stood up in the middle of court, screamed, and dashed from the room. We couldn't find {Q1:her/him} for #EMP hours#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME OGGETTO [ROOT.GetCharacter.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(ROOT.GetCharacter.IsFemale, 'la', 'lo')); usa [ROOT.GetCharacter.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_spouse_court_malicious:0 "sneered at all the talk. {Q1:she/he} strode into the {N1:FortifiedBuilding} as if {Q1:she/he} owned it, {Q1:her/his} acidic nature earning {Q1:her/him} no quick friends at my court"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte | members = Membri
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | FALSO AMICO 'actually' = in realtà (MAI "attualmente")
+# [TIER]: T2
+ lmf_spouse_court_smart:0 "cleverly spoke to all the right people about all the right things, from the most important members of the court to those servants {Q1:she/he} could tell actually ran the {N1:FortifiedBuilding}. It was a wonder to behold how quickly {Q1:she/he} had them eating out of {Q1:her/his} hands"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_court_submissive:0 "did as {Q1:she/he} was told, and not much else. {Q1:she/he} hung {Q1:her/his} head meekly, overwhelmed by the size of my court, and remained mostly silent unless {Q1:she/he} was first spoken to"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_court_temper:0 "was furious. {Q1:she/he} hated all the gossip and assumed everyone in the {N1:FortifiedBuilding} felt the same way. {Q1:her/his} temper has already become notorious among the servants as well as the talk of the court"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 27 car.; max consigliato: ~37 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rem_albino:0 "the paleness of {Q1:her/his} albino skin"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 24 car.; max consigliato: ~34 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse_rem_beautiful_female:0 "her extraordinary beauty"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 30 car.; max consigliato: ~40 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: handsome = Bello
+# [TIER]: T0
+ lmf_spouse_rem_beautiful_male:0 "how remarkably handsome he was"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 33 car.; max consigliato: ~43 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: terrible = terribile
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rem_disfigured:0 "{Q1:her/his} terrible and tragic disfigurement"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 24 car.; max consigliato: ~34 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_dwarf:0 "how incredibly short {Q1:she/he} was"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 29 car.; max consigliato: ~39 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rem_fallback1:0 "the choice of {Q1:her/his} outfit that day"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 36 car.; max consigliato: ~46 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_fallback2:0 "{Q1:her/his} hair or whether or not {Q1:she/he} smiled enough"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 38 car.; max consigliato: ~48 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_fallback3:0 "how much shorter {Q1:she/he} was than they'd heard"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 28 car.; max consigliato: ~38 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PARENTELA: integra direttamente con articolo/possessivo via Select_CString/LocalPlayerString (mai tra parentesi dopo 'genitore')
+# [TIER]: T2
+ lmf_spouse_rem_fallback4:0 "how this {F1:wife/husband} compared to my last"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 45 car.; max consigliato: ~55 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_fallback5:0 "how {Q1:she/he} didn't look anything like they'd imagined"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 50 car.; max consigliato: ~60 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_fallback6:0 "how it seemed like {Q1:she/he} wasn't ready to rule at my side"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 27 car.; max consigliato: ~37 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rem_fallback7:0 "how dashing {Q1:she/he} looked in {Q1:her/his} armor"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 38 car.; max consigliato: ~48 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_fallback8:0 "how {Q1:she/he} seemed remarkably healthy and spry"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 40 car.; max consigliato: ~50 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_fallback9:0 "whether {C1:she/he}'d ever prove {C1:herself/himself} worthy of being my {C1}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 35 car.; max consigliato: ~45 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_fat:0 "how much fatter {Q1:she/he} was than they heard"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 23 car.; max consigliato: ~33 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_giant:0 "how enormously tall {Q1:she/he} was"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 41 car.; max consigliato: ~51 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_inbred:0 "how clearly {Q1:she/he} was the product of inbreeding"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 47 car.; max consigliato: ~57 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse_rem_leper:0 "how shocking it was that I should marry a leper"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 37 car.; max consigliato: ~47 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_spouse_rem_old:0 "how much older {Q1:she/he} was than they expected"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 34 car.; max consigliato: ~44 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse_rem_pregnant:0 "the obvious state of her pregnancy"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 35 car.; max consigliato: ~45 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse_rem_pretty_female:0 "how very pretty they considered her"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 34 car.; max consigliato: ~44 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse_rem_pretty_male:0 "how attractive they considered him"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 30 car.; max consigliato: ~40 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse_rem_strong:0 "his obvious power and strength"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 37 car.; max consigliato: ~47 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse_rem_ugly_female:0 "how unattractive they thought she was"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 28 car.; max consigliato: ~38 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse_rem_ugly_male:0 "how ugly they considered him"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 35 car.; max consigliato: ~45 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse_rem_weak:0 "how puny and weak he appeared to be"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 36 car.; max consigliato: ~46 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: character = personaggio | stories = Storie
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rep_adulterer:0 "the stories of {Q1:her/his} loose moral character"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 31 car.; max consigliato: ~41 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: cannibal = Cannibale
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rep_cannibal:0 "{Q1:her/his} sordid reputation as a cannibal"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 11 car.; max consigliato: ~21 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [ROOT.GetCharacter.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | NO articolo/prep davanti a [ROOT.GetCharacter.GetCulture.GetNameNoTooltip] (usa 'di cultura ...' / 'del popolo ...')
+# [TIER]: T2
+ lmf_spouse_rep_culture:0 "the fact {Q1:she/he} is {N1:Culture}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 44 car.; max consigliato: ~54 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: claims = pretese | legitimacy = Legittimità
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rep_disputed:0 "the claims regarding the legitimacy of {Q1:her/his} birth"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 39 car.; max consigliato: ~49 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ lmf_spouse_rep_faith:0 "the fact that the new {C1} was going to be a {N1:Clergy}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 37 car.; max consigliato: ~47 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: FALSO AMICO 'rumors' = voce / diceria (MAI "rumore")
+# [TIER]: T0
+ lmf_spouse_rep_fallback1:0 "baseless rumors conjured from nothing"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 36 car.; max consigliato: ~46 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse_rep_fallback2:0 "imaginary tales from who-knows-where"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 36 car.; max consigliato: ~46 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rep_illegitimate:0 "the shocking nature of {Q1:her/his} bastard birth"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 43 car.; max consigliato: ~53 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rep_incestuous_other:0 "{Q1:her/his} sordid reputation as one who commits incest"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 45 car.; max consigliato: ~55 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: incestuous = Incestuoso
+# [TIER]: T0
+ lmf_spouse_rep_incestuous_ruler:0 "the sordid and incestuous nature of our union"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 40 car.; max consigliato: ~50 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rep_murderer:0 "the lurid tales of {Q1:her/his} supposed many murders"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 54 car.; max consigliato: ~65 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ lmf_spouse_rep_religion:0 "the shocking fact that the new {C1} was going to be a hated {N1:Clergy}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 31 car.; max consigliato: ~41 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: sodomite = Sodomita
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rep_sodomite:0 "{Q1:her/his} sordid reputation as a sodomite"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 36 car.; max consigliato: ~46 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVO [ROOT.GetCharacter.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_spouse_rep_witch:0 "{Q1:her/his} sordid reputation as a worshipper of {N1:Deity}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 7 car.; max consigliato: ~17 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [CONTESTO CUSTOM]: DaughterSon -> es. "figlia" / "figlio" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_teenage_child_default:0 "teenage {F1:daughter/son}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 5 car.; max consigliato: ~15 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [CONTESTO CUSTOM]: DaughterSon -> es. "figlia" / "figlio" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_young_child_default:0 "young {F1:daughter/son}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 9 car.; max consigliato: ~19 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_young_man:0 "young man"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 11 car.; max consigliato: ~21 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_young_woman:0 "young woman"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 7 car.; max consigliato: ~17 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [CONTESTO CUSTOM]: DaughterSon -> es. "figlia" / "figlio" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_younger_child:0 "younger {F1:daughter/son}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 8 car.; max consigliato: ~18 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [CONTESTO CUSTOM]: DaughterSon -> es. "figlia" / "figlio" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_youngest_child:0 "youngest {F1:daughter/son}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 50 car.; max consigliato: ~60 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: courtier = Cortigiano
+# [ATTENZIONE]: PRONOME SOGGETTO [check.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmfmod.demand.agree.courtier.tt:0 "{C1} must agree to your demand because {C1:she/he} is your courtier"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 52 car.; max consigliato: ~62 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: hook = Gancio
+# [ATTENZIONE]: PRONOME OGGETTO [check.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(check.IsFemale, 'la', 'lo')); usa [check.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmfmod.demand.agree.hook.tt:0 "{C1} must agree to your demand because you have a hook on {C1:her/him}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 50 car.; max consigliato: ~60 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [check.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmfmod.demand.agree.prisoner.tt:0 "{C1} must agree to your demand because {C1:she/he} is your prisoner"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 42 car.; max consigliato: ~52 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVE: inverti con 'di ...' rimuovendo Possessive | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ loved_family_feast_sermon:0 "{P1} took a liking to {P2}'s {A1:FaithAdj} sermon at a family feast."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 42 car.; max consigliato: ~52 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVE: inverti con 'di ...' rimuovendo Possessive | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ loved_family_feast_sermon_corresponding:0 "{P1} took a liking to {P2}'s {A1:FaithAdj} sermon at a family feast."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 9 chiavi identiche propagate all'ingestione (lover_diplomacy_advice_small_modifier, lover_intrigue_advice_modifier, lover_intrigue_advice_small_modifier, ...)
+# [VINCOLO UI]: UI_BREVE (visibili: 16 car.; max consigliato: ~26 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lover_diplomacy_advice_modifier:0 "A Lover's Advice"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 1 chiavi identiche propagate all'ingestione (lover_diplomacy_help_small_modifier)
+# [VINCOLO UI]: UI_BREVE (visibili: 13 car.; max consigliato: ~23 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lover_diplomacy_help_modifier:0 "Tactful Lover"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 17 car.; max consigliato: ~27 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lover_distraction_modifier:0 "Distracting Lover"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 1 chiavi identiche propagate all'ingestione (lover_intrigue_help_small_modifier)
+# [VINCOLO UI]: UI_BREVE (visibili: 14 car.; max consigliato: ~24 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lover_intrigue_help_modifier:0 "Watchful Lover"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 49 car.; max consigliato: ~59 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [secret|E] = "Segreto"
+# [TIER]: T2
+ lover_jailed_to_keep_secret:0 "Extracted a forced promise from {C1} not to reveal the {K1:secret}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 34 car.; max consigliato: ~44 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ lover_jealousy:0 "{P1} has become incredibly jealous of {P2}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 34 car.; max consigliato: ~44 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ lover_jealousy_corresponding:0 "{P1} has become incredibly jealous of {P2}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 1 chiavi identiche propagate all'ingestione (lover_learning_help_small_modifier)
+# [VINCOLO UI]: UI_BREVE (visibili: 13 car.; max consigliato: ~23 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lover_learning_help_modifier:0 "Learned Lover"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 1 chiavi identiche propagate all'ingestione (lover_martial_help_small_modifier)
+# [VINCOLO UI]: UI_BREVE (visibili: 16 car.; max consigliato: ~26 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lover_martial_help_modifier:0 "Discerning Lover"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 1 chiavi identiche propagate all'ingestione (physician_lover_nurses_me_modifier)
+# [VINCOLO UI]: UI_BREVE (visibili: 19 car.; max consigliato: ~29 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lover_nurses_me_modifier:0 "Lover at my Bedside"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 26 car.; max consigliato: ~36 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [secret|E] = "Segreto"
+# [TIER]: T2
+ lover_promise_to_keep_secret:0 "{C1} promises not to reveal the {K1:secret}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 38 car.; max consigliato: ~48 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [lmf_lover_rating|E] = "Grado d’amore"
+# [TIER]: T2
+ lover_rating_raise_to_1_tt:0 "{X1} Your {K1:lmf_lover_rating} with {C1} will increase to #difficulty_hard Waning Love#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 36 car.; max consigliato: ~46 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [lmf_lover_rating|E] = "Grado d’amore"
+# [TIER]: T2
+ lover_rating_raise_to_2_tt:0 "{X1} Your {K1:lmf_lover_rating} with {C1} will increase to #difficulty_hard Affection#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 31 car.; max consigliato: ~41 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [lmf_lover_rating|E] = "Grado d’amore"
+# [TIER]: T2
+ lover_rating_raise_to_3_tt:0 "{X1} Your {K1:lmf_lover_rating} with {C1} will increase to #difficulty_hard Love#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 39 car.; max consigliato: ~49 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [lmf_lover_rating|E] = "Grado d’amore"
+# [TIER]: T2
+ lover_rating_raise_to_4_tt:0 "{X1} Your {K1:lmf_lover_rating} with {C1} will increase to #difficulty_hard Abiding Love#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 36 car.; max consigliato: ~46 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [lmf_lover_rating|E] = "Grado d’amore"
+# [TIER]: T2
+ lover_rating_raise_to_5_tt:0 "{X1} Your {K1:lmf_lover_rating} with {C1} will increase to #difficulty_hard Adoration#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 38 car.; max consigliato: ~48 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [lmf_lover_rating|E] = "Grado d’amore"
+# [TIER]: T2
+ lover_rating_reduce_to_0_tt:0 "{X1} Your {K1:lmf_lover_rating} with {C1} will be reduced to #difficulty_hard Lost Love#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 40 car.; max consigliato: ~50 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [lmf_lover_rating|E] = "Grado d’amore"
+# [TIER]: T2
+ lover_rating_reduce_to_1_tt:0 "{X1} Your {K1:lmf_lover_rating} with {C1} will be reduced to #difficulty_hard Waning Love#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 38 car.; max consigliato: ~48 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [lmf_lover_rating|E] = "Grado d’amore"
+# [TIER]: T2
+ lover_rating_reduce_to_2_tt:0 "{X1} Your {K1:lmf_lover_rating} with {C1} will be reduced to #difficulty_hard Affection#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 33 car.; max consigliato: ~43 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [lmf_lover_rating|E] = "Grado d’amore"
+# [TIER]: T2
+ lover_rating_reduce_to_3_tt:0 "{X1} Your {K1:lmf_lover_rating} with {C1} will be reduced to #difficulty_hard Love#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 41 car.; max consigliato: ~51 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: [lmf_lover_rating|E] = "Grado d’amore"
+# [TIER]: T2
+ lover_rating_reduce_to_4_tt:0 "{X1} Your {K1:lmf_lover_rating} with {C1} will be reduced to #difficulty_hard Abiding Love#!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 51 car.; max consigliato: ~61 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ lover_showed_at_family_feast:0 "{P1} insulted {P2} for daring to show {U1:GetHerHisMy} face at a family feast."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 46 car.; max consigliato: ~56 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ lover_showed_at_family_feast_corresponding:0 "{P1} insulted {P2} for daring to show {U1:GetHerHisMy} at a family feast."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 1 chiavi identiche propagate all'ingestione (lover_stewardship_help_small_modifier)
+# [VINCOLO UI]: UI_BREVE (visibili: 12 car.; max consigliato: ~22 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lover_stewardship_help_modifier:0 "Shrewd Lover"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 53 car.; max consigliato: ~64 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ made_friend_at_army_camp:0 "{P1} and {P2} became friends while part of the army camped at {N1:Name}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 30 car.; max consigliato: ~40 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ made_lover_demand_opinion:0 "Interfered in my Relationships"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 43 car.; max consigliato: ~53 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ made_me_remarry_early:0 "{P1} forced {P2} to abandon {P2:you/rherhis} mourning period too soon."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 43 car.; max consigliato: ~53 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ made_me_remarry_early_corresponding:0 "{P1} forced {P2} to abandon {P2:you/rherhis} mourning period too soon."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 20 car.; max consigliato: ~30 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg') | PRONOME CharYou*: preferisci clitico o Select_CString(scope.IsLocalPlayer, ..., Select_CString(scope.IsFemale, ...)) invece di '[...] te' innaturale
+# [TIER]: PASSTHROUGH
+ married_to_someone_I_dislike:0 "[CHARACTER.GetShortUINameNoTooltipNoFormat|U] married [TARGET_CHARACTER.GetShortUINameNoTooltipNoFormat] to someone [CharYouSheHe(TARGET_CHARACTER)] [Select_CString( TARGET_CHARACTER.IsLocalPlayer, 'dislike', 'dislikes' )]."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 20 car.; max consigliato: ~30 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg') | PRONOME CharYou*: preferisci clitico o Select_CString(scope.IsLocalPlayer, ..., Select_CString(scope.IsFemale, ...)) invece di '[...] te' innaturale
+# [TIER]: PASSTHROUGH
+ married_to_someone_I_dislike_corresponding:0 "[TARGET_CHARACTER.GetShortUINameNoTooltipNoFormat|U] married [CHARACTER.GetShortUINameNoTooltipNoFormat] to someone [CharYouSheHe(CHARACTER)] [Select_CString( CHARACTER.IsLocalPlayer, 'dislike', 'dislikes' )]."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 58 car.; max consigliato: ~70 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ nemesis_family_feast:0 "{P1} became the nemesis of {P2} after a blow up at the family feast."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 58 car.; max consigliato: ~70 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ nemesis_family_feast_corresponding:0 "{P1} became the nemesis of {P2} after a blow up at the family feast."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 16 car.; max consigliato: ~26 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ no_longer_fecund_modifier:0 "No Longer Fecund"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: fertility = Fertilità
+# [TIER]: T0
+ no_longer_fecund_modifier_desc:0 "While this character's fertility can still be passed onto future children, she is no longer as fertile herself as she once was."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 20 car.; max consigliato: ~30 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ no_more_children_modifier:0 "End of Child-Bearing"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: character = personaggio | experience = Esperienza
+# [TIER]: T0
+ no_more_children_modifier_desc:0 "This character experienced complications after their last childbirth which means they are highly unlikely to have any more children. They are, effectively, now barren."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 52 car.; max consigliato: ~62 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: councillor = Consigliere
+# [ATTENZIONE]: POSSESSIVO [CHARACTER.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ not_convinced_to_help_heir:0 "{P1} was infuriated by {P2}'s interference in {P1:her/his} councillor duties."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 52 car.; max consigliato: ~62 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: councillor = Consigliere
+# [ATTENZIONE]: POSSESSIVO [TARGET_CHARACTER.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ not_convinced_to_help_heir_corresponding:0 "{P1} was infuriated by {P2}'s interference in {P1:her/his} councillor duties."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 40 car.; max consigliato: ~50 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVE: inverti con 'di ...' rimuovendo Possessive | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ overrode_marriage_wishes:0 "{P1} overrode {P2}'s wish to marry of {P2:you/rherhis} own free will."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 40 car.; max consigliato: ~50 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVE: inverti con 'di ...' rimuovendo Possessive | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ overrode_marriage_wishes_corresponding:0 "{P1} overrode {P2}'s wish to marry of {P2:you/rherhis} own free will."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 7 car.; max consigliato: ~17 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PARENTELA: integra direttamente con articolo/possessivo via Select_CString/LocalPlayerString (mai tra parentesi dopo 'genitore')
+# [TIER]: T2
+ parent_in_law:0 "{F1:mother/father}-in-law"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 28 car.; max consigliato: ~38 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ pregnancy.3003.c:0 "We must get married at once!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: POSSESSIVO [TARGET_CHARACTER.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ public_grand_gesture:0 "{P1} and {P2} found eternal love after {P1} publicly declared {P1:her/his} adoration for {P2} in a grand gesture."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: POSSESSIVO [CHARACTER.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ public_grand_gesture_corresponding:0 "{P1} and {P2} found eternal love after {P1} publicly declared {P1:her/his} adoration for {P2} in a grand gesture."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 15 car.; max consigliato: ~25 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: court = corte
+# [TIER]: T0
+ recall_spouse_interaction:0 "Recall to Court"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 21 car.; max consigliato: ~31 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ recall_spouse_interaction_desc:0 "Recall {P1} to your court."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 22 car.; max consigliato: ~32 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: court = corte
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ recall_spouse_interaction_tt:0 "{P1} will rejoin your court"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 17 car.; max consigliato: ~27 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: fertility = Fertilità
+# [TIER]: T0
+ reduced_sex_drive_modifier:0 "Reduced Fertility"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: character = personaggio | experience = Esperienza | fertility = Fertilità
+# [TIER]: T0
+ reduced_sex_drive_modifier_desc:0 "This character experienced complications after childbirth which have reduced her fertility and sex drive. If she gives birth during this period, the symptoms may worsen."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 55 car.; max consigliato: ~66 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ refuse_marriage_intro.tt:0 "{U1:BetrothalMarriage} arrangements between {P1} and {P2} will be immediately called off"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 47 car.; max consigliato: ~57 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ refuse_marriage_intro_fail_rec.tt:0 "{C1} has called an immediate end to the {U1:BetrothalMarriage} arrangements"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 59 car.; max consigliato: ~71 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ refuse_marriage_intro_send_act.tt:0 "{C1} will be informed that the {U1:BetrothalMarriage} arrangements have been called off"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 59 car.; max consigliato: ~71 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ refuse_marriage_intro_send_rec.tt:0 "{C1} will be informed that the {U1:BetrothalMarriage} arrangements have been called off"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 31 car.; max consigliato: ~41 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: marriage = Matrimonio
+# [TIER]: T0
+ refused_marriage_permission_opinion:0 "Refused Permission for Marriage"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 25 car.; max consigliato: ~35 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: marriage = Matrimonio
+# [TIER]: T0
+ refused_marriage_proposal_opinion:0 "Refused Marriage Proposal"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 18 car.; max consigliato: ~28 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ refused_marry_for_love_opinion:0 "Forced me to Marry"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 33 car.; max consigliato: ~43 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: legitimization = Legittimazione
+# [TIER]: T0
+ refused_my_legitimization_request:0 "Refused my Legitimization Request"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 1 chiavi identiche propagate all'ingestione (refused_my_lover_demand_tyranny_opinion)
+# [VINCOLO UI]: UI_BREVE (visibili: 17 car.; max consigliato: ~27 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ refused_my_lover_demand_opinion:0 "Refused my Demand"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 55 car.; max consigliato: ~66 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVE: inverti con 'di ...' rimuovendo Possessive | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ refused_request_no_more_children:0 "{P1} refused {P2}'s request to not have any more children together."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 55 car.; max consigliato: ~66 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVE: inverti con 'di ...' rimuovendo Possessive | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ refused_request_no_more_children_corresponding:0 "{P1} refused {P2}'s request to not have any more children together."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 33 car.; max consigliato: ~43 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ refused_restore_inheritance_opinion:0 "Refused to Restore my Inheritance"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 30 car.; max consigliato: ~40 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ refused_reunion_permission_opinion:0 "Refused Permission for Reunion"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 39 car.; max consigliato: ~49 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ refused_to_dump_lover:0 "{P1} refused to break off things with {U1:GetHerHisMy} lover."

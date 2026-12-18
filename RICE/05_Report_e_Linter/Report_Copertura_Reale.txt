@@ -1,0 +1,147 @@
+================================================================================
+REPORT COPERTURA REALE & AUDIT QUALITÀ CK3 — Versione 4.0.1 (Progetto Mod: RICE)
+Data generazione: 2026-11-15 20:46:28
+Cartella Gioco Oracolo: D:\SteamLibrary\steamapps\common\Crusader Kings III\game\localization
+================================================================================
+
+--- STATISTICHE GLOBALI & COPERTURA REALE ---
+Chiavi totali EN analizzate:            52,639
+Copertura Reale Effettiva:              52,639 / 52,639 (100.00%)
+Totale Sospetti Non Tradotti / Residui: 0 (0.00%)
+
+--- CONTEGGI PER CATEGORIA ---
+  - TWR / Master (Traduzione valida):          23,648 (44.92%)
+  - MEM (Memoria verificata e tradotta):       5,571 (10.58%)
+  - ORACLE_INVARIANT (Invarianti ES+FR+DE):    0 (0.00%)
+  - ALTRI_INVARIANTI (Onomastica, Latini, ID): 23,420 (44.49%)
+  - TWR_EN_RESIDUO (Residui inglesi TWR==EN):  0 (0.00%)
+  - HYBRID (Frasi ibride con residui inglesi): 0 (0.00%)
+  - MEM_EN_RESIDUO (Residui inglesi in MEM):   0 (0.00%)
+  - TWR_INVALID (Errori di sintassi in TWR):   0 (0.00%)
+  - MEM_STALE (EN cambiato -> OBSOLETA):       0 (0.00%)
+  - EN_FALLBACK (Senza alcuna traduzione):     0 (0.00%)
+
+--- CLASSIFICAZIONE PENDENTI PER ARGON ---
+  - DA_RIFINIRE_TI1 previsti (bozza disponibile):     0
+  - DA_TRADURRE previsti (da tradurre da zero):        0
+  - OBSOLETA previsti (EN cambiato rispetto a MEM):    0
+  - Voci con macro legacy ITA_ nella bozza:           0
+  - Numero previsto di batch da 500 per Argon:        0
+
+--- LIVELLI DI CONFIDENZA DEI SOSPETTI ---
+  - ALTA (ES_DIFF + C concordi o Phrase Chunk): 0
+  - MEDIA (Un solo segnale: solo ES_DIFF o C):  0
+  - BASSA (Solo euristica di supporto):         0
+
+--- TOP 50 FILE CON SOSPETTI NON TRADOTTI ---
+File                                          | Totale   | Sospetti | % Sosp  | Da Rifinire | Da Tradurre
+--------------------------------------------------------------------------------------------------
+
+--- RIFERIMENTI GLOSSARIO (Valori attuali EN / TWR / TI1 / ES) ---
+# Valori estratti per allineamento terminologico nella successiva fase di traduzione Argon:
+
+[Concetto: holy_site]
+  • Chiave: RICE_galicia_santiago_holy_site_building_level_2_req
+    - EN:  "The [GetBuilding('holy_site_basilica_santiago_01').GetName] has been built"
+    - TWR: "La [GetBuilding('holy_site_basilica_santiago_01').GetName] è stata costruita"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_magadha_currently_building_holy_site_req
+    - EN:  "Is not in the process of building a Buddhist religious site"
+    - TWR: "Non è in corso la costruzione di un sito religioso Buddista"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_magadha_donate_holy_site
+    - EN:  "Build a Local Buddhist Religious Site"
+    - TWR: "Costruire un Sito Religioso Buddista Locale"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_magadha_donate_holy_site_confirm
+    - EN:  "For the Three Jewels!"
+    - TWR: "Per i Tre Gioielli!"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_magadha_donate_holy_site_context_tooltip
+    - EN:  "#emphasis Historical Context:#! Ever since Buddhism was founded, elites have often patronized the construction of religious sites, or maintenance of existing ones, as a way to accumulate great spiritual merit."
+    - TWR: "#emphasis Contesto Storico:#! Fin dalla fondazione del Buddismo, le élite hanno spesso finanziato la costruzione di siti religiosi, o la manutenzione di quelli esistenti, come modo per accumulare dei grandi meriti spirituali."
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_magadha_donate_holy_site_desc
+    - EN:  "As a [ROOT.Char.GetFaith.GetAdherentName] who wishes to accumulate for [ROOT.Char.GetHerselfHimself] great merit, I wish to donate funds to construct a new [ROOT.Char.GetFaith.GetReligion.GetAdjective] religious site. In doing so, I can honor the Buddha, spread the Dharma, and strengthen the Sangha."
+    - TWR: "Come fedele [ROOT.Char.GetFaith.GetAdherentName] che vuole accumulare grande merito per sé stesso(a), desidero donare dei fondi per costruire un nuovo sito religioso [ROOT.Char.GetFaith.GetReligion.GetAdjective]. Facendolo, posso onorare Buddha, diffondere il Dharma, e rafforzare lo Sangha."
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_magadha_donate_holy_site_effect_tooltip_1
+    - EN:  "You will first choose whether the donation will go towards a Stupa, Temple, or Monastery, which will net you different boons of [piety|E], [prestige|E], and [dynasty_prestige|E], and a matching [character_modifier|E] as well as a [county_modifier|E] for your [realm_capital|E]"
+    - TWR: "Potrai innanzitutto scegliere se la donazione sarà destinata a una Stupa, a un Tempio o a un Monastero, che ti offrirà diversi vantaggi alla [piety|E], al [prestige|E], e al [dynasty_prestige|E], e un corrispondente [character_modifier|E] così come un [county_modifier|E] per la tua [realm_capital|E]"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_magadha_donate_holy_site_effect_tooltip_2
+    - EN:  "You will first choose whether the donation will go towards a Pagoda, Stupa, Temple, or Monastery, which will net you different boons of [piety|E], [prestige|E], and [dynasty_prestige|E], and a matching [character_modifier|E] as well as a [county_modifier|E] for your [realm_capital|E] #weak (Note: Pagodas are available as an option to you, as [THIS.Char.GetFaith.GetName] follows the [GetDoctrineType('rice_mahayana_canon_doctrine').GetBaseName])#!"
+    - TWR: "Potrai innanzitutto scegliere se la donazione sarà destinata a una Pagoda, a una Stupa, a un Tempio o a un Monastero, che ti offrirà diversi vantaggi alla [piety|E], al [prestige|E], e al [dynasty_prestige|E], e un corrispondente [character_modifier|E] così come un [county_modifier|E] per la tua [realm_capital|E] #weak (Nota: le Pagode sono disponibili come opzione per te, poiché [THIS.Char.GetFaith.GetName] segue la fede [GetFaithDoctrine('rice_mahayana_canon_doctrine').GetBaseName])#!"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+
+[Tratto: scholar / trait_scholar]
+  • Chiave: RICE_harran_scholars_foreign_contacts
+    - EN:  "Contacts with Foreign Scholars"
+    - TWR: "Contatti con studiosi stranieri"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_harran_scholars_publish_texts
+    - EN:  "Scholars from the Neoplatonic Academy Recently Wrote Important Texts"
+    - TWR: "Gli studiosi dell'Accademia Neoplatonica hanno scritto di recente importanti testi"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_harran_write_scholarly_treatise
+    - EN:  "Write a Scholarly Treatise"
+    - TWR: "Scrivere un trattato scientifico"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_harran_write_scholarly_treatise_confirm
+    - EN:  "Now, where is my quill?"
+    - TWR: "Ora, dov'è la mia penna d'oca?"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_harran_write_scholarly_treatise_context_tooltip
+    - EN:  "#emphasis Historical Context:#! Scholars of Harranian origin were stereotyped throughout the Middle East for their supposed knowledge that derived from their pagan background. A number, like Thabit ibn Qurra, were heavily involved in intellectual milieu of the Abbasid court and the House of Wisdom."
+    - TWR: "#emphasis Contesto Storico:#! Gli studiosi di origine Harraniana erano considerati in tutto il Medio Oriente per la loro presunta conoscenza che derivava dal loro contesto pagano. Alcuni, come Thabit ibn Qurra, erano fortemente coinvolti nell'ambiente intellettuale della corte Abbaside e della Casa della Sapienza."
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_harran_write_scholarly_treatise_desc
+    - EN:  "As a Harranian scholar, it is my duty to continue our tradition of unparalleled and renowned scholarship."
+    - TWR: "Come studioso Harraniano, è mio dovere continuare la nostra tradizione di studiosi senza pari e rinomati."
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_harran_write_scholarly_treatise_effect_tooltip
+    - EN:  "You will work on writing a treatise covering a specific subject, which will eventually earn you a special book [artifact|E] as well as a corresponding [character_modifier|E]"
+    - TWR: "Lavorerai alla stesura di un trattato su un argomento specifico, che ti farà guadagnare un [artifact|E] libro speciale così come un corrispondente [character_modifier|E]"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+  • Chiave: RICE_harran_write_scholarly_treatise_tooltip
+    - EN:  "You will spend time writing a treatise on a scholarly subject."
+    - TWR: "Dedicherai del tempo alla stesura di un trattato su un argomento scientifico."
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+
+[Schema: sway]
+  • Chiave: Dingiswayo
+    - EN:  "Dingiswayo"
+    - TWR: "Dingiswayo"
+    - TI1: "[NON PRESENTE]"
+    - ES:  "[NON PRESENTE]"
+
+[Concetto: ecumenical_council]
+  (Nessuna chiave trovata in EN)
+
+[Concetti: personal_tenet / personal_tenets / personal beliefs]
+  (Nessuna chiave trovata in EN)
+
+[Spiritual Fulfillment]
+  (Nessuna chiave trovata in EN)
+
+[Concetti: faith / rite]
+  (Nessuna chiave trovata in EN)
+
+--- AUDIT ALIAS GLOSSARIO (_female / _plural / cicli): 258 anomalie -> Audit_Glossario_Alias.tsv ---
+================================================================================

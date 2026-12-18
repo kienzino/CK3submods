@@ -1,0 +1,296 @@
+{
+  "MIV_P_YOU_Y::S02": {
+    "key": "MIV_P_YOU_Y",
+    "code": "S02",
+    "reason": "Falso positivo: 'te' (oggetto) distinto da 'Tu' (soggetto)",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "miv_toast_answer_many_desc_self::S04": {
+    "key": "miv_toast_answer_many_desc_self",
+    "code": "S04",
+    "reason": "Falso positivo: plurale grammaticale 'Tu e X avete/vostro'",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "miv_toast_refuse_many_desc_self::S04": {
+    "key": "miv_toast_refuse_many_desc_self",
+    "code": "S04",
+    "reason": "Falso positivo: plurale grammaticale 'Tu e X avete/vostro'",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "miv_toast_unfit_many_desc_self::S04": {
+    "key": "miv_toast_unfit_many_desc_self",
+    "code": "S04",
+    "reason": "Falso positivo: plurale grammaticale 'Tu e X avete/vostro'",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_enemy_peasant_leader::S05": {
+    "key": "interactive_bannermen_desc_enemy_peasant_leader",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_enemy_populist_leader::S05": {
+    "key": "interactive_bannermen_desc_enemy_populist_leader",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_enemy_scourge::S05": {
+    "key": "interactive_bannermen_desc_enemy_scourge",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hr_amity::S05": {
+    "key": "interactive_bannermen_desc_hr_amity",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hr_cordial::S05": {
+    "key": "interactive_bannermen_desc_hr_cordial",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hr_feud::S05": {
+    "key": "interactive_bannermen_desc_hr_feud",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hr_friendly::S05": {
+    "key": "interactive_bannermen_desc_hr_friendly",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hr_quarrel::S05": {
+    "key": "interactive_bannermen_desc_hr_quarrel",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hr_rivalry::S05": {
+    "key": "interactive_bannermen_desc_hr_rivalry",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hre_amity::S05": {
+    "key": "interactive_bannermen_desc_hre_amity",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hre_cordial::S05": {
+    "key": "interactive_bannermen_desc_hre_cordial",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hre_feud::S05": {
+    "key": "interactive_bannermen_desc_hre_feud",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hre_friendly::S05": {
+    "key": "interactive_bannermen_desc_hre_friendly",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hre_quarrel::S05": {
+    "key": "interactive_bannermen_desc_hre_quarrel",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_hre_rivalry::S05": {
+    "key": "interactive_bannermen_desc_hre_rivalry",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_liege_trait_augustus::S05": {
+    "key": "interactive_bannermen_desc_liege_trait_augustus",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_liege_trait_crusader_king::S05": {
+    "key": "interactive_bannermen_desc_liege_trait_crusader_king",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_liege_trait_saint::S05": {
+    "key": "interactive_bannermen_desc_liege_trait_saint",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_belligerent_defensive::S05": {
+    "key": "interactive_bannermen_desc_stance_belligerent_defensive",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_belligerent_offensive::S05": {
+    "key": "interactive_bannermen_desc_stance_belligerent_offensive",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_courtly_civil::S05": {
+    "key": "interactive_bannermen_desc_stance_courtly_civil",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_courtly_external::S05": {
+    "key": "interactive_bannermen_desc_stance_courtly_external",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_glory_civil::S05": {
+    "key": "interactive_bannermen_desc_stance_glory_civil",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_glory_external::S05": {
+    "key": "interactive_bannermen_desc_stance_glory_external",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_minority_civil::S05": {
+    "key": "interactive_bannermen_desc_stance_minority_civil",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_minority_culture::S05": {
+    "key": "interactive_bannermen_desc_stance_minority_culture",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_minority_faith::S05": {
+    "key": "interactive_bannermen_desc_stance_minority_faith",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_parochial_defensive::S05": {
+    "key": "interactive_bannermen_desc_stance_parochial_defensive",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_parochial_offensive::S05": {
+    "key": "interactive_bannermen_desc_stance_parochial_offensive",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_zealot_infidel::S05": {
+    "key": "interactive_bannermen_desc_stance_zealot_infidel",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_stance_zealot_kin::S05": {
+    "key": "interactive_bannermen_desc_stance_zealot_kin",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_state_incapable::S05": {
+    "key": "interactive_bannermen_desc_state_incapable",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_arrogant::S05": {
+    "key": "interactive_bannermen_desc_trait_arrogant",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_brave::S05": {
+    "key": "interactive_bannermen_desc_trait_brave",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_calm::S05": {
+    "key": "interactive_bannermen_desc_trait_calm",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_content::S05": {
+    "key": "interactive_bannermen_desc_trait_content",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_diligent::S05": {
+    "key": "interactive_bannermen_desc_trait_diligent",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_eccentric::S05": {
+    "key": "interactive_bannermen_desc_trait_eccentric",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_forgiving::S05": {
+    "key": "interactive_bannermen_desc_trait_forgiving",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_just::S05": {
+    "key": "interactive_bannermen_desc_trait_just",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_loyal::S05": {
+    "key": "interactive_bannermen_desc_trait_loyal",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_lunatic::S05": {
+    "key": "interactive_bannermen_desc_trait_lunatic",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_desc_trait_temperate::S05": {
+    "key": "interactive_bannermen_desc_trait_temperate",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_governor_support_mobilization::S05": {
+    "key": "interactive_governor_support_mobilization",
+    "code": "S05",
+    "reason": "Falso positivo: ID tecnico dentro #TOOLTIP:<id>",
+    "ts": "2026-11-25 22:28:00"
+  },
+  "interactive_bannermen_response_betray_empty::S06": {
+    "key": "interactive_bannermen_response_betray_empty",
+    "code": "S06",
+    "reason": "Falso positivo: 'Rivolgerebbero' corretto (non 'rivolterebbero')",
+    "ts": "2026-11-25 22:28:00"
+  }
+}

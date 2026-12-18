@@ -1,0 +1,249 @@
+﻿l_spanish: # DA TRADURRE
+west_papuan_religion:0 "Papuana Occidentale"
+west_papuan_religion_adj:0 "Papuana Occidentale" # (o)
+west_papuan_religion_adherent:0 "Papuano Occidentale" # (a)
+west_papuan_religion_adherent_plural:0 "Papuani Occidentali" # (e)
+west_papuan_religion_desc:0 "The peoples of northwest Papua and the eastern Moluccas blend together Austronesian and Papuan influences."
+biak_pagan:0 "Worismo"
+biak_pagan_adj:0 "Worista"
+biak_pagan_adherent:0 "Worista"
+biak_pagan_adherent_plural:0 "Woristi" # (e)
+biak_pagan_desc:0 "Long ago, the savior Manarmakeri and his son Konor Manarbew, the Prince of Peace of virgin birth, departed from the islands of the Biak people, leaving behind sacred laws for his people to follow to avoid calamity, and wait until he would return generations later to usher in Koreri, an age of endless joy, prosperity, and peace on Papua. Followers of this faith also believe in the power of #italic korwars#!, ancestral spirits, who assist them in their endeavors, like ambitious voyages to faraway lands to gain fame, glory, and riches, through #italic Wor#! ceremonies."
+biak_old_pagan:0 "Antico Worismo"
+biak_old_pagan_adj:0 "Antico Worista" # (a)
+biak_old_pagan_adherent:0 "Antico Worista" # (a)
+biak_old_pagan_adherent_plural:0 "Antichi Woristi" # (e), (e)
+biak_old_pagan_desc:0 "$biak_pagan_desc$"
+biak_pagan_high_god_name:0 "Manarmakeri"
+biak_pagan_high_god_name_possessive:0 "di Manarmakeri"
+biak_pagan_high_god_name_alternate:0 "Manseren Nanggi" # Mansren Manggundi = "The Lord Himself"
+biak_pagan_high_god_name_alternate_possessive:0 "di Manseren Nanggi"
+biak_pagan_good_god_konor_manarbew:0 "Konor Manarbew" # Konor Manarbew = Biak Jesus
+biak_pagan_good_god_korwar:0 "i Korwar" # ancestor spirits = also name of the statues for them
+biak_pagan_good_god_faknik:0 "i Faknik" # Faknik = spirits of the water
+biak_pagan_good_god_dabyor:0 "i Dabyor" # Spirits who rule mountains, boulders, rivers, headlands, etc.
+biak_pagan_good_god_sabumi:0 "i Sabumi" # sabumi = ancestor
+biak_pagan_good_god_sabumi_possessive:0 "dei Sabumi"
+biak_pagan_devil_name:0 "il Manwen" # someone skilled in black magic, later equated with the devil post-Christianization
+biak_pagan_devil_name_possessive:0 "del manwen"
+biak_pagan_death_deity_name:0 "Sampari" # Morning Star, treated like an angel of death
+biak_pagan_death_deity_name_possessive:0 "di Sampari"
+biak_pagan_death_deity_herhis:0 "Suo" # (a)
+biak_pagan_creator_god_name:0 "Madira" # Father of many of the gods below
+biak_pagan_creator_god_name_possessive:0 "di Madira"
+biak_pagan_health_god_name:0 "Insoraki" # Virgin mother of Konor Manarbew, Biak Jesus
+biak_pagan_health_god_name_possessive:0 "di Insoraki"
+biak_pagan_fertility_god_name:0 "Samnaf Marafdi" # God of the animals
+biak_pagan_fertility_god_name_possessive:0 "di Samnaf Marafdi"
+biak_pagan_wealth_god_name:0 "Kamasan Mangkarwaidi" # God of Smithing/Blacksmiths
+biak_pagan_wealth_god_name_possessive:0 "di Kamasan Mangkarwaidi"
+biak_pagan_household_god_name:0 "Amon Kakadi" # God of agriculture and plantations
+biak_pagan_household_god_name_possessive:0 "di Amon Kakadi"
+biak_pagan_fate_god_name:0 "Sbayo Wosnabyeidi" # God of diplomacy and language
+biak_pagan_fate_god_name_possessive:0 "di Sbayo Wosnabyeidi"
+biak_pagan_knowledge_god_name:0 "Binserennanggi" # Goddess of learning/knowledge who taught people things
+biak_pagan_knowledge_god_name_possessive:0 "di Binserennanggi"
+biak_pagan_war_god_name:0 "$biak_pagan_high_god_name$"
+biak_pagan_war_god_name_possessive:0 "di $biak_pagan_high_god_name$"
+biak_pagan_trickster_god_name:0 "Manwori Worbaye" # God of art, song, dance, and parties
+biak_pagan_trickster_god_name_possessive:0 "di Manwori Worbaye"
+biak_pagan_night_god_name:0 "Arbur" # evil spirits of the night
+biak_pagan_night_god_name_possessive:0 "degli Arbur"
+biak_pagan_water_god_name:0 "Sapur Kangkandi" # Guardian of marine resources
+biak_pagan_water_god_name_possessive:0 "di Sapur Kangkandi"
+biak_witchgodname:0 "Manwen" # manwen evil sorceror, or someone skilled in black magic
+biak_witchgodname_possessive:0 "di Manwen" 
+biak_pagan_house_of_worship:0 "il santuario"
+biak_pagan_house_of_worship_plural:0 "i santuari"
+biak_pagan_religious_symbol:0 "la Statua di Korwar" #
+biak_pagan_religious_text:0 "le storie sacre" # i racconti sacri
+biak_pagan_religious_head_title:0 "Sommo Mon" # (a)
+biak_pagan_religious_head_title_name:0 "Alto Consiglio" # Sommo
+biak_pagan_devotee:0 "devoto" # (a)
+biak_pagan_devotee_plural:0 "devoti" # (e)
+biak_pagan_priest:0 "Mon" # Mon = shaman
+biak_pagan_priest_plural:0 "Mon"
+biak_pagan_priest_term_plural:0 "Mon"
+biak_pagan_priest_alternate_plural:1 "Sciamani"
+biak_pagan_divine_realm:0 "il Sornduka" # the realm of paradise
+biak_pagan_positive_afterlife:0 "il Sornduka" # $biak_pagan_divine_realm$
+biak_pagan_negative_afterlife:0 "l’Oscurità"
+biak_pagan_bishop:0 "Chief Mon"
+biak_pagan_bishop_plural:0 "Chief Mons"
+# Catch-all pre-Islamic religion of Kaimana on Fakfak peninsula and parts of West Papuan coast
+# https://www.svsoggypaws.com/files/Rock_Art_in_West_Papua.pdf
+fakfak_pagan:0 "Matutuoismo"
+fakfak_pagan_adj:0 "Matutuoista"
+fakfak_pagan_adherent:0 "Matutuoista"
+fakfak_pagan_adherent_plural:0 "Matutuoisti" # (e)
+fakfak_pagan_desc:0 "Long ago, we made an agreement with powerful shapeshifting spirits called #italic Matutuo#!, ancestors who are half-human, half-lizard. If we provide offerings of animals like fish to them, then they will ensure we will always have abundance. The most powerful of these Matutuo is known as the King of the Fish."
+fakfak_old_pagan:0 "Antico Matutuoismo"
+fakfak_old_pagan_adj:0 "Antico Matutuoista" # (a)
+fakfak_old_pagan_adherent:0 "Antico Matutuoista" # (a)
+fakfak_old_pagan_adherent_plural:0 "Antichi Matutuoisti" # (i), (i)
+fakfak_old_pagan_desc:0 "$fakfak_pagan_desc$"
+fakfak_pagan_high_god_name:0 "Il Re dei Pesci" # I thought this was too cool to miss out on - King of the Fish from Ogar Island legends
+fakfak_pagan_high_god_name_possessive:0 "del Re dei Pesci"
+fakfak_pagan_high_god_name_alternate:0 "il Grande Matutuo"
+fakfak_pagan_high_god_name_alternate_possessive:0 "del Grande Matutuo"
+fakfak_pagan_good_god_matutuo:0 "il Matutuo"
+fakfak_pagan_good_god_matutuo_possessive:0 "del Matutuo"
+fakfak_pagan_house_of_worship:0 "la Grotta Sacra" # In a legend from Ogar Island, King of the Fish was encountered in a cave, where offerings are to be made
+fakfak_pagan_house_of_worship_plural:0 "le Grotte Sacre"
+fakfak_pagan_religious_symbol:0 "l’Arte Rupestre delle Lucertole" #
+fakfak_pagan_religious_text:0 "le storie sacre" # i racconti sacri
+fakfak_pagan_religious_head_title:0 "High Ritualists"
+fakfak_pagan_religious_head_title_name:0 "Alto Consiglio" # Sommo
+fakfak_pagan_devotee:0 "devoto" # (a)
+fakfak_pagan_devotee_plural:0 "devoti" # (e)
+fakfak_pagan_priest:0 "Ritualista"
+fakfak_pagan_priest_plural:0 "Ritualisti" # (e)
+fakfak_pagan_priest_term_plural:0 "Ritualisti" # (e)
+fakfak_pagan_priest_alternate_plural:1 "Sciamani" # (e)
+fakfak_pagan_divine_realm:0 "il Paradiso"
+fakfak_pagan_positive_afterlife:0 "il Paradiso" # $fakfak_pagan_divine_realm$
+fakfak_pagan_negative_afterlife:0 "l’Oscurità"
+fakfak_pagan_bishop:0 "Capo Ritualista" # (a)
+fakfak_pagan_bishop_plural:0 "Capi Ritualisti" # (e), (e)
+# Catch-all for the Tehit and other West Papuan speaking groups in NW Papua
+# https://www.researchgate.net/publication/31312233_The_Return_of_the_Kingdom_Agama_and_the_Millennium_among_the_Imyan_of_Irian_Jaya_Indonesia
+tehit_pagan:0 "Culto di Wuon"
+tehit_pagan_adj:0 "Wuonista" # 
+tehit_pagan_adherent:0 "Wuonista" #
+tehit_pagan_adherent_plural:0 "Wuonisti" # (e)
+tehit_pagan_desc:0 "Wuon is the name of a benevolent secret cult, as well as the helpful knowledge they bring to humanity. The Wuon consists of a select group initiated men who exchange ritual goods and pass down knowledge about the origins of the world, how to communicate with sky beings, and ways to combat the Wuon's evil counterpart, Lait. Unlike Wuon knowledge, Lait knowledge is evil, for it requires human sacrifice and killing, and is often practiced by ignorant women. One must avoid being tainted by Lait at all costs."
+tehit_old_pagan:0 "Antico Culto Wuon"
+tehit_old_pagan_adj:0 "Antico Wuonista" # (a)
+tehit_old_pagan_adherent:0 "Antico Wuonista" # (a)
+tehit_old_pagan_adherent_plural:0 "Antichi Wuonisti" # (e)
+tehit_old_pagan_desc:0 "$tehit_pagan_desc$"
+tehit_pagan_high_god_name:0 "Tali" # Sun god, the highest being with the strongest powers
+tehit_pagan_high_god_name_possessive:0 "Tali's"
+tehit_pagan_high_god_name_alternate:0 "Na Ago" # Means the Highest One
+tehit_pagan_high_god_name_alternate_possessive:0 "Na Ago's"
+tehit_pagan_good_god_nimlasa:0 "the nimlasa" # nimlasa = generic term for the sky beings
+tehit_pagan_good_god_nimlasa_possessive:0 "the nimlasa's"
+tehit_pagan_good_god_wua:0 "the wua" # ancestral spirits, who watch over descendants and become a disturbing spirit if they repeat violations
+tehit_pagan_good_god_wua_possessive:0 "the wua's"
+tehit_pagan_devil_name:0 "khol" # most evil wua
+tehit_pagan_devil_name_possessive:0 "khol's"
+tehit_pagan_death_deity_name:0 "Bitik" # Evening Star, who punishes transgressors and transports souls of the dead in a flying canoe
+tehit_pagan_death_deity_name_possessive:0 "di Bitik"
+tehit_pagan_death_deity_herhis:0 "Suo" # (a)
+tehit_pagan_creator_god_name:0 "$tehit_pagan_high_god_name$" 
+tehit_pagan_creator_god_name_possessive:0 "$tehit_pagan_high_god_name_possessive$"
+tehit_pagan_health_god_name:0 "$tehit_pagan_good_god_nimlasa$"
+tehit_pagan_health_god_name_possessive:0 "$tehit_pagan_good_god_nimlasa_possessive$"
+tehit_pagan_fertility_god_name:0 "Klen Tadyi" # Benevolent, tolerant bird spirit, who brings prosperity and knowledge to Wuon novices, associated with John the Baptist in modern syncretized Tehit Christianity
+tehit_pagan_fertility_god_name_possessive:0 "Klen Tadyi's"
+tehit_pagan_wealth_god_name:0 "$tehit_pagan_fertility_god_name$"
+tehit_pagan_wealth_god_name_possessive:0 "$tehit_pagan_fertility_god_name_possessive$"
+tehit_pagan_household_god_name:0 "$tehit_pagan_good_god_nimlasa$"
+tehit_pagan_household_god_name_possessive:0 "$tehit_pagan_good_god_nimlasa_possessive$"
+tehit_pagan_fate_god_name:0 "$tehit_pagan_fertility_god_name$"
+tehit_pagan_fate_god_name_possessive:0 "$tehit_pagan_fertility_god_name_possessive$"
+tehit_pagan_knowledge_god_name:0 "$tehit_pagan_fertility_god_name$"
+tehit_pagan_knowledge_god_name_possessive:0 "$tehit_pagan_fertility_god_name_possessive$"
+tehit_pagan_war_god_name:0 "$tehit_pagan_good_god_nimlasa$"
+tehit_pagan_war_god_name_possessive:0 "$tehit_pagan_good_god_nimlasa_possessive$"
+tehit_pagan_trickster_god_name:0 "Mamele" # Trickster spirit
+tehit_pagan_trickster_god_name_possessive:0 "Mamele's"
+tehit_pagan_night_god_name:0 "$tehit_pagan_death_deity_name$"
+tehit_pagan_night_god_name_possessive:0 "$tehit_pagan_death_deity_name_possessive$"
+tehit_pagan_water_god_name:0 "$tehit_pagan_good_god_nimlasa$"
+tehit_pagan_water_god_name_possessive:0 "$tehit_pagan_good_god_nimlasa_possessive$"
+tehit_witchgodname:0 "$tehit_pagan_good_god_nimlasa$"
+tehit_witchgodname_possessive:0 "$tehit_pagan_good_god_nimlasa_possessive$" 
+tehit_pagan_house_of_worship:0 "il Bolo wuon" # Bolo Wuon = initiation house
+tehit_pagan_house_of_worship_plural:0 "i Bolo wuon"
+tehit_pagan_religious_symbol:0 "l’Arcobaleno" # Sacred symbol for the Tehit people
+tehit_pagan_religious_text:0 "le storie segrete" #
+tehit_pagan_religious_head_title:0 "Sommo Na Wuon" # (a)
+tehit_pagan_religious_head_title_name:0 "Alto Consiglio" # Sommo
+tehit_pagan_devotee:0 "devoto" # (a)
+tehit_pagan_devotee_plural:0 "devoti" # (e)
+tehit_pagan_priest:0 "Na Wuon" # Na Wuon = initiate in the Wuon Cult
+tehit_pagan_priest_plural:0 "Na Wuon"
+tehit_pagan_priest_term_plural:0 "Na Wuon"
+tehit_pagan_priest_alternate_plural:1 "Initiati" # (e)
+tehit_pagan_divine_realm:0 "il Mlfitain" # Afterlife
+tehit_pagan_positive_afterlife:0 "il Mlfitain" # $tehit_pagan_divine_realm$
+tehit_pagan_negative_afterlife:0 "l’Oscurità"
+tehit_pagan_bishop:0 "Capo Na Wuon" # (a)
+tehit_pagan_bishop_plural:0 "Capi Na Wuons" # (e)
+# Abui Religion, catch-all for Papuan ethnicities in more western parts of Indonesia
+# https://pdfs.semanticscholar.org/6e76/948b67331466bcdd9d2975351825d6f50da6.pdf
+abui_pagan:0 "Lamòlingismo"
+abui_pagan_adj:0 "Lamòlingista"
+abui_pagan_adherent:0 "Lamòlingista"
+abui_pagan_adherent_plural:0 "Lamòlingisti" # (e)
+abui_pagan_desc:0 "The many gods and ancestral spirits mostly serve two main gods, Lamòling and Lahatàla. Lamòling sits at the hierarchy of gods, a primordial creator of all things, who often takes the form of an animal or human to interact with the material world, though he sometimes acts as a Trickster. Lahatàla, a newer god, dwells in the sky, and rarely takes physical form. instead, he communicates with people by entering their bodies to possess them."
+abui_old_pagan:0 "Antico Lamòlingiismo"
+abui_old_pagan_adj:0 "Antico Lamòlingista" # (a)
+abui_old_pagan_adherent:0 "Antico Lamòlingista" # (o)
+abui_old_pagan_adherent_plural:0 "Antichi Lamòlingisti" # (e), (e)
+abui_old_pagan_desc:0 "$abui_pagan_desc$"
+abui_pagan_high_god_name:0 "Lamòling" # Later identified with the devil after Christianization
+abui_pagan_high_god_name_possessive:0 "di Lamòling"
+abui_pagan_high_god_name_alternate:0 "$abui_pagan_high_god_name$"
+abui_pagan_high_god_name_alternate_possessive:0 "di $abui_pagan_high_god_name$"
+abui_pagan_gods_name:0 "gli dei"
+abui_pagan_gods_name_possessive:0 "degli dei"
+abui_pagan_devil_name:0 "gli Spiriti Maligni"
+abui_pagan_devil_name_possessive:0 "degli Spiriti Maligni"
+abui_pagan_devil_mon_mot_name:0 "Mon Mot" # Destructive snake god who was later killed, representing the primordial forces of nature
+abui_pagan_devil_mon_mot_name_possessive:0 "di Mon Mot"
+abui_pagan_good_god_nala_kaang:0 "Nana Kaang" # good beings or good spirits
+abui_pagan_good_god_nala_kaang_possessive:0 "di Nana Kaang"
+abui_pagan_good_god_lahatala:0 "Lahatàla" # Later identified with the Christian god, name might've been borrowed from Islamic Allah
+abui_pagan_good_god_lahatala_possessive:0 "di Lahatàla"
+abui_pagan_good_god_lamoling_servants:0 "i Servitori di Lamòling" # Minor gods are thought of as the servants of Lamòling or Lahatàla
+abui_pagan_good_god_lamoling_servants_possessive:0 "dei Servitori di Lamòling"
+abui_pagan_good_god_lahatala_servants:0 "i Servitori di Lahatàla" # Minor gods are thought of as the servants of Lamòling or Lahatàla
+abui_pagan_good_god_lahatala_servants_possessive:0 "dei Servitori di Lahatàla"
+abui_pagan_good_god_lamoling_lahatala_servants:0 "i Servitori di Lamòling e Lahatàla" # Minor gods are thought of as the servants of Lamòling or Lahatàla
+abui_pagan_good_god_lamoling_lahatala_servants_possessive:0 "dei Servitori di Lamòling e Lahatàla"
+abui_pagan_death_deity_name:0 "$abui_pagan_high_god_name$"
+abui_pagan_death_deity_name_possessive:0 "$abui_pagan_high_god_name_possessive$"
+abui_pagan_death_deity_herhis:0 "Suo" # (a)
+abui_pagan_creator_god_name:0 "$abui_pagan_high_god_name$"
+abui_pagan_creator_god_name_possessive:0 "$abui_pagan_high_god_name_possessive$"
+abui_pagan_health_god_name:0 "$abui_pagan_good_god_lahatala$"
+abui_pagan_health_god_name_possessive:0 "$abui_pagan_good_god_lahatala_possessive$"
+abui_pagan_fertility_god_name:0 "$abui_pagan_high_god_name$"
+abui_pagan_fertility_god_name_possessive:0 "$abui_pagan_high_god_name_possessive$"
+abui_pagan_wealth_god_name:0 "$abui_pagan_good_god_lamoling_servants$"
+abui_pagan_wealth_god_name_possessive:0 "$abui_pagan_good_god_lamoling_servants_possessive$"
+abui_pagan_household_god_name:0 "$abui_pagan_good_god_lamoling_lahatala_servants$"
+abui_pagan_household_god_name_possessive:0 "$abui_pagan_good_god_lamoling_lahatala_servants_possessive$"
+abui_pagan_fate_god_name:0 "$abui_pagan_good_god_lahatala$"
+abui_pagan_fate_god_name_possessive:0 "$abui_pagan_good_god_lahatala_possessive$"
+abui_pagan_knowledge_god_name:0 "$abui_pagan_high_god_name$"
+abui_pagan_knowledge_god_name_possessive:0 "di $abui_pagan_high_god_name$"
+abui_pagan_war_god_name:0 "$abui_pagan_devil_mon_mot_name$" # Destructive snake god who was later killed, representing the primordial forces of nature
+abui_pagan_war_god_name_possessive:0 "di $abui_pagan_devil_mon_mot_name$"
+abui_pagan_trickster_god_name:0 "$abui_pagan_high_god_name$"
+abui_pagan_trickster_god_name_possessive:0 "di $abui_pagan_high_god_name$"
+abui_pagan_night_god_name:0 "$abui_pagan_devil_mon_mot_name$" # Destructive snake god who was later killed, representing the primordial forces of nature
+abui_pagan_night_god_name_possessive:0 "di $abui_pagan_devil_mon_mot_name$"
+abui_pagan_water_god_name:0 "$abui_pagan_good_god_lamoling_servants$"
+abui_pagan_water_god_name_possessive:0 "di $abui_pagan_good_god_lamoling_servants$"
+abui_witchgodname:0 "$abui_pagan_high_god_name$"
+abui_witchgodname_possessive:0 "di $abui_pagan_high_god_name$" 
+abui_pagan_house_of_worship:0 "il Maasang" # Altar around which the lago-lago dance is performed; Some sacred places have specific names like Karilìk
+abui_pagan_house_of_worship_plural:0 "i Maasang"
+abui_pagan_religious_symbol:0 "il Tamburo Moko" # bronze drums, some of which date back to the Dong Son era
+abui_pagan_religious_text:0 "le storie sacre" # i racconti sacri
+abui_pagan_religious_head_title:0 "Sommo Ritualista" # (a), Alto(a)
+abui_pagan_religious_head_title_name:0 "Alto Consiglio" # Sommo
+abui_pagan_devotee:0 "devoto" # (a)
+abui_pagan_devotee_plural:0 "devoti" # (e)
+abui_pagan_priest:0 "Ritualist" # Religious ritual specialists in Tidore, even today 
+abui_pagan_priest_plural:0 "Ritualisti" # (e)
+abui_pagan_priest_term_plural:0 "Ritualisti" # (e)
+abui_pagan_priest_alternate_plural:1 "Anziani" # (e)
+abui_pagan_divine_realm:0 "la Terra del Lamòling" # the realm of paradise
+abui_pagan_positive_afterlife:0 "la Terra del Lamòling" # $abui_pagan_divine_realm$
+abui_pagan_negative_afterlife:0 "La Terra della Crudeltà" 
+abui_pagan_bishop:0 "Capo Ritualista" # (a)
+abui_pagan_bishop_plural:0 "Capi Ritualisti" # (e), (e)

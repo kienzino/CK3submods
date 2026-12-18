@@ -1,0 +1,543 @@
+{
+  "lmf_heir.1681.desc.notrain": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir_visit_target'))] declined to host [your_heir.GetHerHim] at the [heir_visit_target.Custom('FortifiedBuilding')], so instead [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('your_heir'))] spent most of [your_heir.GetHerHis] time there ",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir_visit_target'))] ha rifiutato di ospitar[Select_CString(your_heir.IsFemale, 'la', 'lo')] nella dimora detta [heir_visit_target.Custom('FortifiedBuilding')], così [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('your_heir'))] ha invece trascorso gran parte del tempo ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(your_heir.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_006_Rifinito.yaml",
+    "attempts": 1,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.1681.desc.notrain.end": {
+    "en": "Technically, that does fulfill the promise [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir_visit_target'))] made. [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('your_heir'))] did have access to [heir_visit_target.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip], if not the [ROOT.Char.Custom('FortifiedBuilding')], but it's hardly what I'd call proper hospitality.",
+    "it_corrupted": "A rigore, ciò adempie la promessa fatta da [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir_visit_target'))]. [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('your_heir'))] ha avuto accesso a [heir_visit_target.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip], se non alla dimora detta [ROOT.Char.Custom('FortifiedBuilding')], ma non è certo ciò che chiamerei vera ospitalità.",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [],
+    "file": "Batch_006_Rifinito.yaml",
+    "attempts": 1,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.1681.desc.train": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('your_heir'))] was met personally by [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir_visit_target'))] and shown every hospitality. [your_heir.GetSheHe|U] was given a room at the [heir_visit_target.Custom('FortifiedBuilding')] and spent ",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('your_heir'))] è stat[Select_CString(your_heir.IsFemale, 'a accolta', 'o accolto')] personalmente da [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir_visit_target'))] con ogni riguardo. [Select_CString(your_heir.IsFemale, 'Le', 'Gli')] è stata assegnata una stanza nella dimora detta [heir_visit_target.Custom('FortifiedBuilding')] e ha trascorso ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(your_heir.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(your_heir.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_006_Rifinito.yaml",
+    "attempts": 1,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.2002.desc.lover": {
+    "en": "There's... I already love someone else. [betrothed_1.Custom2('direct_address_by_familiarity', SCOPE.sC('betrothed_lover'))] and I are meant to be.\\\"",
+    "it_corrupted": "Ecco... amo già un’altra persona. [betrothed_1.Custom2('direct_address_by_familiarity', SCOPE.sC('betrothed_lover'))] e io siamo destinat[Select_CString(And(betrothed_1.IsFemale, betrothed_lover.IsFemale), 'e', 'i')] l’un[Select_CString(betrothed_1.IsFemale, 'a', 'o')] all’altr[Select_CString(betrothed_lover.IsFemale, 'a', 'o')].\\\"",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(And(betrothed_1.IsFemale,betrothed_lover.IsFemale),'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(betrothed_1.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(betrothed_lover.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_007_Rifinito.yaml",
+    "attempts": 1,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.2050.start": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir'))] hesitated for a lengthy amount of time, perhaps not quite understanding — or believing — what I'd proposed. \\\"You are allowing me,\\\" [heir.GetSheHe] repeated back carefully, \\\"to marry... whomever I wish?\\\"\\n\\nI told [heir.GetHerHim] that was so, at least for now, and then [heir.GetSheHe] took a deep breath. \\\"Then you should know, there #EMP is #! a [heir_lover.GetWomanMan] who I love, and who I wish to marry.\\\"\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir'))] ha esitato a lungo, forse faticando a capire o a credere a ciò che avevo proposto. \\\"Mi state permettendo,\\\" ha ripetuto con cautela, \\\"di sposare... chiunque io desideri?\\\"\\n\\n[Select_CString(heir.IsFemale, 'Le', 'Gli')] ho risposto di sì, almeno per ora, e allora ha tratto un profondo respiro. \\\"Allora dovete sapere che c’è #EMP qualcuno#!: [Select_CString(heir_lover.IsFemale, 'una', 'un')] [heir_lover.GetWomanMan] che amo, e che vorrei sposare.\\\"\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir_lover.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_007_Rifinito.yaml",
+    "attempts": 1,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.2051.c": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir_lover'))] must abandon [heir_lover.GetHerHis] vows and marry my [ROOT.Char.Custom2('LMF_RelationToMeShort', SCOPE.sC('heir'))].",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir_lover'))] deve rinunciare ai voti e sposare [Select_CString(heir.IsFemale, 'mia', 'mio')] [ROOT.Char.Custom2('LMF_RelationToMeShort', SCOPE.sC('heir'))].",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 1,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.2051.d": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir_lover'))] must end [heir_lover.GetHerHis] betrothal and marry my [ROOT.Char.Custom2('LMF_RelationToMeShort', SCOPE.sC('heir'))].",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir_lover'))] deve rompere il fidanzamento e sposare [Select_CString(heir.IsFemale, 'mia', 'mio')] [ROOT.Char.Custom2('LMF_RelationToMeShort', SCOPE.sC('heir'))].",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 1,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.2051.start": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir'))] hesitated for a lengthy amount of time, perhaps not quite understanding — or believing — what I'd proposed. \\\"You are allowing me,\\\" [heir.GetSheHe] repeated back carefully, \\\"to marry... whomever I wish?\\\"\\n\\nI told [heir.GetHerHim] that was so. [heir.GetSheHe|U] took an even deeper breath ",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir'))] ha esitato a lungo, forse faticando a capire o a credere a ciò che avevo proposto. \\\"Mi state permettendo,\\\" ha ripetuto con cautela, \\\"di sposare... chiunque io desideri?\\\"\\n\\n[Select_CString(heir.IsFemale, 'Le', 'Gli')] ho risposto di sì. Ha tratto un respiro ancora più profondo ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 1,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.2052.desc.start": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir'))] hesitated for a lengthy amount of time, perhaps not quite understanding — or believing — what I'd proposed. \\\"You are allowing me,\\\" [heir.GetSheHe] repeated back carefully, \\\"to marry... whomever I wish?\\\"\\n\\n[heir.GetSheHe|U] seemed pleased with that, nodded, and left. I assumed that was the last I would hear of the topic until [heir.GetSheHe] was ready, but [heir.GetSheHe] returned later that evening with ",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir'))] ha esitato a lungo, forse faticando a capire o a credere a ciò che avevo proposto. \\\"Mi state permettendo,\\\" ha ripetuto con cautela, \\\"di sposare... chiunque io desideri?\\\"\\n\\nÈ sembrat[Select_CString(heir.IsFemale, 'a', 'o')] compiaciut[Select_CString(heir.IsFemale, 'a', 'o')], ha annuito e se n’è andat[Select_CString(heir.IsFemale, 'a', 'o')]. Credevo che la questione si chiudesse lì finché non fosse pront[Select_CString(heir.IsFemale, 'a', 'o')], ma più tardi quella sera è tornat[Select_CString(heir.IsFemale, 'a', 'o')] con ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 1,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.2053.desc.end": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir'))] sat in my study, dejected after the news about the refusal was received. I wasn't surprised, though I doubted telling [heir.GetHerHim] so would be particularly comforting.\\n\\n\\\"Sometimes,\\\" I said slowly, \\\"there's a difference between love and marriage, at least in the world we live in.\\\"\\n\\n[heir.GetSheHe|U] sighed and nodded. \\\"It doesn't matter any more. [heir_lover.GetFirstNameNoTooltip] and I aren't together any longer, not in that way. I'll think about what you said, [heir.Custom2('spoken_address_by_familiarity', ROOT.Char )].\\\"\\n\\nWith that, [heir.GetSheHe|U] left the study, though I knew I'd hear more from [heir.GetHerHim] in time.",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir'))] sedeva nel mio studio, abbattut[Select_CString(heir.IsFemale, 'a', 'o')] dopo aver ricevuto la notizia del rifiuto. Non ne ero sorpres[Select_CString(ROOT.Char.IsFemale, 'a', 'o')], sebbene dubitassi che dirglielo sarebbe stato di qualche conforto.\\n\\n\\\"A volte,\\\" ho detto lentamente, \\\"c’è differenza tra amore e matrimonio, almeno nel mondo in cui viviamo.\\\"\\n\\nHa sospirato e annuito. \\\"Non importa più. Tra [heir_lover.GetFirstNameNoTooltip] e me è finita, almeno in quel senso. Rifletterò su quanto avete detto, [heir.Custom2('spoken_address_by_familiarity', ROOT.Char )].\\\"\\n\\nDetto questo, ha lasciato lo studio, ma sapevo che ne avrei sentito ancora parlare col tempo.",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 1,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.2054.desc.start": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir'))] hesitated for a lengthy amount of time, perhaps not quite understanding — or believing — what I'd proposed. \\\"You are allowing me,\\\" [heir.GetSheHe] repeated back carefully, \\\"to marry... whomever I wish?\\\"\\n\\nI told [heir.GetHerHim] that was so, at least for now, to which [heir.GetSheHe] nodded... though I noticed [heir.GetSheHe] was still hesitant. \\\"Why? Do you have someone in mind?\\\" I asked.\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('heir'))] ha esitato a lungo, forse faticando a capire o a credere a ciò che avevo proposto. \\\"Mi state permettendo,\\\" ha ripetuto con cautela, \\\"di sposare... chiunque io desideri?\\\"\\n\\n[Select_CString(heir.IsFemale, 'Le', 'Gli')] ho risposto di sì, almeno per ora, al che ha annuito... benché notassi che esitava ancora. \\\"Perché? Hai qualcuno in mente?\\\" ho chiesto.\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(heir.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_interaction.0001.opening": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] requested a private audience in the throne room this morning. Curious what [actor.GetSheHe] might have to say, I granted it. As [actor.GetSheHe] stood before me, [actor.GetHerHis] demeanor held the seriousness of one who had considered their words for some time.\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] ha chiesto un’udienza privata nella sala del trono stamani. Curios[Select_CString(ROOT.Char.IsFemale, 'a', 'o')] di sapere cosa avesse da dire, l’ho concessa. Mentre mi stava davanti, il suo portamento mostrava la serietà di chi aveva ponderato a lungo le proprie parole.\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_interaction.0001.opening.dominant": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] strode into my throne room this morning, demanding a private audience. Curious, I granted it. When [actor.GetSheHe] stood before me and spoke, [actor.GetHerHis] words were confident... but, even so, there was an underlying nervousness which betrayed [actor.GetHerHis] bravado.\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] è entrat[Select_CString(actor.IsFemale, 'a', 'o')] a grandi passi nella mia sala del trono stamani, esigendo un’udienza privata. Curios[Select_CString(ROOT.Char.IsFemale, 'a', 'o')], l’ho concessa. Quando ha parlato davanti a me, le sue parole erano sicure... eppure sotto vi era un nervosismo che tradiva la sua spavalderia.\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(actor.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_interaction.0001.opening.submissive": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] asked to speak with me in my throne room this morning, quietly taking a respectful knee as [actor.GetSheHe] spoke with quiet but determined words.\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] ha chiesto di parlarmi nella sala del trono stamani, piegando rispettosamente il ginocchio mentre pronunciava parole pacate ma determinate.\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_interaction.0010.opening": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] requested a private audience in the throne room this morning. ",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] ha chiesto un’udienza privata nella sala del trono stamani. ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_interaction.0010.opening.dominant": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] strode into my throne room this morning, demanding a private audience. ",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] è entrat[Select_CString(actor.IsFemale, 'a', 'o')] a grandi passi nella mia sala del trono stamani, esigendo un’udienza privata. ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(actor.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_interaction.0010.opening.submissive": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] respectfully asked to speak with me in my throne room this morning. ",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('actor'))] ha chiesto rispettosamente di parlarmi nella sala del trono stamani. ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [],
+    "file": "Batch_008_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_interaction.1000.desc": {
+    "en": "You have the #EMP A Game of Thrones#! mod loaded along with #EMP Love, Marriage, Family!#!\\n\\nUntil recently, that would have been fine. Now, however, LMF has been incorporated into AGOT... and the main LMF mod is no longer compatible with AGOT. Period.\\n\\nYou need to stop your game, go back to your Playset, and either disable or remove LMF entirely. If you don't, a world of errors awaits!",
+    "it_corrupted": "Hai caricato la mod #EMP A Game of Thrones#! insieme a #EMP Love, Marriage, Family!#!\\n\\nFino a poco tempo fa sarebbe andato bene. Ora, tuttavia, LMF è stata integrata in AGOT... e la mod principale LMF non è più compatibile con AGOT. Punto.\\n\\nDevi chiudere il gioco, tornare al tuo Playset e disattivare o rimuovere del tutto LMF. Altrimenti ti attende un mare di errori!",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_009_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_interaction.1331.desc.reject": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('rebel'))] did not take the news of [rebel.GetHerHis] coming marriage to [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('intended_spouse'))]. Not at all.\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('rebel'))] non ha preso bene la notizia del proprio imminente matrimonio con [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('intended_spouse'))]. Affatto.\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_013_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_interaction.1331.desc.start": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('rebel'))] did not take kindly to my revocation of the right to choose a [rebel.Custom('WifeHusbandOpp')] on [rebel.GetHerHis] own. Not at all.\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('rebel'))] non ha preso affatto bene la mia revoca del diritto di scegliersi [Select_CString(rebel.IsFemale, 'un', 'una')] [rebel.Custom('WifeHusbandOpp')] per conto proprio. Affatto.\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(rebel.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_013_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_scheme.1101.start": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('requester'))] asked for an audience today, which I granted.\\n\\nWhen [requester.GetSheHe] appeared, I could tell [requester.GetSheHe] was hesitant and perhaps even a bit nervous. Yet [requester.GetSheHe] then gathered [requester.GetHerHis] wits and pushed ahead. \\\"If I'm not mistaken, [requester.Custom2('spoken_address_by_familiarity', ROOT.Char)], you owe me a boon. I... have thought of something to ask for.\\\"\\n\\n\\\"Oh?\\\" I asked, quite curious now.\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('requester'))] ha chiesto udienza oggi, e gliel’ho concessa.\\n\\nQuando si è presentat[Select_CString(requester.IsFemale, 'a', 'o')], si vedeva che era esitante e forse persino un po’ nervos[Select_CString(requester.IsFemale, 'a', 'o')]. Eppure si è subito fatt[Select_CString(requester.IsFemale, 'a', 'o')] coraggio e ha proseguito. \\\"Se non erro, [requester.Custom2('spoken_address_by_familiarity', ROOT.Char)], mi devi un favore. Ho... pensato a qualcosa da chiedere.\\\"\\n\\n\\\"Oh?\\\" ho domandato, ormai piuttosto curios[Select_CString(ROOT.Char.IsFemale, 'a', 'o')].\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(requester.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(requester.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(requester.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_019_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_spouse.101.desc.start.rulerrelative": {
+    "en": "likely knew my new [new_spouse.GetWifeHusband] only as [spouse_relative.Custom2('LMF_BloodRelationToMe', SCOPE.sC('new_spouse'))|l] to the[AddLocalizationIf( Not( spouse_relative.IsAlive ), ' late' )] [spouse_relative.GetTitleAsNameNoTooltip] of [spouse_relative.GetPrimaryTitle.GetNameNoTierNoTooltip], if at all.\\n\\n",
+    "it_corrupted": "conosceva [Select_CString(new_spouse.IsFemale, 'la mia nuova', 'il mio nuovo')] [new_spouse.GetWifeHusband] probabilmente solo come [spouse_relative.Custom2('LMF_BloodRelationToMe', SCOPE.sC('new_spouse'))|l] [spouse_relative.Custom('ITA_del_Char_L')][spouse_relative.GetTitleAsNameNoTooltip][AddLocalizationIf( Not( spouse_relative.IsAlive ), ' late' )] di [spouse_relative.GetPrimaryTitle.GetNameNoTierNoTooltip], tutt’al più.\\n\\n",
+    "errors": [
+      "Probabile letterale EN non-chiave in AddLocalizationIf: ' late'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(new_spouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_019_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_spouse.1240.desc.start": {
+    "en": "My [ROOT.Char.GetPrimarySpouse.GetWifeHusband] came to me today with a request: \\\"I wish to visit [ROOT.Char.GetPrimarySpouse.Custom2('direct_address_by_familiarity', SCOPE.sC('spouse_visit_target'))].\\\"\\n\\n\\\"[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('spouse_visit_target'))]? In ",
+    "it_corrupted": "[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'Mia', 'Mio')] [ROOT.Char.GetPrimarySpouse.GetWifeHusband] è venut[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'a', 'o')] da me oggi con una richiesta: \\\"Desidero andare a trovare [ROOT.Char.GetPrimarySpouse.Custom2('direct_address_by_familiarity', SCOPE.sC('spouse_visit_target'))].\\\"\\n\\n\\\"[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('spouse_visit_target'))]? In quel di ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_022_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_spouse.1250.desc.contrite": {
+    "en": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U] visits the [ROOT.Char.GetPrimarySpouse.GetFaith.HouseOfWorship|l] often, unburdening [ROOT.Char.GetPrimarySpouse.GetHerselfHimself] to whichever [ROOT.Char.GetPrimarySpouse.GetFaith.PriestNeuter] will listen to [ROOT.Char.GetPrimarySpouse.GetHerHim]... to the point where the [ROOT.Char.GetPrimarySpouse.GetFaith.PriestNeuterPlural] have begun to avoid [ROOT.Char.GetPrimarySpouse.GetHerHim] entirely. And it's not just them. My [ROOT.Char.GetPrimarySpouse.GetWifeHusband] is wracked with guilt over [ROOT.Char.GetPrimarySpouse.GetHerHis] faults, both real and imagined, and contrition is clearly the only way to clear [ROOT.Char.GetPrimarySpouse.GetHerHis] mind.\\n\\n",
+    "it_corrupted": "Visita spesso [ROOT.Char.GetPrimarySpouse.GetFaith.HouseOfWorship|l], sfogandosi con qualunque [ROOT.Char.GetPrimarySpouse.GetFaith.PriestNeuter] voglia ascoltarl[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'a', 'o')]... al punto che perfino [ROOT.Char.GetPrimarySpouse.GetFaith.PriestNeuterPlural] hanno iniziato a evitarl[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'a', 'o')] del tutto. E non si tratta solo di loro. [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'Mia', 'Mio')] [ROOT.Char.GetPrimarySpouse.GetWifeHusband] è tormentat[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'a', 'o')] dal senso di colpa per le proprie mancanze, reali e immaginarie, e la contrizione è chiaramente l’unico modo per placare la sua mente.\\n\\n",
+    "errors": [
+      "Macro 'PriestNeuterPlural' preceduta da 'perfino' senza determinativo plurale"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_022_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_spouse.1260.b": {
+    "en": "Perhaps I #EMP could #! be more like [ROOT.Char.GetPrimarySpouse.GetHerHim]...",
+    "it_corrupted": "Forse #EMP potrei #! essere più simile a [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'lei', 'lui')]...",
+    "errors": [
+      "Spazio prima di '#!': chiudi il tag subito dopo la parola (es. '#EMP testo#! ')"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_022_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_spouse.1260.desc.confider": {
+    "en": "My [ROOT.Char.GetPrimarySpouse.GetWifeHusband] loves to talk, you see. [ROOT.Char.GetPrimarySpouse.GetSheHe|U]'ll talk with almost anyone about almost anything, and I'll spot [ROOT.Char.GetPrimarySpouse.GetHerHim] laughing with some newfound friend almost every other day. At first I thought this was all just idle gossip, yet I soon noticed that [ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] was just as good at getting people to confide in #EMP [ROOT.Char.GetPrimarySpouse.GetHerHim] #! as [ROOT.Char.GetPrimarySpouse.GetSheHe] was in confiding in them. [ROOT.Char.GetPrimarySpouse.GetSheHe|U] evidently learns a great deal about the goings-on in [ROOT.Char.GetPrimarySpouse.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip] this way and relays anything important to me. The makings of a spymaster, honestly, even though [ROOT.Char.GetPrimarySpouse.GetSheHe] claims to do it simply because [ROOT.Char.GetPrimarySpouse.GetSheHe] enjoys it.\\n\\n",
+    "it_corrupted": "[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'Mia', 'Mio')] [ROOT.Char.GetPrimarySpouse.GetWifeHusband] ama chiacchierare, ecco tutto. Parla con chiunque di quasi ogni argomento, e quasi a giorni alterni [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'la', 'lo')] sorprendo a ridere con qualche nuova conoscenza. All’inizio pensavo si trattasse solo di pettegolezzi oziosi, ma ben presto ho notato che [ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] sapeva spingere gli altri a confidarsi con #EMP [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'lei', 'lui')] #! con la stessa abilità con cui si confidava con loro. In questo modo viene evidentemente a sapere molto di ciò che accade a [ROOT.Char.GetPrimarySpouse.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip] e mi riferisce tutto ciò che conta. Ha davvero la stoffa del capo delle spie, benché sostenga di farlo soltanto per piacere.\\n\\n",
+    "errors": [
+      "Spazio prima di '#!': chiudi il tag subito dopo la parola (es. '#EMP testo#! ')"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_022_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_spouse.1280.desc.faltering_heart": {
+    "en": "Even a short walk leaves [ROOT.Char.GetPrimarySpouse.GetHerHim] winded, and I'll catch [ROOT.Char.GetPrimarySpouse.GetHerHim] from time to time standing still with [ROOT.Char.GetPrimarySpouse.GetHerHis] eyes closed and a hand placed on [ROOT.Char.GetPrimarySpouse.GetHerHis] chest. \\\"My heart keeps racing,\\\" [ROOT.Char.GetPrimarySpouse.GetSheHe] explained after one of those occasions. \\\"Sometimes it's all I can do even just to keep standing!\\\" I tell [ROOT.Char.GetPrimarySpouse.GetHerHim] that [ROOT.Char.GetPrimarySpouse.GetSheHe] #EMP shouldn't #! keep standing, that [ROOT.Char.GetPrimarySpouse.GetSheHe] should lie down, but [ROOT.Char.GetPrimarySpouse.GetSheHe] waves away the concern.\\n\\n[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] doesn't think the problem a large one, but I'm starting to wonder if the day will come when [ROOT.Char.GetPrimarySpouse.GetHerHis] heart gives out completely. ",
+    "it_corrupted": "Persino una breve passeggiata [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'la', 'lo')] lascia senza fiato, e di tanto in tanto [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'la', 'lo')] sorprendo ferm[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'a', 'o')] a occhi chiusi con una mano sul petto. \\\"Il cuore continua a battermi all’impazzata,\\\" ha spiegato dopo una di quelle occasioni. \\\"A volte faccio persino fatica a restare in piedi!\\\" Ripeto che #EMP non dovrebbe #! restare in piedi, che dovrebbe stendersi, ma liquida la mia preoccupazione con un gesto della mano.\\n\\n[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] non ritiene che il problema sia grave, ma comincio a chiedermi se non verrà il giorno in cui il suo cuore cederà del tutto. ",
+    "errors": [
+      "Spazio prima di '#!': chiudi il tag subito dopo la parola (es. '#EMP testo#! ')"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_022_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_spouse.1280.desc.fragile_bones": {
+    "en": "Over the last year, [ROOT.Char.GetPrimarySpouse.GetSheHe]'s had a frightening number of injuries: a broken hip after what appeared to be a minor fall, a broken ankle after a slip, a broken wrist after a fumble on the stairs which almost had [ROOT.Char.GetPrimarySpouse.GetHerHim] falling to the very bottom. Each time is more alarming than the last, though [ROOT.Char.GetPrimarySpouse.GetSheHe] waves away my concern. \\\"It's just my aging bones,\\\" [ROOT.Char.GetPrimarySpouse.GetSheHe] says dismissively. \\\"What's the alternative? That I stay in bed and never emerge?\\\"\\n\\nI can tell that [ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] is more terrified of [ROOT.Char.GetPrimarySpouse.GetHerHis] situation than [ROOT.Char.GetPrimarySpouse.GetSheHe] lets on, and I'm starting to wonder if the time will come when we #EMP do #! need to restrict [ROOT.Char.GetPrimarySpouse.GetHerHis] movements for [ROOT.Char.GetPrimarySpouse.GetHerHis] own good. ",
+    "it_corrupted": "Nell’ultimo anno ha subito un numero spaventoso di infortuni: un’anca rotta dopo quella che sembrava una caduta da nulla, una caviglia fratturata per una scivolata, un polso rotto dopo un passo falso sulle scale che ha rischiato di farl[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'a', 'o')] precipitare fino in fondo. Ogni volta è più allarmante della precedente, sebbene liquidi la mia preoccupazione con un gesto. \\\"Sono solo le mie ossa che invecchiano,\\\" dice con noncuranza. \\\"Qual è l’alternativa? Restare a letto senza mai uscirne?\\\"\\n\\nCapisco che [ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] è più terrorizzat[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'a', 'o')] dalla propria situazione di quanto lasci trasparire, e comincio a chiedermi se non arriverà il momento in cui dovremo #EMP davvero #! limitarne i movimenti per il suo stesso bene. ",
+    "errors": [
+      "Spazio prima di '#!': chiudi il tag subito dopo la parola (es. '#EMP testo#! ')"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_022_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_spouse.1280.desc.withering_mind": {
+    "en": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U]'s been forgetting things... sometimes simple things, like where [ROOT.Char.GetPrimarySpouse.GetSheHe] left something, or the name of a courtier. Sometimes, however, I'll see [ROOT.Char.GetPrimarySpouse.GetHerHim] standing in a room, and it's clear from the fear on [ROOT.Char.GetPrimarySpouse.GetHerHis] face that [ROOT.Char.GetPrimarySpouse.GetSheHe]'s completely forgotten where [ROOT.Char.GetPrimarySpouse.GetSheHe] is. I've even caught [ROOT.Char.GetPrimarySpouse.GetHerHim] looking at me in a quiet panic, and I'm certain [ROOT.Char.GetPrimarySpouse.GetSheHe] doesn't know who #EMP I #! am!\\n\\n[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] has always recovered, however, but I'm starting to wonder if the day will come when [ROOT.Char.GetPrimarySpouse.GetSheHe] doesn't. ",
+    "it_corrupted": "Continua a dimenticare le cose... a volte dettagli semplici, come dove abbia lasciato un oggetto o il nome di un cortigiano. Talvolta, però, [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'la', 'lo')] vedo in piedi in una stanza, e dalla paura sul suo volto è chiaro che ha dimenticato del tutto dove si trovi. L’ho persino sorpres[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'a', 'o')] a guardarmi in preda a un panico silenzioso, e ho la certezza che non sappia chi #EMP io #! sia!\\n\\nFinora [ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] si è sempre ripres[Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale, 'a', 'o')], ma comincio a chiedermi se non verrà il giorno in cui non accadrà più. ",
+    "errors": [
+      "Spazio prima di '#!': chiudi il tag subito dopo la parola (es. '#EMP testo#! ')"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.GetPrimarySpouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch_022_Rifinito.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_feast.1032.desc": {
+    "en": "The mood was light at tonight's family feast in [ROOT.Char.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip], with merriment aplenty.\\n\\nThen things got even more lively, thanks to a few ringleaders: [ROOT.Char.Custom2('my_relation_by_name_no_comma', SCOPE.sC('family_celebrate_1'))], [ROOT.Char.Custom2('my_relation_by_name_no_comma', SCOPE.sC('family_celebrate_2'))], and [ROOT.Char.Custom2('my_relation_by_name_no_comma', SCOPE.sC('family_celebrate_3'))].\\n\\n[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('family_celebrate_2'))] kicked things off by calling for the musicians to play something lively, and when [family_celebrate_2.GetSheHe] began to dance the other two quickly joined in.\\n\\nThey pulled other members of the family onto the floor, one by one, and before I knew it the entire hall was swept up into joyous revelry. [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('family_celebrate_1'))] stood on one of the tables, calling on me to demonstrate my dancing skills, and I'll admit I did exactly that, much to everyone's delight.\\n\\nBy the time the evening drew to a close, we were all exhausted... but pleasantly so, as this will be a night nobody in the family is likely to soon forget.",
+    "it_corrupted": "L’atmosfera era leggera al banchetto di famiglia di questa sera a [ROOT.Char.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip], con allegria in abbondanza.\\n\\nPoi le cose si sono fatte ancora più vivaci grazie ad alcuni trascinatori: [ROOT.Char.Custom2('my_relation_by_name_no_comma', SCOPE.sC('family_celebrate_1'))], [ROOT.Char.Custom2('my_relation_by_name_no_comma', SCOPE.sC('family_celebrate_2'))] e [ROOT.Char.Custom2('my_relation_by_name_no_comma', SCOPE.sC('family_celebrate_3'))].\\n\\n[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('family_celebrate_2'))] ha dato il via alle danze chiedendo ai musicisti di suonare qualcosa di vivace e, quando ha iniziato a ballare, gli altri due si sono uniti subito.\\n\\nHanno trascinato al centro della sala gli altri membri della famiglia, uno dopo l’altro, e prima che me ne rendessi conto l’intera sala era travolta da una gioiosa baldoria. [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('family_celebrate_1'))] è salit[Select_CString(family_celebrate_1.IsFemale, 'a', 'o')] su uno dei tavoli esortandomi a dar prova delle mie doti di ballo, e ammetto di averlo fatto davvero, per la gioia di tutti i presenti.\\n\\nQuando la serata volse al termine, eravamo tutti esausti... ma piacevolmente, poiché questa sarà una notte che nessuno in famiglia dimenticherà tanto presto.",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'",
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(family_celebrate_1.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795899627322.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_feast.1033.desc.secretdeviant": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('angry_spouse'))] was disgusted by [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('target_spouse'))]'s 'sexual deviancy'... new information to us all, to be certain.\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('angry_spouse'))] provava disgusto per la ’devianza sessuale’ di [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('target_spouse'))]... una novità per tutti noi, di certo.\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [],
+    "file": "gemini-code-1795899627322.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_feast.1033.desc.secretincest": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('target_spouse'))] was being accused of nothing short of incest... a shocking revelation to the family, to be sure.\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('target_spouse'))] veniva accusat[Select_CString(target_spouse.IsFemale, 'a', 'o')] nientemeno che di incesto... una rivelazione sconvolgente per la famiglia, senza dubbio.\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(target_spouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795899627322.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_feast.1033.desc.secretsodomy": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('target_spouse'))] was being accused of relations with another man... a shocking revelation to the family, to be sure.\\n\\n",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('target_spouse'))] veniva accusat[Select_CString(target_spouse.IsFemale, 'a', 'o')] di rapporti con un altro uomo... una rivelazione sconvolgente per la famiglia, senza dubbio.\\n\\n",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(target_spouse.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795899627322.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.1501.start": {
+    "en": "I am reviewing the fortifications when [new_educator.Custom2('MyCharacterIntroduction', ROOT.Char)] asks to speak with me in private.\\n\\n\\\"Your [ROOT.Char.Custom2('LMF_RelationToMeShort', SCOPE.sC('focus_child'))] has been coming to me often in recent months, my [ROOT.Char.GetLadyLord], asking for lessons in swordsmanship. I have not denied [focus_child.GetHerHim], as I see [focus_child.GetHerHis] passion, but... I cannot continue on like this, in secret.\\\"\\n\\n\\\"[focus_child.GetTitledFirstNameNoTooltip] has great potential,\\\" [new_educator.GetSheHe] insists, \\\"and [focus_child.GetSheHe] is miserable in [focus_child.GetHerHis] current studies.\\\"\\n\\n",
+    "it_corrupted": "Sto ispezionando le fortificazioni quando [new_educator.Custom2('MyCharacterIntroduction', ROOT.Char)] chiede di parlarmi in privato.\\n\\n\\\"[Select_CString(focus_child.IsFemale, 'Vostra', 'Vostro')] [ROOT.Char.Custom2('LMF_RelationToMeShort', SCOPE.sC('focus_child'))] viene spesso da me negli ultimi mesi, [Select_CString(ROOT.Char.IsFemale, 'mia', 'mio')] [ROOT.Char.GetLadyLord], chiedendo lezioni di scherma. Non [Select_CString(focus_child.IsFemale, 'gliel’ho', 'gliel’ho')] negato, poiché vedo la sua passione, ma... non posso continuare così, in segreto.\\\"\\n\\n\\\"[focus_child.Custom('ITA_il_Char_Pi')|U][focus_child.GetTitledFirstNameNoTooltip] ha un grande potenziale,\\\" insiste, \\\"e soffre terribilmente negli studi attuali.\\\"\\n\\n",
+    "errors": [
+      "Rami Select_CString identici non giustificati: 'gliel’ho' / 'gliel’ho'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(focus_child.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(focus_child.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795899627322.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_feast.1018.desc.adult": {
+    "en": "shouted in alarm. [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('family_sick'))] had vomited onto [family_sick.GetHerHis] plate! What was initially assumed to be the result of over-indulging in drink was quickly realized as something much more serious.\\n\\nMy [ROOT.Char.Custom2('LMF_RelationToMeShort', SCOPE.sC('family_sick'))] was ashen-faced and trembling, cold to the touch. ",
+    "it_corrupted": "gridò allarmato. [ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('family_sick'))] aveva vomitato nel proprio piatto! Ciò che all’inizio fu creduto l’effetto di un eccesso di vino si rivelò ben presto qualcosa di assai più grave.\\n\\n[Select_CString(family_sick.IsFemale, 'Mia', 'Mio')] [ROOT.Char.Custom2('LMF_RelationToMeShort', SCOPE.sC('family_sick'))] aveva il volto cinereo, tremava ed era fredd[Select_CString(family_sick.IsFemale, 'a', 'o')] al tatto. ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(family_sick.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(family_sick.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795898584747.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_feast.1026.desc.loved": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('family_religious'))] had at least one member of the family won over: ",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('family_religious'))] aveva però conquistato almeno un familiare: ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [],
+    "file": "gemini-code-1795898584747.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_feast.1027.desc.start": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('family_entertainer'))] truly outdid [family_entertainer.GetHerselfHimself] at tonight's family feast.\\n\\nThings were quiet for most of the evening, until [family_entertainer.GetSheHe] apparently decided that wasn't going to do... as [family_entertainer.GetSheHe] leapt up onto one of the tables and ",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('family_entertainer'))] ha davvero superato sé stess[Select_CString(family_entertainer.IsFemale, 'a', 'o')] al banchetto di famiglia di questa sera.\\n\\nL’atmosfera era rimasta tranquilla per gran parte della serata, finché a quanto pare decise che così non bastava... poiché balzò su uno dei tavoli e ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(family_entertainer.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795898584747.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  },
+  "lmf_heir.1562.desc.start": {
+    "en": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('tutor'))] came to me today in [tutor.GetHerHis] capacity as my [GetCourtPositionType('court_tutor_court_position').GetNameNoTooltip()], this time accompanied by a ",
+    "it_corrupted": "[ROOT.Char.Custom2('direct_address_by_familiarity', SCOPE.sC('tutor'))] si è presentat[Select_CString(tutor.IsFemale, 'a', 'o')] oggi da me in veste di [Select_CString(tutor.IsFemale, 'mia', 'mio')] [GetCourtPositionType('court_tutor_court_position').GetNameNoTooltip()], stavolta in compagnia di ",
+    "errors": [
+      "Macro 'direct_address_by_familiarity' a inizio frase/battuta senza '|U'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(tutor.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(tutor.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795899013138.yaml",
+    "attempts": 0,
+    "ts": "2026-12-01T00:09:24"
+  }
+}

@@ -1,0 +1,4374 @@
+{
+  "MIV_HDR_REBELLION_OTHER": {
+    "en": "#medium They have #aptitude_terrible risen up#! against their [liege|E] and their [soldiers|E] will join their [liege|E]#E 's#! enemies.#!",
+    "it_corrupted": "#medium Si sono #aptitude_terrible sollevati#! contro il proprio [liege|E] e i loro [soldiers|E] si uniranno ai nemici del [liege|E].#!",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_terrible', 'medium'] IT=['aptitude_terrible', 'medium']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "MIV_HDR_REFUSE_OTHER": {
+    "en": "#medium They #aptitude_average will refuse#! their [liege|E]#E 's#! summons and withhold their [soldiers|E], and may reveal their #aptitude_terrible true colors#! in the event of a [civil_war|E].#!",
+    "it_corrupted": "#medium #aptitude_average Rifiuteranno#! la chiamata del proprio [liege|E] trattenendo i propri [soldiers|E], e potrebbero mostrare il loro #aptitude_terrible vero volto#! in caso di [Concept('civil_war', 'guerra civile')|E].#!",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_average', 'aptitude_terrible', 'medium'] IT=['aptitude_average', 'aptitude_terrible', 'medium']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "MIV_P_YOUR_C_L": {
+    "en": "Their [liege|E]#E 's#!",
+    "it_corrupted": "Del loro [liege|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "MIV_P_YOUR_L": {
+    "en": "their [liege|E]#E 's#!",
+    "it_corrupted": "del loro [liege|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "MIV_RESPONSE_BETRAY_YOU": {
+    "en": "#E Treacherous#! to $You$",
+    "it_corrupted": "#E Infidi#! verso di te",
+    "errors": [
+      "Variabili $ disallineate: EN=['$You$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "MIV_RESPONSE_GRUDGING_YOU": {
+    "en": "#E Disgruntled#! with $You$",
+    "it_corrupted": "#E Scontenti#! con te",
+    "errors": [
+      "Variabili $ disallineate: EN=['$You$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "MIV_RESPONSE_PROMPT_YOU": {
+    "en": "#E Loyal#! to $You$",
+    "it_corrupted": "#E Leali#! verso di te",
+    "errors": [
+      "Variabili $ disallineate: EN=['$You$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "MIV_RESPONSE_REBELLION_YOU": {
+    "en": "#E Open Rebellion#! against $You$",
+    "it_corrupted": "#E Ribellione aperta#! contro di te",
+    "errors": [
+      "Variabili $ disallineate: EN=['$You$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "MIV_RESPONSE_REFUSE_YOU": {
+    "en": "#E Defiant#! toward $You$",
+    "it_corrupted": "#E Ribelli#! verso di te",
+    "errors": [
+      "Variabili $ disallineate: EN=['$You$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "MIV_RESPONSE_RELUCTANT_YOU": {
+    "en": "#E Hesitant#! toward $You$",
+    "it_corrupted": "#E Esitanti#! verso di te",
+    "errors": [
+      "Variabili $ disallineate: EN=['$You$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_celestial_0": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $celestial_bureaucracy_0$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $celestial_bureaucracy_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$celestial_bureaucracy_0$'] vs IT=['$MIV_P_YOUR$', '$celestial_bureaucracy_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_celestial_1": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $celestial_bureaucracy_1$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $celestial_bureaucracy_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$celestial_bureaucracy_1$'] vs IT=['$MIV_P_YOUR$', '$celestial_bureaucracy_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_celestial_2": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $celestial_bureaucracy_2$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $celestial_bureaucracy_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$celestial_bureaucracy_2$'] vs IT=['$MIV_P_YOUR$', '$celestial_bureaucracy_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_celestial_3": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $celestial_bureaucracy_3$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $celestial_bureaucracy_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$celestial_bureaucracy_3$'] vs IT=['$MIV_P_YOUR$', '$celestial_bureaucracy_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_church_0": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $church_authority_0$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $church_authority_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$church_authority_0$'] vs IT=['$MIV_P_YOUR$', '$church_authority_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_church_1": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $church_authority_1$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $church_authority_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$church_authority_1$'] vs IT=['$MIV_P_YOUR$', '$church_authority_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_church_2": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $church_authority_2$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $church_authority_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$church_authority_2$'] vs IT=['$MIV_P_YOUR$', '$church_authority_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_church_3": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $church_authority_3$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $church_authority_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$church_authority_3$'] vs IT=['$MIV_P_YOUR$', '$church_authority_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_imperial_0": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $imperial_bureaucracy_0$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $imperial_bureaucracy_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$imperial_bureaucracy_0$'] vs IT=['$MIV_P_YOUR$', '$imperial_bureaucracy_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_imperial_1": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $imperial_bureaucracy_1$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $imperial_bureaucracy_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$imperial_bureaucracy_1$'] vs IT=['$MIV_P_YOUR$', '$imperial_bureaucracy_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_imperial_2": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $imperial_bureaucracy_2$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $imperial_bureaucracy_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$imperial_bureaucracy_2$'] vs IT=['$MIV_P_YOUR$', '$imperial_bureaucracy_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_imperial_3": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $imperial_bureaucracy_3$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $imperial_bureaucracy_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$imperial_bureaucracy_3$'] vs IT=['$MIV_P_YOUR$', '$imperial_bureaucracy_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_japanese_0": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $japanese_bureaucracy_0$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $japanese_bureaucracy_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$japanese_bureaucracy_0$'] vs IT=['$MIV_P_YOUR$', '$japanese_bureaucracy_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_japanese_1": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $japanese_bureaucracy_1$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $japanese_bureaucracy_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$japanese_bureaucracy_1$'] vs IT=['$MIV_P_YOUR$', '$japanese_bureaucracy_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_japanese_2": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $japanese_bureaucracy_2$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $japanese_bureaucracy_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$japanese_bureaucracy_2$'] vs IT=['$MIV_P_YOUR$', '$japanese_bureaucracy_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_japanese_3": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $japanese_bureaucracy_3$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $japanese_bureaucracy_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$japanese_bureaucracy_3$'] vs IT=['$MIV_P_YOUR$', '$japanese_bureaucracy_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_meritocratic_0": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $meritocratic_bureaucracy_0$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $meritocratic_bureaucracy_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$meritocratic_bureaucracy_0$'] vs IT=['$MIV_P_YOUR$', '$meritocratic_bureaucracy_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_meritocratic_1": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $meritocratic_bureaucracy_1$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $meritocratic_bureaucracy_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$meritocratic_bureaucracy_1$'] vs IT=['$MIV_P_YOUR$', '$meritocratic_bureaucracy_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_meritocratic_2": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $meritocratic_bureaucracy_2$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $meritocratic_bureaucracy_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$meritocratic_bureaucracy_2$'] vs IT=['$MIV_P_YOUR$', '$meritocratic_bureaucracy_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_meritocratic_3": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $meritocratic_bureaucracy_3$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $meritocratic_bureaucracy_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$meritocratic_bureaucracy_3$'] vs IT=['$MIV_P_YOUR$', '$meritocratic_bureaucracy_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_nomadic_1": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $nomadic_authority_1$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $nomadic_authority_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$nomadic_authority_1$'] vs IT=['$MIV_P_YOUR$', '$nomadic_authority_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_nomadic_2": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $nomadic_authority_2$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $nomadic_authority_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$nomadic_authority_2$'] vs IT=['$MIV_P_YOUR$', '$nomadic_authority_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_nomadic_3": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $nomadic_authority_3$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $nomadic_authority_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$nomadic_authority_3$'] vs IT=['$MIV_P_YOUR$', '$nomadic_authority_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_nomadic_4": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $nomadic_authority_4$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $nomadic_authority_4$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$nomadic_authority_4$'] vs IT=['$MIV_P_YOUR$', '$nomadic_authority_4$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_nomadic_5": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $nomadic_authority_5$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $nomadic_authority_5$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$nomadic_authority_5$'] vs IT=['$MIV_P_YOUR$', '$nomadic_authority_5$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_tribal_0": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $tribal_authority_0$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $tribal_authority_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$tribal_authority_0$'] vs IT=['$MIV_P_YOUR$', '$tribal_authority_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_tribal_1": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $tribal_authority_1$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $tribal_authority_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$tribal_authority_1$'] vs IT=['$MIV_P_YOUR$', '$tribal_authority_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_tribal_2": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $tribal_authority_2$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $tribal_authority_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$tribal_authority_2$'] vs IT=['$MIV_P_YOUR$', '$tribal_authority_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_authority_tribal_3": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $tribal_authority_3$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $tribal_authority_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$tribal_authority_3$'] vs IT=['$MIV_P_YOUR$', '$tribal_authority_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_bond_war_fam_best_friend": {
+    "en": "Their [best_friend|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] del loro [Concept('best_friend', 'miglior amico')|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_bond_war_fam_blood_brother": {
+    "en": "Their [blood_brother|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] del loro [Concept('blood_brother', 'fratello di sangue')|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_bond_war_fam_friend": {
+    "en": "Their [friend|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] del loro [friend|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_bond_war_fam_guardian": {
+    "en": "Their [guardian|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] del loro [guardian|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_bond_war_fam_lover": {
+    "en": "Their [lover|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] del loro [lover|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_bond_war_fam_mentor": {
+    "en": "Their [mentor|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] del loro [mentor|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_bond_war_fam_soulmate": {
+    "en": "Their [soulmate|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] della loro [Concept('soulmate', 'anima gemella')|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_bond_war_fam_student": {
+    "en": "Their [student|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] del loro [student|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_bond_war_fam_ward": {
+    "en": "Their [ward|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] del loro [ward|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_claim_pressed": {
+    "en": "$MIV_P_YOU_ARE_C$ pressing their [claim|E]",
+    "it_corrupted": "La loro [claim|E] è rivendicata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_claim_vassal_threatened": {
+    "en": "Their [vassal|E]#E 's#! [titles|E] are threatened",
+    "it_corrupted": "I [titles|E] del loro [vassal|E] sono minacciati",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_claimant_bond": {
+    "en": "$MIV_P_YOU_ARE_C$ pressing a [relation|E]#E 's#! [claim|E]",
+    "it_corrupted": "La [claim|E] di una loro [Concept('relation', 'relazione speciale')|E] è rivendicata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']",
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_claimant_dynasty": {
+    "en": "$MIV_P_YOU_ARE_C$ pressing their [dynasty|E]#E 's#! [claim|E]",
+    "it_corrupted": "La [claim|E] della loro [dynasty|E] è rivendicata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']",
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_claimant_extkin": {
+    "en": "$MIV_P_YOU_ARE_C$ pressing their [extended_family|E]#E 's#! [claim|E]",
+    "it_corrupted": "La [claim|E] della loro [Concept('extended_family', 'famiglia allargata')|E] è rivendicata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']",
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_claimant_foe": {
+    "en": "$MIV_P_YOU_ARE_C$ pressing their [rival|E]#E 's#! [claim|E]",
+    "it_corrupted": "La [claim|E] del loro [rival|E] è rivendicata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']",
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_claimant_heir": {
+    "en": "$MIV_P_YOU_ARE_C$ pressing their [heir|E]#E 's#! [claim|E]",
+    "it_corrupted": "La [claim|E] del loro [heir|E] è rivendicata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']",
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_claimant_house": {
+    "en": "$MIV_P_YOU_ARE_C$ pressing their [house|E]#E 's#! [claim|E]",
+    "it_corrupted": "La [claim|E] della loro [house|E] è rivendicata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']",
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_claimant_kin": {
+    "en": "$MIV_P_YOU_ARE_C$ pressing their [close_family|E]#E 's#! [claim|E]",
+    "it_corrupted": "La [claim|E] dei loro [Concept('close_family', 'parenti stretti')|E] è rivendicata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']",
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_claimant_spouse": {
+    "en": "$MIV_P_YOU_ARE_C$ pressing their [spouse|E]#E 's#! [claim|E]",
+    "it_corrupted": "La [claim|E] del loro [spouse|E] è rivendicata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']",
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_crown_absolute": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $crown_authority_3$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $crown_authority_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$crown_authority_3$'] vs IT=['$MIV_P_YOUR$', '$crown_authority_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_crown_autonomous": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $crown_authority_0$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $crown_authority_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$crown_authority_0$'] vs IT=['$MIV_P_YOUR$', '$crown_authority_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_crown_high": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $crown_authority_2$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $crown_authority_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$crown_authority_2$'] vs IT=['$MIV_P_YOUR$', '$crown_authority_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_crown_limited": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $crown_authority_1$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $crown_authority_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$crown_authority_1$'] vs IT=['$MIV_P_YOUR$', '$crown_authority_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_decree_expansion": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $mandala_decree_expansion$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $mandala_decree_expansion$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$mandala_decree_expansion$'] vs IT=['$MIV_P_YOUR$', '$mandala_decree_expansion$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_decree_none": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] has #E $mandala_decree_none$#!",
+    "it_corrupted": "Il [realm|E] ($MIV_P_YOUR$) ha #E $mandala_decree_none$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$mandala_decree_none$'] vs IT=['$MIV_P_YOUR$', '$mandala_decree_none$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_decree_prosperity": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $mandala_decree_prosperity$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $mandala_decree_prosperity$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$mandala_decree_prosperity$'] vs IT=['$MIV_P_YOUR$', '$mandala_decree_prosperity$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_decree_reverence": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] [law|E] is #E $mandala_decree_reverence$#!",
+    "it_corrupted": "La [law|E] del [realm|E] ($MIV_P_YOUR$) è #E $mandala_decree_reverence$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$mandala_decree_reverence$'] vs IT=['$MIV_P_YOUR$', '$mandala_decree_reverence$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_dread_intimidated": {
+    "en": "$MIV_P_YOUR_C$ [dread|E] has them [intimidated|E]",
+    "it_corrupted": "Il [dread|E] ($MIV_P_YOUR$) li ha [Concept('intimidated', 'intimiditi')|E]",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_dread_terrified": {
+    "en": "$MIV_P_YOUR_C$ [dread|E] has them [cowed|E]",
+    "it_corrupted": "Il [dread|E] ($MIV_P_YOUR$) li ha [Concept('cowed', 'terrorizzati')|E]",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_enemy_hegemony": {
+    "en": "$MIV_P_YOU_ARE_C$ defending against a [hegemony|E]",
+    "it_corrupted": "Difesa contro un’[hegemony|E] da parte di $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_enemy_tier_higher": {
+    "en": "$MIV_P_YOU_ARE_C$ defending against a higher [title_tier|E]",
+    "it_corrupted": "Difesa contro un [title_tier|E] superiore da parte di $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_enemy_tier_much_higher": {
+    "en": "$MIV_P_YOU_ARE_C$ defending against a much higher [title_tier|E]",
+    "it_corrupted": "Difesa contro un [title_tier|E] molto superiore da parte di $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_enemy_war_fam_bully": {
+    "en": "Their [bully|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] del loro [bully|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_enemy_war_fam_grudge": {
+    "en": "They hold a [grudge|E] against $MIV_P_YOUR$ #E Enemy#!#E 's#! [close_family|E]",
+    "it_corrupted": "Nutrono [grudge|E] verso i [Concept('close_family', 'parenti stretti')|E] del #E nemico#! ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'E'] IT=['E']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_enemy_war_fam_nemesis": {
+    "en": "Their [nemesis|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] della loro [nemesis|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_enemy_war_fam_rival": {
+    "en": "Their [rival|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] del loro [rival|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_enemy_war_fam_victim": {
+    "en": "Their [victim|E]#E 's#! [close_family|E] is at [war|E] with $MIV_P_YOU$",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] della loro [victim|E] sono in [war|E] con $MIV_P_YOU$",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_faith_dharmic_pacifism": {
+    "en": "$MIV_P_YOU_ARE_C$ attacking (#E $tenet_dharmic_pacifism_name$#!)",
+    "it_corrupted": "Attacco da parte di $MIV_P_YOU$ (#E $tenet_dharmic_pacifism_name$#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$', '$tenet_dharmic_pacifism_name$'] vs IT=['$MIV_P_YOU$', '$tenet_dharmic_pacifism_name$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_faith_pacifism": {
+    "en": "$MIV_P_YOU_ARE_C$ attacking (#E $tenet_pacifism_name$#!)",
+    "it_corrupted": "Attacco da parte di $MIV_P_YOU$ (#E $tenet_pacifism_name$#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$', '$tenet_pacifism_name$'] vs IT=['$MIV_P_YOU$', '$tenet_pacifism_name$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_faith_warmonger": {
+    "en": "$MIV_P_YOU_ARE_C$ attacking (#E $tenet_warmonger_name$#!)",
+    "it_corrupted": "Attacco da parte di $MIV_P_YOU$ (#E $tenet_warmonger_name$#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$', '$tenet_warmonger_name$'] vs IT=['$MIV_P_YOU$', '$tenet_warmonger_name$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_clan_unity_antagonistic": {
+    "en": "$MIV_P_YOUR_C$ [house_unity|E] is #E $antagonistic$#!",
+    "it_corrupted": "L’[Concept('house_unity', 'unità della casata')|E] ($MIV_P_YOUR$) è #E $antagonistic$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$antagonistic$'] vs IT=['$MIV_P_YOUR$', '$antagonistic$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_clan_unity_competitive": {
+    "en": "$MIV_P_YOUR_C$ [house_unity|E] is #E $competitive$#!",
+    "it_corrupted": "L’[Concept('house_unity', 'unità della casata')|E] ($MIV_P_YOUR$) è #E $competitive$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$competitive$'] vs IT=['$MIV_P_YOUR$', '$competitive$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_clan_unity_friendly": {
+    "en": "$MIV_P_YOUR_C$ [house_unity|E] is #E $friendly$#!",
+    "it_corrupted": "L’[Concept('house_unity', 'unità della casata')|E] ($MIV_P_YOUR$) è #E $friendly$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$friendly$'] vs IT=['$MIV_P_YOUR$', '$friendly$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_clan_unity_harmonious": {
+    "en": "$MIV_P_YOUR_C$ [house_unity|E] is #E $harmonious$#!",
+    "it_corrupted": "L’[Concept('house_unity', 'unità della casata')|E] ($MIV_P_YOUR$) è #E $harmonious$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$harmonious$'] vs IT=['$MIV_P_YOUR$', '$harmonious$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_clan_unity_impassive": {
+    "en": "$MIV_P_YOUR_C$ [house_unity|E] is #E $impassive$#!",
+    "it_corrupted": "L’[Concept('house_unity', 'unità della casata')|E] ($MIV_P_YOUR$) è #E $impassive$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$impassive$'] vs IT=['$MIV_P_YOUR$', '$impassive$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_devotion_you_exceed": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] exceeds theirs",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) supera il loro",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_devotion_you_far_exceed": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] far exceeds theirs",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) supera di gran lunga il loro",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_influence_you_exceed": {
+    "en": "$MIV_P_YOUR_C$ [influence_level|E] exceeds theirs",
+    "it_corrupted": "Il [Concept('influence_level', 'livello d’influenza')|E] ($MIV_P_YOUR$) supera il loro",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_influence_you_far_exceed": {
+    "en": "$MIV_P_YOUR_C$ [influence_level|E] far exceeds theirs",
+    "it_corrupted": "Il [Concept('influence_level', 'livello d’influenza')|E] ($MIV_P_YOUR$) supera di gran lunga il loro",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_merit_you_exceed": {
+    "en": "$MIV_P_YOUR_C$ [merit_level|E] exceeds theirs",
+    "it_corrupted": "Il [Concept('merit_level', 'grado di merito')|E] ($MIV_P_YOUR$) supera il loro",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_merit_you_far_exceed": {
+    "en": "$MIV_P_YOUR_C$ [merit_level|E] far exceeds theirs",
+    "it_corrupted": "Il [Concept('merit_level', 'grado di merito')|E] ($MIV_P_YOUR$) supera di gran lunga il loro",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_prestige_you_exceed": {
+    "en": "$MIV_P_YOUR_C$ [prestige_level|E] exceeds theirs",
+    "it_corrupted": "Il [Concept('prestige_level', 'livello di fama')|E] ($MIV_P_YOUR$) supera il loro",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_prestige_you_far_exceed": {
+    "en": "$MIV_P_YOUR_C$ [prestige_level|E] far exceeds theirs",
+    "it_corrupted": "Il [Concept('prestige_level', 'livello di fama')|E] ($MIV_P_YOUR$) supera di gran lunga il loro",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_splendor_you_exceed": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] exceeds theirs",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) supera il loro",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_gov_splendor_you_far_exceed": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] far exceeds theirs",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) supera di gran lunga il loro",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_grant_landed": {
+    "en": "$MIV_P_YOU_C$ [landed|E] them",
+    "it_corrupted": "Hanno ricevuto terre ([landed|E]) da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_grant_title": {
+    "en": "$MIV_P_YOU_C$ granted them a [title|E]",
+    "it_corrupted": "Hanno ricevuto un [title|E] da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_granted_vassal": {
+    "en": "$MIV_P_YOU_C$ granted them a [vassal|E]",
+    "it_corrupted": "Hanno ricevuto un [vassal|E] da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_hr_amity": {
+    "en": "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_amity_desc #E $default_house_relation_level_amity$#!#!",
+    "it_corrupted": "La [Concept('house_relation', 'relazione tra casate')|E] ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_amity_desc #E $default_house_relation_level_amity$#!#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_house_relation_level_amity$'] vs IT=['$MIV_P_YOUR$', '$default_house_relation_level_amity$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_hr_cordial": {
+    "en": "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_cordial_desc #E $default_house_relation_level_cordial$#!#!",
+    "it_corrupted": "La [Concept('house_relation', 'relazione tra casate')|E] ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_cordial_desc #E $default_house_relation_level_cordial$#!#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_house_relation_level_cordial$'] vs IT=['$MIV_P_YOUR$', '$default_house_relation_level_cordial$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_hr_feud": {
+    "en": "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_feud_desc #E $default_house_relation_level_feud$#!#!",
+    "it_corrupted": "La [Concept('house_relation', 'relazione tra casate')|E] ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_feud_desc #E $default_house_relation_level_feud$#!#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_house_relation_level_feud$'] vs IT=['$MIV_P_YOUR$', '$default_house_relation_level_feud$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_hr_friendly": {
+    "en": "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_friendly_desc #E $default_house_relation_level_friendly$#!#!",
+    "it_corrupted": "La [Concept('house_relation', 'relazione tra casate')|E] ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_friendly_desc #E $default_house_relation_level_friendly$#!#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_house_relation_level_friendly$'] vs IT=['$MIV_P_YOUR$', '$default_house_relation_level_friendly$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_hr_quarrel": {
+    "en": "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_quarrel_desc #E $default_house_relation_level_quarrel$#!#!",
+    "it_corrupted": "La [Concept('house_relation', 'relazione tra casate')|E] ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_quarrel_desc #E $default_house_relation_level_quarrel$#!#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_house_relation_level_quarrel$'] vs IT=['$MIV_P_YOUR$', '$default_house_relation_level_quarrel$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_hr_rivalry": {
+    "en": "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_rivalry_desc #E $default_house_relation_level_rivalry$#!#!",
+    "it_corrupted": "La [Concept('house_relation', 'relazione tra casate')|E] ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_rivalry_desc #E $default_house_relation_level_rivalry$#!#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_house_relation_level_rivalry$'] vs IT=['$MIV_P_YOUR$', '$default_house_relation_level_rivalry$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_influence_authoritative": {
+    "en": "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_4$#!",
+    "it_corrupted": "Il [Concept('influence_level', 'livello d’influenza')|E] ($MIV_P_YOUR$) è #E $influence_level_4$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$influence_level_4$'] vs IT=['$MIV_P_YOUR$', '$influence_level_4$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_influence_controlling": {
+    "en": "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_3$#!",
+    "it_corrupted": "Il [Concept('influence_level', 'livello d’influenza')|E] ($MIV_P_YOUR$) è #E $influence_level_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$influence_level_3$'] vs IT=['$MIV_P_YOUR$', '$influence_level_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_influence_imperious": {
+    "en": "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_5$#!",
+    "it_corrupted": "Il [Concept('influence_level', 'livello d’influenza')|E] ($MIV_P_YOUR$) è #E $influence_level_5$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$influence_level_5$'] vs IT=['$MIV_P_YOUR$', '$influence_level_5$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_influence_impotent": {
+    "en": "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_0$#!",
+    "it_corrupted": "Il [Concept('influence_level', 'livello d’influenza')|E] ($MIV_P_YOUR$) è #E $influence_level_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$influence_level_0$'] vs IT=['$MIV_P_YOUR$', '$influence_level_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_influence_influential": {
+    "en": "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_1$#!",
+    "it_corrupted": "Il [Concept('influence_level', 'livello d’influenza')|E] ($MIV_P_YOUR$) è #E $influence_level_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$influence_level_1$'] vs IT=['$MIV_P_YOUR$', '$influence_level_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_influence_persuasive": {
+    "en": "$MIV_P_YOUR_C$ [influence_level|E] is #E $influence_level_2$#!",
+    "it_corrupted": "Il [Concept('influence_level', 'livello d’influenza')|E] ($MIV_P_YOUR$) è #E $influence_level_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$influence_level_2$'] vs IT=['$MIV_P_YOUR$', '$influence_level_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_killed_best_friend": {
+    "en": "$MIV_P_YOU_C$ killed their [best_friend|E]",
+    "it_corrupted": "Il loro [Concept('best_friend', 'miglior amico')|E] è stato ucciso da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_killed_friend": {
+    "en": "$MIV_P_YOU_C$ killed their [friend|E]",
+    "it_corrupted": "Il loro [friend|E] è stato ucciso da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_killed_guardian": {
+    "en": "$MIV_P_YOU_C$ killed their [guardian|E]",
+    "it_corrupted": "Il loro [guardian|E] è stato ucciso da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_killed_lover": {
+    "en": "$MIV_P_YOU_C$ killed their [lover|E]",
+    "it_corrupted": "Il loro [lover|E] è stato ucciso da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_killed_nemesis": {
+    "en": "$MIV_P_YOU_C$ killed their [nemesis|E]",
+    "it_corrupted": "La loro [nemesis|E] è stata uccisa da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_killed_rival": {
+    "en": "$MIV_P_YOU_C$ killed their [rival|E]",
+    "it_corrupted": "Il loro [rival|E] è stato ucciso da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_killed_soulmate": {
+    "en": "$MIV_P_YOU_C$ killed their [soulmate|E]",
+    "it_corrupted": "La loro [Concept('soulmate', 'anima gemella')|E] è stata uccisa da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_killed_spouse": {
+    "en": "$MIV_P_YOU_C$ killed their [spouse|E]",
+    "it_corrupted": "Il loro [spouse|E] è stato ucciso da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_killed_ward": {
+    "en": "$MIV_P_YOU_C$ killed their [ward|E]",
+    "it_corrupted": "Il loro [ward|E] è stato ucciso da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_kinkiller": {
+    "en": "$MIV_P_YOU_C$ killed their [close_family|E]",
+    "it_corrupted": "I loro [Concept('close_family', 'parenti stretti')|E] sono stati uccisi da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_legit_aspiring": {
+    "en": "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_1_flavor$#!",
+    "it_corrupted": "Il [Concept('legitimacy_level', 'livello di legittimità')|E] ($MIV_P_YOUR$) è #E $default_legitimacy_level_1_flavor$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_legitimacy_level_1_flavor$'] vs IT=['$MIV_P_YOUR$', '$default_legitimacy_level_1_flavor$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_legit_cosmic": {
+    "en": "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $mandate_legitimacy_level_7_flavor$#!",
+    "it_corrupted": "Il [Concept('legitimacy_level', 'livello di legittimità')|E] ($MIV_P_YOUR$) è #E $mandate_legitimacy_level_7_flavor$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$mandate_legitimacy_level_7_flavor$'] vs IT=['$MIV_P_YOUR$', '$mandate_legitimacy_level_7_flavor$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_legit_destined": {
+    "en": "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_6_flavor$#!",
+    "it_corrupted": "Il [Concept('legitimacy_level', 'livello di legittimità')|E] ($MIV_P_YOUR$) è #E $default_legitimacy_level_6_flavor$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_legitimacy_level_6_flavor$'] vs IT=['$MIV_P_YOUR$', '$default_legitimacy_level_6_flavor$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_legit_eternal": {
+    "en": "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_8_flavor$#!",
+    "it_corrupted": "Il [Concept('legitimacy_level', 'livello di legittimità')|E] ($MIV_P_YOUR$) è #E $default_legitimacy_level_8_flavor$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_legitimacy_level_8_flavor$'] vs IT=['$MIV_P_YOUR$', '$default_legitimacy_level_8_flavor$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_legit_illegitimate": {
+    "en": "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_0_flavor$#!",
+    "it_corrupted": "Il [Concept('legitimacy_level', 'livello di legittimità')|E] ($MIV_P_YOUR$) è #E $default_legitimacy_level_0_flavor$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_legitimacy_level_0_flavor$'] vs IT=['$MIV_P_YOUR$', '$default_legitimacy_level_0_flavor$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_legit_ordained": {
+    "en": "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_5_flavor$#!",
+    "it_corrupted": "Il [Concept('legitimacy_level', 'livello di legittimità')|E] ($MIV_P_YOUR$) è #E $default_legitimacy_level_5_flavor$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_legitimacy_level_5_flavor$'] vs IT=['$MIV_P_YOUR$', '$default_legitimacy_level_5_flavor$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_legit_recognized": {
+    "en": "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_2_flavor$#!",
+    "it_corrupted": "Il [Concept('legitimacy_level', 'livello di legittimità')|E] ($MIV_P_YOUR$) è #E $default_legitimacy_level_2_flavor$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_legitimacy_level_2_flavor$'] vs IT=['$MIV_P_YOUR$', '$default_legitimacy_level_2_flavor$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_legit_rightful": {
+    "en": "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_3_flavor$#!",
+    "it_corrupted": "Il [Concept('legitimacy_level', 'livello di legittimità')|E] ($MIV_P_YOUR$) è #E $default_legitimacy_level_3_flavor$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_legitimacy_level_3_flavor$'] vs IT=['$MIV_P_YOUR$', '$default_legitimacy_level_3_flavor$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_legit_true": {
+    "en": "$MIV_P_YOUR_C$ [legitimacy_level|E] is #E $default_legitimacy_level_4_flavor$#!",
+    "it_corrupted": "Il [Concept('legitimacy_level', 'livello di legittimità')|E] ($MIV_P_YOUR$) è #E $default_legitimacy_level_4_flavor$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$default_legitimacy_level_4_flavor$'] vs IT=['$MIV_P_YOUR$', '$default_legitimacy_level_4_flavor$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_liege_capital_occupied": {
+    "en": "$MIV_P_YOUR_C$ [capital|E] is occupied",
+    "it_corrupted": "La [capital|E] ($MIV_P_YOUR$) è occupata",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_liege_doomed": {
+    "en": "$MIV_P_YOUR_C$ [spiritual_fulfillment|E] is #E $christian_fulfillment_level_0$#!",
+    "it_corrupted": "L’[Concept('spiritual_fulfillment', 'appagamento spirituale')|E] ($MIV_P_YOUR$) è #E $christian_fulfillment_level_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$christian_fulfillment_level_0$'] vs IT=['$MIV_P_YOUR$', '$christian_fulfillment_level_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_liege_empire": {
+    "en": "$MIV_P_YOUR_C$ [title_tier|E] is [empire|E]",
+    "it_corrupted": "Il [Concept('title_tier', 'livello')|E] ($MIV_P_YOUR$) è [empire|E]",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_liege_hegemony": {
+    "en": "$MIV_P_YOUR_C$ [title_tier|E] is [hegemony|E]",
+    "it_corrupted": "Il [Concept('title_tier', 'livello')|E] ($MIV_P_YOUR$) è [hegemony|E]",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_liege_kingdom": {
+    "en": "$MIV_P_YOUR_C$ [title_tier|E] is [kingdom|E]",
+    "it_corrupted": "Il [Concept('title_tier', 'livello')|E] ($MIV_P_YOUR$) è [kingdom|E]",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_liege_language_foreign": {
+    "en": "$MIV_P_YOU_DO_C$ not speak their [language|E]",
+    "it_corrupted": "La loro [language|E] è ignota a $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_DO_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_liege_language_known": {
+    "en": "$MIV_P_YOU_SPEAK_C$ their [language|E]",
+    "it_corrupted": "La loro [language|E] è parlata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_SPEAK_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_liege_nights_watch": {
+    "en": "$MIV_P_YOUR_C$ [government|E] is #E $nights_watch_government$#!",
+    "it_corrupted": "Il [government|E] ($MIV_P_YOUR$) è #E $nights_watch_government$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$nights_watch_government$'] vs IT=['$MIV_P_YOUR$', '$nights_watch_government$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_op_blinded": {
+    "en": "$MIV_P_YOU_C$ had them #E Blinded#!",
+    "it_corrupted": "Sono stati #E accecati#! per ordine di $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_op_bolstered_governance": {
+    "en": "$MIV_P_YOU_C$ bolstered their [governor_efficiency|E]",
+    "it_corrupted": "La loro [Concept('governor_efficiency', 'efficienza del governatore')|E] è stata rafforzata da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_op_forced_resignation": {
+    "en": "$MIV_P_YOU_C$ forced them to resign as [governor|E]",
+    "it_corrupted": "Sono stati costretti da $MIV_P_YOU$ a dimettersi da [governor|E]",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_op_revoked_title": {
+    "en": "$MIV_P_YOU_C$ revoked their [title|E]",
+    "it_corrupted": "Il loro [title|E] è stato revocato da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_op_supported_candidacy": {
+    "en": "$MIV_P_YOU_C$ supported their [appointment|E]",
+    "it_corrupted": "La loro [appointment|E] è stata sostenuta da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_op_usurped_title": {
+    "en": "$MIV_P_YOU_C$ usurped their [title|E]",
+    "it_corrupted": "Il loro [title|E] è stato usurpato da $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_C$'] vs IT=['$MIV_P_YOU$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_piety_demigod": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_7$#!",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) è #E $piety_level_7$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$piety_level_7$'] vs IT=['$MIV_P_YOUR$', '$piety_level_7$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_piety_devoted": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_3$#!",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) è #E $piety_level_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$piety_level_3$'] vs IT=['$MIV_P_YOUR$', '$piety_level_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_piety_divine": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_6$#!",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) è #E $piety_level_6$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$piety_level_6$'] vs IT=['$MIV_P_YOUR$', '$piety_level_6$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_piety_exalted": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_5$#!",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) è #E $piety_level_5$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$piety_level_5$'] vs IT=['$MIV_P_YOUR$', '$piety_level_5$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_piety_faithful": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_2$#!",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) è #E $piety_level_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$piety_level_2$'] vs IT=['$MIV_P_YOUR$', '$piety_level_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_piety_godlike": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_8$#!",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) è #E $piety_level_8$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$piety_level_8$'] vs IT=['$MIV_P_YOUR$', '$piety_level_8$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_piety_high": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_4$#!",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) è #E $piety_level_4$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$piety_level_4$'] vs IT=['$MIV_P_YOUR$', '$piety_level_4$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_piety_low": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_1$#!",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) è #E $piety_level_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$piety_level_1$'] vs IT=['$MIV_P_YOUR$', '$piety_level_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_piety_none": {
+    "en": "$MIV_P_YOUR_C$ [piety_level|E] is #E $piety_level_0$#!",
+    "it_corrupted": "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR$) è #E $piety_level_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$piety_level_0$'] vs IT=['$MIV_P_YOUR$', '$piety_level_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_prestige_distinguished": {
+    "en": "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_2$#!",
+    "it_corrupted": "Il [Concept('prestige_level', 'livello di fama')|E] ($MIV_P_YOUR$) è #E $prestige_level_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$prestige_level_2$'] vs IT=['$MIV_P_YOUR$', '$prestige_level_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_prestige_exalted": {
+    "en": "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_5$#!",
+    "it_corrupted": "Il [Concept('prestige_level', 'livello di fama')|E] ($MIV_P_YOUR$) è #E $prestige_level_5$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$prestige_level_5$'] vs IT=['$MIV_P_YOUR$', '$prestige_level_5$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_prestige_high": {
+    "en": "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_4$#!",
+    "it_corrupted": "Il [Concept('prestige_level', 'livello di fama')|E] ($MIV_P_YOUR$) è #E $prestige_level_4$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$prestige_level_4$'] vs IT=['$MIV_P_YOUR$', '$prestige_level_4$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_prestige_illustrious": {
+    "en": "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_3$#!",
+    "it_corrupted": "Il [Concept('prestige_level', 'livello di fama')|E] ($MIV_P_YOUR$) è #E $prestige_level_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$prestige_level_3$'] vs IT=['$MIV_P_YOUR$', '$prestige_level_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_prestige_low": {
+    "en": "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_1$#!",
+    "it_corrupted": "Il [Concept('prestige_level', 'livello di fama')|E] ($MIV_P_YOUR$) è #E $prestige_level_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$prestige_level_1$'] vs IT=['$MIV_P_YOUR$', '$prestige_level_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_prestige_none": {
+    "en": "$MIV_P_YOUR_C$ [prestige_level|E] is #E $prestige_level_0$#!",
+    "it_corrupted": "Il [Concept('prestige_level', 'livello di fama')|E] ($MIV_P_YOUR$) è #E $prestige_level_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$prestige_level_0$'] vs IT=['$MIV_P_YOUR$', '$prestige_level_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_allied_100": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 100#! (mitigated by [alliance|E])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 100#! (attenuata dall’[alliance|E])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_allied_150": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 150#! (mitigated by [alliance|E])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 150#! (attenuata dall’[alliance|E])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_allied_200": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 200#! (mitigated by [alliance|E])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 200#! (attenuata dall’[alliance|E])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_allied_250": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 250#! (mitigated by [alliance|E])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 250#! (attenuata dall’[alliance|E])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_allied_300": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 300#! (mitigated by [alliance|E])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 300#! (attenuata dall’[alliance|E])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_allied_350": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 350#! (mitigated by [alliance|E])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 350#! (attenuata dall’[alliance|E])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_allied_400": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 400#! (mitigated by [alliance|E])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 400#! (attenuata dall’[alliance|E])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_allied_450": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 450#! (mitigated by [alliance|E])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 450#! (attenuata dall’[alliance|E])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_allied_50": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 50#! (mitigated by [alliance|E])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 50#! (attenuata dall’[alliance|E])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_allied_500": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 500#! (mitigated by [alliance|E])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 500#! (attenuata dall’[alliance|E])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_dragon_100": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 100#! (mitigated by #E Dragon#!)",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 100#! (attenuata da #E Drago#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_dragon_150": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 150#! (mitigated by #E Dragon#!)",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 150#! (attenuata da #E Drago#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_dragon_200": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 200#! (mitigated by #E Dragon#!)",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 200#! (attenuata da #E Drago#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_dragon_250": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 250#! (mitigated by #E Dragon#!)",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 250#! (attenuata da #E Drago#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_dragon_300": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 300#! (mitigated by #E Dragon#!)",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 300#! (attenuata da #E Drago#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_dragon_350": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 350#! (mitigated by #E Dragon#!)",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 350#! (attenuata da #E Drago#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_dragon_400": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 400#! (mitigated by #E Dragon#!)",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 400#! (attenuata da #E Drago#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_dragon_450": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 450#! (mitigated by #E Dragon#!)",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 450#! (attenuata da #E Drago#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_dragon_50": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 50#! (mitigated by #E Dragon#!)",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 50#! (attenuata da #E Drago#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_dragon_500": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 500#! (mitigated by #E Dragon#!)",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 500#! (attenuata da #E Drago#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_liked_100": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 100#! (mitigated by [opinion|e])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 100#! (attenuata dall’[opinion|e])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_liked_150": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 150#! (mitigated by [opinion|e])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 150#! (attenuata dall’[opinion|e])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_liked_200": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 200#! (mitigated by [opinion|e])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 200#! (attenuata dall’[opinion|e])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_liked_250": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 250#! (mitigated by [opinion|e])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 250#! (attenuata dall’[opinion|e])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_liked_300": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 300#! (mitigated by [opinion|e])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 300#! (attenuata dall’[opinion|e])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_liked_350": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 350#! (mitigated by [opinion|e])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 350#! (attenuata dall’[opinion|e])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_liked_400": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 400#! (mitigated by [opinion|e])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 400#! (attenuata dall’[opinion|e])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_liked_450": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 450#! (mitigated by [opinion|e])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 450#! (attenuata dall’[opinion|e])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_liked_50": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 50#! (mitigated by [opinion|e])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 50#! (attenuata dall’[opinion|e])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_liked_500": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 500#! (mitigated by [opinion|e])",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 500#! (attenuata dall’[opinion|e])",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_size_100": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 100#!",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 100#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_size_150": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 150#!",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 150#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_size_200": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 200#!",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 200#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_size_250": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 250#!",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 250#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_size_300": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 300#!",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 300#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_size_350": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 350#!",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 350#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_size_400": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 400#!",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 400#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_size_450": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 450#!",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 450#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_size_50": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 50#!",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 50#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_realm_size_500": {
+    "en": "$MIV_P_YOUR_C$ [realm_size|E] is over #E 500#!",
+    "it_corrupted": "La [Concept('realm_size', 'grandezza del regno')|E] ($MIV_P_YOUR$) supera #E 500#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_recent_civilwar": {
+    "en": "$MIV_P_YOUR_C$ [realm|E] recently had a [civil_war|E]",
+    "it_corrupted": "Il [realm|E] ($MIV_P_YOUR$) ha avuto di recente una [Concept('civil_war', 'guerra civile')|E]",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_best_friend": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [best_friend|E]",
+    "it_corrupted": "Sono [Concept('best_friend', 'miglior amico')|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_bloodbro": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [blood_brother|E]",
+    "it_corrupted": "Sono [Concept('blood_brother', 'fratello di sangue')|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_bully": {
+    "en": "$MIV_P_YOUR_C$ [close_family|E] is their [victim|E]",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$) sono loro [victim|E]",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_friend": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [friend|E]",
+    "it_corrupted": "Sono [friend|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_guardian": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [guardian|E]",
+    "it_corrupted": "Sono [guardian|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_lover": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [lover|E]",
+    "it_corrupted": "Sono [lover|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_mentor": {
+    "en": "$MIV_P_YOUR_C$ [close_family|E] is their [student|E]",
+    "it_corrupted": "I [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$) sono loro [student|E]",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$'] vs IT=['$MIV_P_YOUR$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_nemesis": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [nemesis|E]",
+    "it_corrupted": "Sono [nemesis|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_rival": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [rival|E]",
+    "it_corrupted": "Sono [rival|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_soulmate": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [soulmate|E]",
+    "it_corrupted": "Sono [Concept('soulmate', 'anima gemella')|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_student": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [student|E]",
+    "it_corrupted": "Sono [student|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_victim": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [victim|E]",
+    "it_corrupted": "Sono [victim|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_fam_ward": {
+    "en": "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [ward|E]",
+    "it_corrupted": "Sono [ward|E] dei [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_heir_best_friend": {
+    "en": "They are $MIV_P_YOUR$ [heir|E]#E 's#! [best_friend|E]",
+    "it_corrupted": "Sono [Concept('best_friend', 'miglior amico')|E] dell’[heir|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_heir_friend": {
+    "en": "They are $MIV_P_YOUR$ [heir|E]#E 's#! [friend|E]",
+    "it_corrupted": "Sono [friend|E] dell’[heir|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_heir_lover": {
+    "en": "They are $MIV_P_YOUR$ [heir|E]#E 's#! [lover|E]",
+    "it_corrupted": "Sono [lover|E] dell’[heir|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_heir_nemesis": {
+    "en": "They are $MIV_P_YOUR$ [heir|E]#E 's#! [nemesis|E]",
+    "it_corrupted": "Sono [nemesis|E] dell’[heir|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_heir_rival": {
+    "en": "They are $MIV_P_YOUR$ [heir|E]#E 's#! [rival|E]",
+    "it_corrupted": "Sono [rival|E] dell’[heir|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_heir_soulmate": {
+    "en": "They are $MIV_P_YOUR$ [heir|E]#E 's#! [soulmate|E]",
+    "it_corrupted": "Sono [Concept('soulmate', 'anima gemella')|E] dell’[heir|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_spouse_best_friend": {
+    "en": "They are $MIV_P_YOUR$ [spouse|E]#E 's#! [best_friend|E]",
+    "it_corrupted": "Sono [Concept('best_friend', 'miglior amico')|E] del [spouse|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_spouse_friend": {
+    "en": "They are $MIV_P_YOUR$ [spouse|E]#E 's#! [friend|E]",
+    "it_corrupted": "Sono [friend|E] del [spouse|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_spouse_nemesis": {
+    "en": "They are $MIV_P_YOUR$ [spouse|E]#E 's#! [nemesis|E]",
+    "it_corrupted": "Sono [nemesis|E] del [spouse|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_spouse_rival": {
+    "en": "They are $MIV_P_YOUR$ [spouse|E]#E 's#! [rival|E]",
+    "it_corrupted": "Sono [rival|E] del [spouse|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_best_friend": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [best_friend|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [Concept('best_friend', 'miglior amico')|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_bloodbro": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [blood_brother|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [Concept('blood_brother', 'fratello di sangue')|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_friend": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [friend|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [friend|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_guardian": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [guardian|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [guardian|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_lover": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [lover|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [lover|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_nemesis": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [nemesis|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [nemesis|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_rival": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [rival|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [rival|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_soulmate": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [soulmate|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [Concept('soulmate', 'anima gemella')|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_student": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [student|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [student|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_victim": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [victim|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [victim|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vfam_ward": {
+    "en": "$MIV_P_YOU_ARE_C$ their [close_family|E]#E 's#! [ward|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [ward|E] dei loro [Concept('close_family', 'parenti stretti')|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vheir_best_friend": {
+    "en": "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [best_friend|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [Concept('best_friend', 'miglior amico')|E] del loro [heir|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vheir_friend": {
+    "en": "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [friend|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [friend|E] del loro [heir|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vheir_lover": {
+    "en": "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [lover|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [lover|E] del loro [heir|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vheir_nemesis": {
+    "en": "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [nemesis|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [nemesis|E] del loro [heir|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vheir_rival": {
+    "en": "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [rival|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [rival|E] del loro [heir|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vheir_soulmate": {
+    "en": "$MIV_P_YOU_ARE_C$ their [heir|E]#E 's#! [soulmate|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [Concept('soulmate', 'anima gemella')|E] del loro [heir|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vspouse_best_friend": {
+    "en": "$MIV_P_YOU_ARE_C$ their [spouse|E]#E 's#! [best_friend|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [Concept('best_friend', 'miglior amico')|E] del loro [spouse|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vspouse_friend": {
+    "en": "$MIV_P_YOU_ARE_C$ their [spouse|E]#E 's#! [friend|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [friend|E] del loro [spouse|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vspouse_lover": {
+    "en": "$MIV_P_YOU_ARE_C$ their [spouse|E]#E 's#! [lover|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [lover|E] del loro [spouse|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vspouse_nemesis": {
+    "en": "$MIV_P_YOU_ARE_C$ their [spouse|E]#E 's#! [nemesis|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [nemesis|E] del loro [spouse|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_rel_vspouse_rival": {
+    "en": "$MIV_P_YOU_ARE_C$ their [spouse|E]#E 's#! [rival|E]",
+    "it_corrupted": "$MIV_P_YOU_ARE_C$ [rival|E] del loro [spouse|E]",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_base": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_0$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_0$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_0$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_0$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_fabled": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_9$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_9$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_9$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_9$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_famous": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_7$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_7$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_7$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_7$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_glorious": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_8$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_8$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_8$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_8$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_insignificant": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_2$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_2$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_2$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_2$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_legendary": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_10$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_10$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_10$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_10$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_noteworthy": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_3$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_3$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_3$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_3$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_obscure": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_1$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_1$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_1$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_1$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_reputable": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_4$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_4$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_4$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_4$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_significant": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_6$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_6$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_6$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_6$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_splendor_wellknown": {
+    "en": "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] is #E $game_concept_dynasty_prestige_level_5$#!",
+    "it_corrupted": "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR$) è #E $game_concept_dynasty_prestige_level_5$#!",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOUR_C$', '$game_concept_dynasty_prestige_level_5$'] vs IT=['$MIV_P_YOUR$', '$game_concept_dynasty_prestige_level_5$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_stance_belligerent_defensive": {
+    "en": "They are #TOOLTIP:belligerent_desc #E $belligerent$#!#! and $MIV_P_YOU_ARE$ defending",
+    "it_corrupted": "Sono #TOOLTIP:belligerent_desc #E $belligerent$#!#! e in difesa da parte di $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE$', '$belligerent$'] vs IT=['$MIV_P_YOU$', '$belligerent$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_stance_belligerent_offensive": {
+    "en": "They are #TOOLTIP:belligerent_desc #E $belligerent$#!#! and $MIV_P_YOU_ARE$ attacking",
+    "it_corrupted": "Sono #TOOLTIP:belligerent_desc #E $belligerent$#!#! e all’attacco da parte di $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE$', '$belligerent$'] vs IT=['$MIV_P_YOU$', '$belligerent$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_stance_courtly_civil": {
+    "en": "They are #TOOLTIP:courtly_desc #E $courtly$#!#! and $MIV_P_YOU_ARE$ in a [civil_war|E]",
+    "it_corrupted": "Sono #TOOLTIP:courtly_desc #E $courtly$#!#! e in una [Concept('civil_war', 'guerra civile')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE$', '$courtly$'] vs IT=['$MIV_P_YOUR$', '$courtly$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_stance_courtly_external": {
+    "en": "They are #TOOLTIP:courtly_desc #E $courtly$#!#! and $MIV_P_YOU_ARE$ in a foreign [war|E]",
+    "it_corrupted": "Sono #TOOLTIP:courtly_desc #E $courtly$#!#! e in una [war|E] esterna ($MIV_P_YOUR$)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE$', '$courtly$'] vs IT=['$MIV_P_YOUR$', '$courtly$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_stance_glory_civil": {
+    "en": "They are a #TOOLTIP:glory_hound_desc #E $glory_hound$#!#! and $MIV_P_YOU_ARE$ in a [civil_war|E]",
+    "it_corrupted": "Sono #TOOLTIP:glory_hound_desc #E $glory_hound$#!#! e in una [Concept('civil_war', 'guerra civile')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE$', '$glory_hound$'] vs IT=['$MIV_P_YOUR$', '$glory_hound$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_stance_glory_external": {
+    "en": "They are a #TOOLTIP:glory_hound_desc #E $glory_hound$#!#! and $MIV_P_YOU_ARE$ in a foreign [war|E]",
+    "it_corrupted": "Sono #TOOLTIP:glory_hound_desc #E $glory_hound$#!#! e in una [war|E] esterna ($MIV_P_YOUR$)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE$', '$glory_hound$'] vs IT=['$MIV_P_YOUR$', '$glory_hound$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_stance_minority_civil": {
+    "en": "They are a #TOOLTIP:minority_desc #E $minority$#!#! and $MIV_P_YOU_ARE$ in a [civil_war|E]",
+    "it_corrupted": "Sono #TOOLTIP:minority_desc #E $minority$#!#! e in una [Concept('civil_war', 'guerra civile')|E] ($MIV_P_YOUR$)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE$', '$minority$'] vs IT=['$MIV_P_YOUR$', '$minority$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_stance_parochial_defensive": {
+    "en": "They are #TOOLTIP:parochial_desc #E $parochial$#!#! and $MIV_P_YOU_ARE$ defending",
+    "it_corrupted": "Sono #TOOLTIP:parochial_desc #E $parochial$#!#! e in difesa da parte di $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE$', '$parochial$'] vs IT=['$MIV_P_YOU$', '$parochial$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_stance_parochial_offensive": {
+    "en": "They are #TOOLTIP:parochial_desc #E $parochial$#!#! and $MIV_P_YOU_ARE$ attacking",
+    "it_corrupted": "Sono #TOOLTIP:parochial_desc #E $parochial$#!#! e all’attacco da parte di $MIV_P_YOU$",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE$', '$parochial$'] vs IT=['$MIV_P_YOU$', '$parochial$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_bannermen_desc_tradition_pacifism_attacking": {
+    "en": "$MIV_P_YOU_ARE_C$ attacking (#E $tradition_pacifism_name$#!)",
+    "it_corrupted": "Attacco da parte di $MIV_P_YOU$ (#E $tradition_pacifism_name$#!)",
+    "errors": [
+      "Variabili $ disallineate: EN=['$MIV_P_YOU_ARE_C$', '$tradition_pacifism_name$'] vs IT=['$MIV_P_YOU$', '$tradition_pacifism_name$']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "interactive_vassal_not_eligible_tooltip": {
+    "en": "#X Your title tier is too far below your [liege|E]#E 's#!!#!",
+    "it_corrupted": "#X Il livello del tuo titolo è troppo inferiore rispetto a quello del tuo [liege|E]!#!",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'X'] IT=['X']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_accolade_artifact_stolen_lost_tt": {
+    "en": "[miv_accolade_artifact_slain_knight.GetShortUIName|U] was slain by [miv_accolade_artifact_slayer.GetShortUIName], and [miv_accolade_artifact_stolen.GetName] was taken by [miv_accolade_artifact_taker.GetShortUIName].",
+    "it_corrupted": "[miv_accolade_artifact_slain_knight.Custom('ITA_il_Char_U_Pi')|U][miv_accolade_artifact_slain_knight.GetShortUIName] è stato ucciso da [miv_accolade_artifact_slayer.Custom('ITA_te_ShortUIName')], e [miv_accolade_artifact_stolen.GetName] è stato preso da [miv_accolade_artifact_taker.Custom('ITA_te_ShortUIName')].",
+    "errors": [
+      "Doppia preposizione o articolo 'da' davanti a [miv_accolade_artifact_slayer.Custom('ITA_te_ShortUIName')] ('ITA_te_ShortUIName' include già articolo/preposizione)",
+      "Doppia preposizione o articolo 'da' davanti a [miv_accolade_artifact_taker.Custom('ITA_te_ShortUIName')] ('ITA_te_ShortUIName' include già articolo/preposizione)"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_answer_many_desc": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] have #aptitude_good answered#! their [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] hanno #aptitude_good risposto#! alla chiamata alle armi del proprio [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_good'] IT=['aptitude_good']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_answer_many_desc_other": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] have #aptitude_good answered#! their [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] hanno #aptitude_good risposto#! alla chiamata alle armi del proprio [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_good'] IT=['aptitude_good']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_answer_many_desc_self": {
+    "en": "You and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] have #aptitude_good answered#! your [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "Tu e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] avete #aptitude_good risposto#! alla chiamata alle armi del vostro [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_good'] IT=['aptitude_good']"
+    ],
+    "warnings": [
+      "Possibile mescolanza allocutiva 'tu' e 'voi' nella stessa stringa"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_answer_one_desc": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] has #aptitude_good answered#! [VASSAL.GetHerHis] [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] ha #aptitude_good risposto#! alla chiamata alle armi del proprio [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_good'] IT=['aptitude_good']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_answer_one_desc_other": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] has #aptitude_good answered#! [VASSAL.GetHerHis] [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] ha #aptitude_good risposto#! alla chiamata alle armi del proprio [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_good'] IT=['aptitude_good']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_answer_one_desc_self": {
+    "en": "You have #aptitude_good answered#! your [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "Hai #aptitude_good risposto#! alla chiamata alle armi del tuo [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_good'] IT=['aptitude_good']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_leave_many_desc": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] have been persuaded by [miv_toast_persuader.GetShortUINameNoTooltip] to #aptitude_average leave the war#! and have withdrawn their [soldiers|E].",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] sono stati persuasi da [miv_toast_persuader.Custom('ITA_te_ShortUINameNoTooltip')] ad #aptitude_average abbandonare la guerra#! e hanno ritirato i propri [soldiers|E].",
+    "errors": [
+      "Doppia preposizione o articolo 'da' davanti a [miv_toast_persuader.Custom('ITA_te_ShortUINameNoTooltip')] ('ITA_te_ShortUINameNoTooltip' include già articolo/preposizione)"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_leave_many_desc_other": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] have been persuaded by [miv_toast_persuader.GetShortUINameNoTooltip] to #aptitude_average leave the war#! and have withdrawn their [soldiers|E].",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] sono stati persuasi da [miv_toast_persuader.Custom('ITA_te_ShortUINameNoTooltip')] ad #aptitude_average abbandonare la guerra#! e hanno ritirato i propri [soldiers|E].",
+    "errors": [
+      "Doppia preposizione o articolo 'da' davanti a [miv_toast_persuader.Custom('ITA_te_ShortUINameNoTooltip')] ('ITA_te_ShortUINameNoTooltip' include già articolo/preposizione)"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_leave_one_desc": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] has been persuaded by [miv_toast_persuader.GetShortUINameNoTooltip] to #aptitude_average leave the war#! and has withdrawn [VASSAL.GetHerHis] [soldiers|E].",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] è stato persuaso da [miv_toast_persuader.Custom('ITA_te_ShortUINameNoTooltip')] ad #aptitude_average abbandonare la guerra#! e ha ritirato i propri [soldiers|E].",
+    "errors": [
+      "Doppia preposizione o articolo 'da' davanti a [miv_toast_persuader.Custom('ITA_te_ShortUINameNoTooltip')] ('ITA_te_ShortUINameNoTooltip' include già articolo/preposizione)"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_leave_one_desc_other": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] has been persuaded by [miv_toast_persuader.GetShortUINameNoTooltip] to #aptitude_average leave the war#! and has withdrawn [VASSAL.GetHerHis] [soldiers|E].",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] è stato persuaso da [miv_toast_persuader.Custom('ITA_te_ShortUINameNoTooltip')] ad #aptitude_average abbandonare la guerra#! e ha ritirato i propri [soldiers|E].",
+    "errors": [
+      "Doppia preposizione o articolo 'da' davanti a [miv_toast_persuader.Custom('ITA_te_ShortUINameNoTooltip')] ('ITA_te_ShortUINameNoTooltip' include già articolo/preposizione)"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_refuse_many_desc": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] have #aptitude_terrible refused#! their [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] hanno #aptitude_terrible rifiutato#! la chiamata alle armi del proprio [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_terrible'] IT=['aptitude_terrible']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_refuse_many_desc_other": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] have #aptitude_terrible refused#! their [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] hanno #aptitude_terrible rifiutato#! la chiamata alle armi del proprio [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_terrible'] IT=['aptitude_terrible']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_refuse_many_desc_self": {
+    "en": "You and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] have #aptitude_terrible refused#! your [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "Tu e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] avete #aptitude_terrible rifiutato#! la chiamata alle armi del vostro [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_terrible'] IT=['aptitude_terrible']"
+    ],
+    "warnings": [
+      "Possibile mescolanza allocutiva 'tu' e 'voi' nella stessa stringa"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_refuse_one_desc": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] has #aptitude_terrible refused#! [VASSAL.GetHerHis] [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] ha #aptitude_terrible rifiutato#! la chiamata alle armi del proprio [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_terrible'] IT=['aptitude_terrible']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_refuse_one_desc_other": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] has #aptitude_terrible refused#! [VASSAL.GetHerHis] [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] ha #aptitude_terrible rifiutato#! la chiamata alle armi del proprio [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_terrible'] IT=['aptitude_terrible']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_refuse_one_desc_self": {
+    "en": "You have #aptitude_terrible refused#! your [liege|E]#E 's#! call to arms.",
+    "it_corrupted": "Hai #aptitude_terrible rifiutato#! la chiamata alle armi del tuo [liege|E].",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_terrible'] IT=['aptitude_terrible']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_unfit_many_desc": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] are #aptitude_average unable#! to answer their [liege|E]#E 's#! call to arms due to their current circumstances.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] sono #aptitude_average impossibilitati#! a rispondere alla chiamata alle armi del proprio [liege|E] a causa delle loro attuali condizioni.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_average'] IT=['aptitude_average']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_unfit_many_desc_other": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] are #aptitude_average unable#! to answer their [liege|E]#E 's#! call to arms due to their current circumstances.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] sono #aptitude_average impossibilitati#! a rispondere alla chiamata alle armi del proprio [liege|E] a causa delle loro attuali condizioni.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_average'] IT=['aptitude_average']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_unfit_many_desc_self": {
+    "en": "You and [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] are #aptitude_average unable#! to answer your [liege|E]#E 's#! call to arms due to your current circumstances.",
+    "it_corrupted": "Tu e [TopScope.GetValue('miv_toast_fellows')|0] [SelectLocalization( GreaterThan_CFixedPoint( TopScope.GetValue('miv_toast_fellows'), '(CFixedPoint)1' ), 'miv_fellows_vassals', 'miv_fellows_vassal' )] siete #aptitude_average impossibilitati#! a rispondere alla chiamata alle armi del vostro [liege|E] a causa delle vostre attuali condizioni.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_average'] IT=['aptitude_average']"
+    ],
+    "warnings": [
+      "Possibile mescolanza allocutiva 'tu' e 'voi' nella stessa stringa"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_unfit_one_desc": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] is #aptitude_average unable#! to answer [VASSAL.GetHerHis] [liege|E]#E 's#! call to arms due to [VASSAL.GetHerHis] current circumstances.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] è #aptitude_average impossibilitato#! a rispondere alla chiamata alle armi del proprio [liege|E] a causa delle sue attuali condizioni.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_average'] IT=['aptitude_average']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_unfit_one_desc_other": {
+    "en": "[VASSAL.GetShortUINameNoTooltip] is #aptitude_average unable#! to answer [VASSAL.GetHerHis] [liege|E]#E 's#! call to arms due to [VASSAL.GetHerHis] current circumstances.",
+    "it_corrupted": "[VASSAL.Custom('ITA_il_Char_U_Pi')|U][VASSAL.GetShortUINameNoTooltip] è #aptitude_average impossibilitato#! a rispondere alla chiamata alle armi del proprio [liege|E] a causa delle sue attuali condizioni.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_average'] IT=['aptitude_average']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "miv_toast_unfit_one_desc_self": {
+    "en": "You are #aptitude_average unable#! to answer your [liege|E]#E 's#! call to arms due to your current circumstances.",
+    "it_corrupted": "Sei #aptitude_average impossibilitato#! a rispondere alla chiamata alle armi del tuo [liege|E] a causa delle tue attuali condizioni.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E', 'aptitude_average'] IT=['aptitude_average']"
+    ],
+    "warnings": [],
+    "file": "Batch 1 e 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_base_prowess_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Base Prowess",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Prodezza base",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_battle_duration_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Battle Duration",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Durata delle battaglie",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_border_dispute_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Border Disputes",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Dispute di confine",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_cadet_branches_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Cadet Branches",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Rami cadetti",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_cb_cost_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Casus Belli Cost",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Costo del Casus belli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_conqueror_limit_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Conqueror Limit",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Limite di conquistatori",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_counter_efficiency_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Counter Efficiency",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Efficacia di contrasto",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_counter_resistance_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Counter Resistance",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Resistenza al contrasto",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_debug_mode_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Debug Mode",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Modalità debug",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_defender_behavior_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: War Defender AI",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: IA del difensore in guerra",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_diplomatic_range_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Diplomatic Range",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Portata diplomatica",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_faction_breakdown_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Faction UI",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Interfaccia delle fazioni",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_faction_threshold_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Faction Threshold",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Soglia delle fazioni",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_general_opinion_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: General Opinion",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Opinione generale",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_health_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Health",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Salute",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_house_relation_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: House Relations",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Relazioni tra casate",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_influence_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Influence Gain",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guadagno di influenza",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_invite_faction_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Power Blocs",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Blocchi di potere",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_legitimacy_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Legitimacy Gain",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guadagno di legittimità",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_loyalist_frequency_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Loyalist Frequency",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Frequenza dei lealisti",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_loyalist_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Loyalist Faction",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Fazione lealista",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_loyalty_tooltips_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Loyalty Tooltips",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Suggerimenti sulla lealtà",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_maa_descriptions_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: MAA Descriptions",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Descrizioni degli uomini d’arme",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_max_accolades_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Max Accolades",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Onorificenze massime",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_max_provisions_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Max Provisions",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Provviste massime",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_no_levies_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: No Levies",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Nessuna leva",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_oathbreakers_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Vassal Betrayal",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Tradimento dei vassalli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_peasant_strength_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Peasant Uprisings",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Rivolte contadine",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_performance_mode_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Performance Mode",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Modalità prestazioni",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_personal_tenets_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Personal Tenets",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Principi personali",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_piety_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Piety Gain",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guadagno di pietà",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_player_conquerors_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Conquerors",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Conquistatori giocatori",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_prestige_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Prestige Gain",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guadagno di prestigio",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_provisions_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Provision Gain",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guadagno di provviste",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_raid_speed_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Raid Speed",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Velocità delle razzie",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_realm_size_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Realm Size",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Dimensione del reame",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_renown_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Renown Gain",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guadagno di fama",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_rite_cost_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Rite Cost",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Costo del rito",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_starting_conquerors_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Starting Conquerors",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Conquistatori iniziali",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_title_creation_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Title Creation",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Creazione dei titoli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_travel_danger_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Travel Danger",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Pericolo di viaggio",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_travel_speed_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Travel Speed",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Velocità di viaggio",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_tributary_tax_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Tributary Tax",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Tasse dei tributari",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_vassal_limit_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Vassal Limit",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Limite di vassalli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_miv_vassal_map_gfx_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Vassal Map GFX",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Grafica mappa dei vassalli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_naval_speed_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Naval Speed",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Velocità navale",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_build_cost_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Build Cost",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Costo di costruzione del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_domain_tax_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Domain Tax",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Tasse del dominio del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_dread_gain_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Dread Gain",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guadagno di terrore del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_knight_effectiveness_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Knight Effectiveness",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Efficacia dei cavalieri del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_lifestyle_xp_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Lifestyle XP Gain",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guadagno esperienza stile di vita del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_maa_cost_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player MAA Cost",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Costo uomini d’arme del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_maa_maintenance_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player MAA Maintenance",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Mantenimento uomini d’arme del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_merc_cost_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Mercenary Cost",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Costo dei mercenari del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_realm_stability_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Realm Stability",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Stabilità del reame del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_resource_gain_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Resource Gain",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guadagno di risorse del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_player_stress_gain_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Stress Gain",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guadagno di stress del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_politics_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Realm Politics",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Politica del reame",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_reduced_lifespan_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Life Expectancy",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Aspettativa di vita",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_request_vassal_support_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Vassal Support",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Supporto dei vassalli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_scourge_of_the_gods_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Scourge of the Gods",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Flagello degli dèi",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_self_command_advantage_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Ruler Advantage",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Vantaggio del governante",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_shattered_conquest_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Shattered Conquest",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Conquista frammentata",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_shattered_world_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Shattered World",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Mondo frammentato",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_siege_effectiveness_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Siege Effectiveness",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Efficacia d’assedio",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_slower_levies_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Levy Replenishment",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Rifornimento delle leve",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_supply_duration_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Supply Capacity",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Capacità di rifornimento",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_supply_limit_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Supply Limit",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Limite di rifornimento",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_tax_contribution_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Tax Contribution",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Contributo fiscale",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_traitor_vassals_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Treacherous Vassals",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Vassalli traditori",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_tribal_world_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Tribal World",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Mondo tribale",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_undeveloped_world_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Undeveloped World",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Mondo sottosviluppato",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_vassal_difficulty_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Vassal Difficulty",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Difficoltà dei vassalli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_vassal_distance_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Vassal Distance",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Distanza dei vassalli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_vassal_eligibility_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Vassal Eligibility",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Idoneità dei vassalli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_vassal_expansion_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Vassal Expansion",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Espansione dei vassalli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_vassal_opinion_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Player Vassal Opinion",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Opinione dei vassalli del giocatore",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_vassal_wars_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Vassal Wars",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Guerre dei vassalli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_vassals_defend_titles_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Title Holders",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Detentori di titoli",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_vassals_join_claims_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Claimants",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Pretendenti",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_war_exhaustion_miv_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: War Exhaustion",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Esaurimento bellico",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "rule_years_of_fertility_game_rules": {
+    "en": "#clickable #Bold More Interactive Vassals#!#!: Years of Fertility",
+    "it_corrupted": "#clickable #Bold More Interactive Vassals#!#!: Anni di fertilità",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch 5.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_100_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 95%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce del 95%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_10_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 10%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce del 10%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_110_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 99%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce del 99%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_20_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 20%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce del 20%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_30_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 30%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce del 30%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_40_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 40%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce del 40%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_50_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 50%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce del 50%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_60_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 60%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce del 60%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_70_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 70%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce del 70%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_80_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 80%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce dell’80%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_90_desc": {
+    "en": "The size of all [garrison|E]#E s#! is reduced by 90%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] si riduce del 90%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_10_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 10%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 10%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_110_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 100%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 100%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_150_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 150%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 150%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_200_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 200%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 200%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_20_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 20%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 20%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_30_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 30%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 30%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_40_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 40%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 40%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_50_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 50%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 50%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_60_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 60%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 60%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_70_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 70%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 70%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_80_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 80%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta dell’80%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  },
+  "setting_less_garrisons_plus_90_desc": {
+    "en": "The size of all [garrison|E]#E s#! is increased by 90%.",
+    "it_corrupted": "La dimensione di tutte le [Concept('garrison', 'guarnigioni')|E] aumenta del 90%.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['E'] IT=[]"
+    ],
+    "warnings": [],
+    "file": "Batch 4.yml",
+    "attempts": 0,
+    "ts": "2026-11-25T21:45:58"
+  }
+}

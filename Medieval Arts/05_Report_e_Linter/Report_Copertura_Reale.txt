@@ -1,0 +1,72 @@
+================================================================================
+REPORT COPERTURA REALE & AUDIT QUALITÀ CK3 — Versione 4.0.1 (Progetto Mod: Medieval Arts)
+Data generazione: 2026-11-26 12:23:47
+Cartella Gioco Oracolo: D:\SteamLibrary\steamapps\common\Crusader Kings III\game\localization
+================================================================================
+
+--- STATISTICHE GLOBALI & COPERTURA REALE ---
+Chiavi totali EN analizzate:            778
+Copertura Reale Effettiva:              778 / 778 (100.00%)
+Totale Sospetti Non Tradotti / Residui: 0 (0.00%)
+
+--- CONTEGGI PER CATEGORIA ---
+  - TWR / Master (Traduzione valida):          423 (54.37%)
+  - MEM (Memoria verificata e tradotta):       326 (41.90%)
+  - ORACLE_INVARIANT (Invarianti ES+FR+DE):    0 (0.00%)
+  - ALTRI_INVARIANTI (Onomastica, Latini, ID): 29 (3.73%)
+  - TWR_EN_RESIDUO (Residui inglesi TWR==EN):  0 (0.00%)
+  - HYBRID (Frasi ibride con residui inglesi): 0 (0.00%)
+  - MEM_EN_RESIDUO (Residui inglesi in MEM):   0 (0.00%)
+  - TWR_INVALID (Errori di sintassi TWR/MEM):  0 (0.00%)
+  - MEM_STALE (EN cambiato -> OBSOLETA):       0 (0.00%)
+  - EN_FALLBACK (Senza alcuna traduzione):     0 (0.00%)
+
+--- CLASSIFICAZIONE PENDENTI PER ARGON (ALLINEATA A [1]) ---
+  - DA_RIFINIRE_TI1 previsti (bozza disponibile):     0
+  - DA_TRADURRE previsti (da tradurre da zero):        0
+  - TWR_INVALIDO previsti (sintassi da riparare):      0
+  - OBSOLETA previsti (EN cambiato rispetto a MEM):    0
+  - Voci con macro legacy ITA_ nella bozza:           0
+  - Numero previsto di batch da 500 per Argon:        0
+
+--- QUALITÀ STRINGHE VALIDE & SILENT PATCH DRIFT ---
+  - Totale anomalie qualità/drift rilevate:   0 (-> Audit_Qualita_Traduzione.tsv)
+  - CRITICA=0 | ALTA=0 | MEDIA=0 | BASSA=0
+  - Silent Patch Drift (numeri/segni/righe):  0
+
+--- LIVELLI DI CONFIDENZA DEI SOSPETTI ---
+  - ALTA (ES_DIFF + C concordi o Phrase Chunk): 0
+  - MEDIA (Un solo segnale: solo ES_DIFF o C):  0
+  - BASSA (Solo euristica di supporto):         0
+
+--- TOP 50 FILE CON SOSPETTI NON TRADOTTI ---
+File                                          | Totale   | Sospetti | % Sosp  | Da Rifinire | Da Tradurre
+--------------------------------------------------------------------------------------------------
+
+--- RIFERIMENTI GLOSSARIO (Valori attuali EN / TWR / TI1 / ES) ---
+# Valori estratti per allineamento terminologico nella successiva fase di traduzione Argon:
+
+[Concetto: holy_site]
+  (Nessuna chiave trovata in EN)
+
+[Tratto: scholar / trait_scholar]
+  (Nessuna chiave trovata in EN)
+
+[Schema: sway]
+  (Nessuna chiave trovata in EN)
+
+[Concetto: ecumenical_council]
+  (Nessuna chiave trovata in EN)
+
+[Concetti: personal_tenet / personal_tenets / personal beliefs]
+  (Nessuna chiave trovata in EN)
+
+[Spiritual Fulfillment]
+  (Nessuna chiave trovata in EN)
+
+[Concetti: faith / rite]
+  (Nessuna chiave trovata in EN)
+
+--- AUDIT ALIAS GLOSSARIO (_female / _plural / cicli): 125 anomalie -> Audit_Glossario_Alias.tsv ---
+--- AUDIT CUSTOM LOC (.txt D01-D08 / E03): 0 segnalazioni -> Audit_CustomLoc.tsv ---
+================================================================================

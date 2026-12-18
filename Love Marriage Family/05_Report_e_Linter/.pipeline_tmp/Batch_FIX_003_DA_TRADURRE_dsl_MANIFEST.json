@@ -1,0 +1,2758 @@
+{
+  "source_batch": "C:\\Users\\cappe\\Desktop\\Traduzione ITA kienzino\\07_Progetti_Mod\\Love Marriage Family\\02_Da_Rifinire_Gem\\Giacimenti_Batch\\Batch_FIX_003_DA_TRADURRE.yml",
+  "total": 41,
+  "tiers": {
+    "T2": 40,
+    "T0": 1
+  },
+  "pass0_hints": {},
+  "entries": [
+    {
+      "key": "lmf_spouse.1125.desc.reveler",
+      "version": "0",
+      "en_raw": "I'm entertaining a few minor lordlings at the [ROOT.Char.Custom('FortifiedBuilding')] in [ROOT.Char.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip], more minor nuisances who need to be managed than men of actual power. The hour is late, however, yet still they do not leave.\\n\\nWho should enter the room then but my [ROOT.Char.GetPrimarySpouse.GetWifeHusband]... who takes one look at the situation, smiles, and takes over. Before long, the life of the party has returned and the lordlings are slowly sent on their way, pleased at such fine entertainment.\\n\\nThe benefit of having a [ROOT.Char.GetPrimarySpouse.GetWifeHusband] as adept at revelry as I am.",
+      "tier": "T2",
+      "dsl_en": "I'm entertaining a few minor lordlings at the {N1:FortifiedBuilding} in {N2:Toponym}, more minor nuisances who need to be managed than men of actual power. The hour is late, however, yet still they do not leave.\\n\\nWho should enter the room then but my {F1:wife/husband}... who takes one look at the situation, smiles, and takes over. Before long, the life of the party has returned and the lordlings are slowly sent on their way, pleased at such fine entertainment.\\n\\nThe benefit of having a {F1:wife/husband} as adept at revelry as I am.",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "N2": {
+          "id": "N2",
+          "prefix": "N",
+          "subtype": "N_toponym",
+          "raw_en": "[ROOT.Char.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip]",
+          "scope": "ROOT.Char.GetCapitalLocation.GetTitle",
+          "method": "GetNameNoTierNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetCapitalLocation.GetTitle",
+            "method": "GetNameNoTierNoTooltip",
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 2,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1125.desc.sadistic",
+      "version": "0",
+      "en_raw": "I'm in the [ROOT.Char.Custom('FortifiedBuilding')]'s dungeon, assessing a rather elusive brigand my guardsmen finally captured. There's information I need from him regarding his compatriots, but he's spit in my face three times now... so I'll admit I'm rather tempted to simply make him pay.\\n\\n\"Are you going to let this simpleton disrespect you so, dear [ROOT.Char.GetWifeHusband]?\" my [ROOT.Char.GetPrimarySpouse.GetWifeHusband] says suddenly as [ROOT.Char.GetPrimarySpouse.GetSheHe] appears by my side. [ROOT.Char.GetPrimarySpouse.GetSheHe|U] gives me a mischievous wink as [ROOT.Char.GetPrimarySpouse.GetSheHe] turns [ROOT.Char.GetPrimarySpouse.GetHerHis] attention back to the brigand. \"Because I can think of a few ways to make him talk #EMP and#! make him pay.\"\\n\\nAhh, to have a [ROOT.Char.GetPrimarySpouse.GetWifeHusband] whose interests so match my own.",
+      "tier": "T2",
+      "dsl_en": "I'm in the {N1:FortifiedBuilding} dungeon, assessing a rather elusive brigand my guardsmen finally captured. There's information I need from him regarding his compatriots, but he's spit in my face three times now... so I'll admit I'm rather tempted to simply make him pay.\\n\\n\"Are you going to let this simpleton disrespect you so, dear {F1:wife/husband}?\" my {F2:wife/husband} says suddenly as {Q1:she/he} appears by my side. {Q1:she/he} gives me a mischievous wink as {Q1:she/he} turns {Q1:her/his} attention back to the brigand. \"Because I can think of a few ways to make him talk #EMP and#! make him pay.\"\\n\\nAhh, to have a {F2:wife/husband} whose interests so match my own.",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetWifeHusband]",
+          "scope": "ROOT.Char",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "F2": {
+          "id": "F2",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 2,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetSheHe]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1125.desc.strategist",
+      "version": "0",
+      "en_raw": "It's late. I'm entertaining one of my eldest commanders in the [ROOT.Char.Custom('FortifiedBuilding')], though the evening has devolved into a lengthy argument about an old battle in a place far, far away.\\n\\nI say it was that general's only option. He believes he could have done better, but is frustratingly vague on exactly how. My irritation grows until, suddenly, my [ROOT.Char.GetPrimarySpouse.GetWifeHusband] appears out of nowhere. \"Have either of you considered an alternative?\" Before long, [ROOT.Char.GetPrimarySpouse.GetSheHe]'s joined our conversation and turned it into something actually interesting... and gives me a knowing wink, aware of exactly what [ROOT.Char.GetPrimarySpouse.GetSheHe]'s done.\\n\\nThe benefit, I suppose, of having a [ROOT.Char.GetPrimarySpouse.GetWifeHusband] whose knowledge of strategy rivals my own.",
+      "tier": "T2",
+      "dsl_en": "It's late. I'm entertaining one of my eldest commanders in the {N1:FortifiedBuilding}, though the evening has devolved into a lengthy argument about an old battle in a place far, far away.\\n\\nI say it was that general's only option. He believes he could have done better, but is frustratingly vague on exactly how. My irritation grows until, suddenly, my {F1:wife/husband} appears out of nowhere. \"Have either of you considered an alternative?\" Before long, {Q1:she/he} joined our conversation and turned it into something actually interesting... and gives me a knowing wink, aware of exactly what {Q1:she/he} done.\\n\\nThe benefit, I suppose, of having a {F1:wife/husband} whose knowledge of strategy rivals my own.",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 2,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetSheHe]'s",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1130.desc",
+      "version": "0",
+      "en_raw": "This has not been a good week between my [ROOT.Char.GetPrimarySpouse.GetWifeHusband] and I.\\n\\nHonestly, it does not take much for [ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] to start an argument even at the best of times. We are quite different, and nothing nettles [ROOT.Char.GetPrimarySpouse.GetHerHim] quite as much as the common perception that [ROOT.Char.GetPrimarySpouse.GetSheHe] is [their_trait.GetNameNoTooltip( ROOT.Char )|l] while I am instead rather [my_trait.GetNameNoTooltip( ROOT.Char )|l]... despite that being largely true.\\n\\nIn this case, we simply spent the week getting on each other's nerves. I contradicted several of [ROOT.Char.GetPrimarySpouse.GetHerHis] orders given to the [ROOT.Char.Custom('FortifiedBuilding')]'s servants, while [ROOT.Char.GetPrimarySpouse.GetSheHe] spent [ROOT.Char.GetPrimarySpouse.GetHerHis] time at court visibly frowning and rolling [ROOT.Char.GetPrimarySpouse.GetHerHis] eyes at each of my pronouncements. Every time we ran into each other in the corridors, it was a battle, so we've endeavoured to do so as little as possible.\\n\\nIt is never easy.",
+      "tier": "T2",
+      "dsl_en": "This has not been a good week between my {F1:wife/husband} and I.\\n\\nHonestly, it does not take much for {C1} to start an argument even at the best of times. We are quite different, and nothing nettles {C1:her/him} quite as much as the common perception that {C1:she/he} is {N1:Name} while I am instead rather {N2:Name}... despite that being largely true.\\n\\nIn this case, we simply spent the week getting on each other's nerves. I contradicted several of {C1:her/his} orders given to the {N3:FortifiedBuilding} servants, while {C1:she/he} spent {C1:her/his} time at court visibly frowning and rolling {C1:her/his} eyes at each of my pronouncements. Every time we ran into each other in the corridors, it was a battle, so we've endeavoured to do so as little as possible.\\n\\nIt is never easy.",
+      "tokens": {
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_getname",
+          "raw_en": "[their_trait.GetNameNoTooltip( ROOT.Char )|l]",
+          "scope": "their_trait",
+          "method": "GetNameNoTooltip",
+          "arg2": "",
+          "fmt": "l",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "their_trait",
+            "method": "GetNameNoTooltip",
+            "fmt": "l"
+          }
+        },
+        "N2": {
+          "id": "N2",
+          "prefix": "N",
+          "subtype": "N_getname",
+          "raw_en": "[my_trait.GetNameNoTooltip( ROOT.Char )|l]",
+          "scope": "my_trait",
+          "method": "GetNameNoTooltip",
+          "arg2": "",
+          "fmt": "l",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "my_trait",
+            "method": "GetNameNoTooltip",
+            "fmt": "l"
+          }
+        },
+        "N3": {
+          "id": "N3",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8, TITOLO_NUDO"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1140.desc.start",
+      "version": "0",
+      "en_raw": "My [ROOT.Char.GetPrimarySpouse.GetWifeHusband] was waiting for me in the [ROOT.Char.Custom('FortifiedBuilding')] courtyard, upon my return from a short jaunt to a town not far from [ROOT.Char.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip]. ",
+      "tier": "T2",
+      "dsl_en": "My {F1:wife/husband} was waiting for me in the {N1:FortifiedBuilding} courtyard, upon my return from a short jaunt to a town not far from {N2:Toponym}. ",
+      "tokens": {
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "N2": {
+          "id": "N2",
+          "prefix": "N",
+          "subtype": "N_toponym",
+          "raw_en": "[ROOT.Char.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip]",
+          "scope": "ROOT.Char.GetCapitalLocation.GetTitle",
+          "method": "GetNameNoTierNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetCapitalLocation.GetTitle",
+            "method": "GetNameNoTierNoTooltip",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1150.dominant",
+      "version": "0",
+      "en_raw": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U] appeared at the doorway of my study one night, took a hard look at me, and then said, \"Alright, that's quite enough of that.\"\\n\\n\"What do you mean by that?\" I asked, startled.\\n\\n\"You need to delegate, dear [ROOT.Char.GetWifeHusband], and you can start by delegating to me. Allow me to take some of your burden, here in the [ROOT.Char.Custom('FortifiedBuilding')] and at court.\" Then, without waiting for my agreement, that's precisely what [ROOT.Char.GetPrimarySpouse.GetSheHe] proceeded to do.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "{Q1:she/he} appeared at the doorway of my study one night, took a hard look at me, and then said, \"Alright, that's quite enough of that.\"\\n\\n\"What do you mean by that?\" I asked, startled.\\n\\n\"You need to delegate, dear {F1:wife/husband}, and you can start by delegating to me. Allow me to take some of your burden, here in the {N1:FortifiedBuilding} and at court.\" Then, without waiting for my agreement, that's precisely what {Q1:she/he} proceeded to do.\\n\\n",
+      "tokens": {
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetWifeHusband]",
+          "scope": "ROOT.Char",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1155.introvert",
+      "version": "0",
+      "en_raw": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] has never been a sociable creature. [ROOT.Char.GetPrimarySpouse.GetSheHe|U]'s far more happy alone and with [ROOT.Char.GetPrimarySpouse.GetHerHis] nose in a book. Yet life as the [ROOT.Char.GetPrimarySpouse.GetLadyLord] of the [ROOT.Char.Custom('FortifiedBuilding')] requires [ROOT.Char.GetPrimarySpouse.GetHerHim] to actively engage with courtiers and nobility alike, with an expected amount of grace and aplomb that [ROOT.Char.GetPrimarySpouse.GetSheHe] honestly finds difficult to muster.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "{C1} has never been a sociable creature. {C1:she/he} far more happy alone and with {C1:her/his} nose in a book. Yet life as the {F1:lady/lord} of the {N1:FortifiedBuilding} requires {C1:her/him} to actively engage with courtiers and nobility alike, with an expected amount of grace and aplomb that {C1:she/he} honestly finds difficult to muster.\\n\\n",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetLadyLord]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetLadyLord",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetLadyLord",
+            "role": "GetLadyLord",
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1155.lazy",
+      "version": "0",
+      "en_raw": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] has never been particularly energetic. Some might call [ROOT.Char.GetPrimarySpouse.GetHerHim] #EMP lazy#!, but truthfully [ROOT.Char.GetPrimarySpouse.GetSheHe]'s prefer a life of ease and luxury... whereas the demands of court require [ROOT.Char.GetPrimarySpouse.GetHerHim] to be constantly active. [ROOT.Char.GetPrimarySpouse.GetSheHe|U]'s the [ROOT.Char.GetPrimarySpouse.GetLadyLord] of the [ROOT.Char.Custom('FortifiedBuilding')], after all, and there is much to be done.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "{C1} has never been particularly energetic. Some might call {C1:her/him} #EMP lazy#!, but truthfully {C1:she/he} prefer a life of ease and luxury... whereas the demands of court require {C1:her/him} to be constantly active. {C1:she/he} the {F1:lady/lord} of the {N1:FortifiedBuilding}, after all, and there is much to be done.\\n\\n",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetLadyLord]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetLadyLord",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetLadyLord",
+            "role": "GetLadyLord",
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1175.desc.start",
+      "version": "0",
+      "en_raw": "Ever since I allowed [focus_child.GetFirstNameNoTooltip] to start her training in true swordsmanship, my [ROOT.Char.GetPrimarySpouse.GetWifeHusband] has regarded the matter with obvious disapproval. [ROOT.Char.GetPrimarySpouse.GetSheHe|U] goes down to the armory to watch, flinching every time [focus_child.GetFirstNameNoTooltip] takes a hit or falls to the ground, despite [focus_child.GetFirstNameNoTooltip] not minding a bit.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "Ever since I allowed {C1} to start her training in true swordsmanship, my {F1:wife/husband} has regarded the matter with obvious disapproval. {Q1:she/he} goes down to the armory to watch, flinching every time {C1} takes a hit or falls to the ground, despite {C1} not minding a bit.\\n\\n",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[focus_child.GetFirstNameNoTooltip]",
+          "scope": "focus_child",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 3,
+          "meta": {
+            "scope": "focus_child",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "focus_child": "C1",
+        "ROOT.Char.GetPrimarySpouse": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: TITOLO_NUDO"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1185.desc.arrogant",
+      "version": "0",
+      "en_raw": "Evidently, [focus_child.GetFirstNameNoTooltip] said something rather unkind about one of the [ROOT.Char.Custom('FortifiedBuilding')]'s servants, and [focus_child.GetHerHis] [ROOT.Char.GetPrimarySpouse.GetMotherFather] called [focus_child.GetHerHim] out for [focus_child.GetHerHis] arrogance.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "Evidently, {C1} said something rather unkind about one of the {N1:FortifiedBuilding} servants, and {C1:her/his} {F1:mother/father} called {C1:her/him} out for {C1:her/his} arrogance.\\n\\n",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[focus_child.GetFirstNameNoTooltip]",
+          "scope": "focus_child",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "focus_child",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetMotherFather]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetMotherFather",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetMotherFather",
+            "role": "GetMotherFather",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "focus_child": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1185.desc.impatient",
+      "version": "0",
+      "en_raw": "Evidently, [focus_child.GetFirstNamePossessiveNoTooltip] impatience was on full display today, as [focus_child.GetSheHe] demanded enough coin to buy a bauble [focus_child.GetSheHe] saw the other day... a demand that [focus_child.GetHerHis] [ROOT.Char.GetPrimarySpouse.GetMotherFather] rightly refused.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "Evidently, {C1}'s impatience was on full display today, as {C1:she/he} demanded enough coin to buy a bauble {C1:she/he} saw the other day... a demand that {C1:her/his} {F1:mother/father} rightly refused.\\n\\n",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[focus_child.GetFirstNamePossessiveNoTooltip]",
+          "scope": "focus_child",
+          "method": "GetFirstNamePossessiveNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "focus_child",
+            "method": "GetFirstNamePossessiveNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": true,
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetMotherFather]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetMotherFather",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetMotherFather",
+            "role": "GetMotherFather",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "focus_child": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: TITOLO_NUDO"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1185.desc.paranoia",
+      "version": "0",
+      "en_raw": "Evidently, [focus_child.GetFirstNamePossessiveNoTooltip] paranoia was on full display today. [focus_child.GetSheHe|U] worried and complained at length, until finally [focus_child.GetHerHis] [ROOT.Char.GetPrimarySpouse.GetMotherFather] told [focus_child.GetHerHim] to calm down.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "Evidently, {C1}'s paranoia was on full display today. {C1:she/he} worried and complained at length, until finally {C1:her/his} {F1:mother/father} told {C1:her/him} to calm down.\\n\\n",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[focus_child.GetFirstNamePossessiveNoTooltip]",
+          "scope": "focus_child",
+          "method": "GetFirstNamePossessiveNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "focus_child",
+            "method": "GetFirstNamePossessiveNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": true,
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetMotherFather]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetMotherFather",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetMotherFather",
+            "role": "GetMotherFather",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "focus_child": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: TITOLO_NUDO"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1185.desc.stubborn",
+      "version": "0",
+      "en_raw": "Evidently, [focus_child.GetFirstNamePossessiveNoTooltip] streak of stubbornness was on full display today, as [focus_child.GetHerHis] [ROOT.Char.GetPrimarySpouse.GetMotherFather] couldn't get [focus_child.GetHerHim] to cooperate on a task despite repeated attempts and much patience.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "Evidently, {C1}'s streak of stubbornness was on full display today, as {C1:her/his} {F1:mother/father} couldn't get {C1:her/him} to cooperate on a task despite repeated attempts and much patience.\\n\\n",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[focus_child.GetFirstNamePossessiveNoTooltip]",
+          "scope": "focus_child",
+          "method": "GetFirstNamePossessiveNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "focus_child",
+            "method": "GetFirstNamePossessiveNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": true,
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetMotherFather]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetMotherFather",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetMotherFather",
+            "role": "GetMotherFather",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "focus_child": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: TITOLO_NUDO"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1185.desc.wrathful",
+      "version": "0",
+      "en_raw": "[focus_child.GetFirstNamePossessiveNoTooltip] temper isn't good at the best of times, and apparently [focus_child.GetSheHe]'s quite testy right now as it blew up at [focus_child.GetHerHis] [ROOT.Char.GetPrimarySpouse.GetMotherFather] over nothing.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "{C1}'s temper isn't good at the best of times, and apparently {C1:she/he} quite testy right now as it blew up at {C1:her/his} {F1:mother/father} over nothing.\\n\\n",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[focus_child.GetFirstNamePossessiveNoTooltip]",
+          "scope": "focus_child",
+          "method": "GetFirstNamePossessiveNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "focus_child",
+            "method": "GetFirstNamePossessiveNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": true,
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetMotherFather]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetMotherFather",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetMotherFather",
+            "role": "GetMotherFather",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "focus_child": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: TITOLO_NUDO"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1190.desc.arrogant",
+      "version": "0",
+      "en_raw": "[focus_child.GetSheHe|U] was talking endlessly about the [ROOT.Char.Custom('FortifiedBuilding')] servants, [focus_child.GetHerHis] arrogance on full display as [focus_child.GetSheHe] said one kind thing after another. Finally, I snapped and ordered [focus_child.GetHerHim] to begone.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "{Q1:she/he} was talking endlessly about the {N1:FortifiedBuilding} servants, {Q1:her/his} arrogance on full display as {Q1:she/he} said one kind thing after another. Finally, I snapped and ordered {Q1:her/him} to begone.\\n\\n",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[focus_child.GetSheHe|U]",
+          "scope": "focus_child",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "focus_child": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1190.desc.bossy",
+      "version": "0",
+      "en_raw": "[focus_child.GetSheHe|U] had it in [focus_child.GetHerHis] head, however, that today was a day to order about everyone in the [ROOT.Char.Custom('FortifiedBuilding')]... including me. I snapped and ordered [focus_child.GetHerHim] to begone.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "{Q1:she/he} had it in {Q1:her/his} head, however, that today was a day to order about everyone in the {N1:FortifiedBuilding}... including me. I snapped and ordered {Q1:her/him} to begone.\\n\\n",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[focus_child.GetSheHe|U]",
+          "scope": "focus_child",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "focus_child": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1205.desc.courtier",
+      "version": "0",
+      "en_raw": "I am almost loathe to return to the [ROOT.Char.Custom('FortifiedBuilding')] each day, knowing the kind of greeting that awaits me.",
+      "tier": "T2",
+      "dsl_en": "I am almost loathe to return to the {N1:FortifiedBuilding} each day, knowing the kind of greeting that awaits me.",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1210.desc",
+      "version": "0",
+      "en_raw": "Messages are going 'missing'. Orders sent through servants somehow never reach their destination. Other orders are outright contradicted, and yet the culprit never seems to be found. There isn't enough staff. There's too much staff. My study is bereft of sufficient supplies.\\n\\nI could go on and on as to the constant array of minor issues I face at the [ROOT.Char.Custom('FortifiedBuilding')] in [ROOT.Char.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip], but there's no need. I know who the culprit is.\\n\\nMy [ROOT.Char.GetPrimarySpouse.GetWifeHusband].\\n\\n[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] has many ways of ensuring that I'm sabotaged... never enough for me to formally rebuke [ROOT.Char.GetPrimarySpouse.GetHerHim], but enough so that I feel it.",
+      "tier": "T2",
+      "dsl_en": "Messages are going 'missing'. Orders sent through servants somehow never reach their destination. Other orders are outright contradicted, and yet the culprit never seems to be found. There isn't enough staff. There's too much staff. My study is bereft of sufficient supplies.\\n\\nI could go on and on as to the constant array of minor issues I face at the {N1:FortifiedBuilding} in {N2:Toponym}, but there's no need. I know who the culprit is.\\n\\nMy {F1:wife/husband}.\\n\\n{C1} has many ways of ensuring that I'm sabotaged... never enough for me to formally rebuke {C1:her/him}, but enough so that I feel it.",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "N2": {
+          "id": "N2",
+          "prefix": "N",
+          "subtype": "N_toponym",
+          "raw_en": "[ROOT.Char.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip]",
+          "scope": "ROOT.Char.GetCapitalLocation.GetTitle",
+          "method": "GetNameNoTierNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetCapitalLocation.GetTitle",
+            "method": "GetNameNoTierNoTooltip",
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1210.t",
+      "version": "0",
+      "en_raw": "Problems in the [ROOT.Char.Custom('FortifiedBuilding')|U]",
+      "tier": "T2",
+      "dsl_en": "Problems in the {N1:FortifiedBuilding}",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')|U]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "U",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": "U"
+          }
+        }
+      },
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1225.desc.chaste",
+      "version": "0",
+      "en_raw": "I have to admit, her attitude didn't shock me. [ROOT.Char.GetPrimarySpouse.GetFirstNamePossessiveNoTooltip] attitude towards sexual relations has always been one of... reluctance, one might say.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "I have to admit, her attitude didn't shock me. {C1}'s attitude towards sexual relations has always been one of... reluctance, one might say.\\n\\n",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNamePossessiveNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNamePossessiveNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNamePossessiveNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": true,
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: TITOLO_NUDO"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1250.desc.default",
+      "version": "0",
+      "en_raw": "I can't say I understand [ROOT.Char.GetPrimarySpouse.GetFirstNamePossessiveNoTooltip] impulses. I've tried talking to [ROOT.Char.GetPrimarySpouse.GetHerHim] about it, tried explaining how this can't continue, but it gets nowhere.",
+      "tier": "T2",
+      "dsl_en": "I can't say I understand {C1}'s impulses. I've tried talking to {C1:her/him} about it, tried explaining how this can't continue, but it gets nowhere.",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNamePossessiveNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNamePossessiveNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNamePossessiveNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": true,
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: TITOLO_NUDO"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1250.desc.irritable",
+      "version": "0",
+      "en_raw": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U] lashes out constantly - at me, at the courtiers, at the servants. If anyone makes the slightest error in [ROOT.Char.GetPrimarySpouse.GetHerHis] presence, they'll feel the full force of [ROOT.Char.GetPrimarySpouse.GetHerHis] temper. Which means that, whenever [ROOT.Char.GetPrimarySpouse.GetSheHe] gets stressed, everyone walks on eggshells around [ROOT.Char.GetPrimarySpouse.GetHerHim]. The [ROOT.Char.Custom('FortifiedBuilding')] is filled with a quiet tension those days that is almost maddening.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "{Q1:she/he} lashes out constantly - at me, at the courtiers, at the servants. If anyone makes the slightest error in {Q1:her/his} presence, they'll feel the full force of {Q1:her/his} temper. Which means that, whenever {Q1:she/he} gets stressed, everyone walks on eggshells around {Q1:her/him}. The {N1:FortifiedBuilding} is filled with a quiet tension those days that is almost maddening.\\n\\n",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1250.desc.rakish.lover",
+      "version": "0",
+      "en_raw": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U] paws at the servants, complaining about how [ROOT.Char.GetPrimarySpouse.GetSheHe] needs \"release\"... and, when even that's not enough, I've heard reports that [ROOT.Char.GetPrimarySpouse.GetSheHe]'ll leave the [ROOT.Char.Custom('FortifiedBuilding')] in disguise... to meet [ROOT.Char.GetPrimarySpouse.GetHerHis] lover, no doubt. Honestly, [ROOT.Char.GetPrimarySpouse.GetSheHe] doesn't even hide it particularly well. Nor does [ROOT.Char.GetPrimarySpouse.GetSheHe] hide the fact that [ROOT.Char.GetPrimarySpouse.GetHerHis] needs are more than I can fulfill.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "{Q1:she/he} paws at the servants, complaining about how {Q1:she/he} needs \"release\"... and, when even that's not enough, I've heard reports that {Q1:she/he}'ll leave the {N1:FortifiedBuilding} in disguise... to meet {Q1:her/his} lover, no doubt. Honestly, {Q1:she/he} doesn't even hide it particularly well. Nor does {Q1:she/he} hide the fact that {Q1:her/his} needs are more than I can fulfill.\\n\\n",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1250.desc.reclusive",
+      "version": "0",
+      "en_raw": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U] will disappear, sometimes for days at a time. Usually the servants know where [ROOT.Char.GetPrimarySpouse.GetSheHe] gets to, shutting [ROOT.Char.GetPrimarySpouse.GetHerselfHimself] away in one of the more remote parts of the [ROOT.Char.Custom('FortifiedBuilding')], but sometimes they can't find [ROOT.Char.GetPrimarySpouse.GetHerHim] there either. Often I'll find [ROOT.Char.GetPrimarySpouse.GetHerHim] alone in [ROOT.Char.GetPrimarySpouse.GetHerHis] chambers, staring out the window and saying little. [ROOT.Char.GetPrimarySpouse.GetSheHe|U] recoils at my touch, but again says nothing.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "{Q1:she/he} will disappear, sometimes for days at a time. Usually the servants know where {Q1:she/he} gets to, shutting {Q1:herself/himself} away in one of the more remote parts of the {N1:FortifiedBuilding}, but sometimes they can't find {Q1:her/him} there either. Often I'll find {Q1:her/him} alone in {Q1:her/his} chambers, staring out the window and saying little. {Q1:she/he} recoils at my touch, but again says nothing.\\n\\n",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1260.desc.athletic",
+      "version": "0",
+      "en_raw": "Always having been the athletic sort, [ROOT.Char.GetPrimarySpouse.GetSheHe]'s taken to long walks around the [ROOT.Char.Custom('FortifiedBuilding')] - walking the battlements, checking the state of the gardens, even sometimes roaming well beyond the [ROOT.Char.Custom('FortifiedBuilding')] grounds. Instead of leaving it at that, [ROOT.Char.GetPrimarySpouse.GetSheHe]'s turned it into a time when [ROOT.Char.GetPrimarySpouse.GetSheHe] can connect with the servants and other commoners. [ROOT.Char.GetPrimarySpouse.GetSheHe] stops to meet each one, conversing over their progress and the state of things in [ROOT.Char.GetPrimarySpouse.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip], and in turn they've rather come to love [ROOT.Char.GetPrimarySpouse.GetHerHim] for it. They apparently look forward to each of [ROOT.Char.GetPrimarySpouse.GetHerHis] outings, saving up the latest news just for [ROOT.Char.GetPrimarySpouse.GetHerHis] ears... much to [ROOT.Char.GetPrimarySpouse.GetHerHis] delight!\\n\\n",
+      "tier": "T2",
+      "dsl_en": "Always having been the athletic sort, {Q1:she/he} taken to long walks around the {N1:FortifiedBuilding} - walking the battlements, checking the state of the gardens, even sometimes roaming well beyond the {N1:FortifiedBuilding} grounds. Instead of leaving it at that, {Q1:she/he} turned it into a time when {Q1:she/he} can connect with the servants and other commoners. {Q1:she/he} stops to meet each one, conversing over their progress and the state of things in {N2:Toponym}, and in turn they've rather come to love {Q1:her/him} for it. They apparently look forward to each of {Q1:her/his} outings, saving up the latest news just for {Q1:her/his} ears... much to {Q1:her/his} delight!\\n\\n",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 2,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "N2": {
+          "id": "N2",
+          "prefix": "N",
+          "subtype": "N_toponym",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse.GetCapitalLocation.GetTitle",
+          "method": "GetNameNoTierNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse.GetCapitalLocation.GetTitle",
+            "method": "GetNameNoTierNoTooltip",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetSheHe]'s",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1270.desc",
+      "version": "0",
+      "en_raw": "My [ROOT.Char.GetPrimarySpouse.GetWifeHusband]'s sadness hangs over [home_ruler.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip] like a miasma, a dark cloud that has been infecting the entire [home_ruler.Custom('FortifiedBuilding')].\\n\\nThe servants move more slowly, creeping through the corridors with tentative steps. If one listens carefully, they can hear the sound of [ROOT.Char.GetPrimarySpouse.GetFirstNamePossessiveNoTooltip] quiet sobbing coming from [ROOT.Char.GetPrimarySpouse.GetHerHis] bedchambers. Some days [ROOT.Char.GetPrimarySpouse.GetSheHe] seems fine, and others? It is as if no force on earth could drag [ROOT.Char.GetPrimarySpouse.GetHerHim] from the despair in which [ROOT.Char.GetPrimarySpouse.GetSheHe]'s mired.\\n\\nWhat can I do? If I try to talk to [ROOT.Char.GetPrimarySpouse.GetHerHim] about it, [ROOT.Char.GetPrimarySpouse.GetSheHe] becomes silent. I could yell at [ROOT.Char.GetPrimarySpouse.GetHerHim], challenge [ROOT.Char.GetPrimarySpouse.GetHerHim], beseech [ROOT.Char.GetPrimarySpouse.GetHerHim] to at least get out of bed and #EMP try#!... but none of it seems to work.\\n\\nIt's not always this bad. I seem to recall a [ROOT.Char.GetPrimarySpouse.GetWifeHusband] who smiled, once. Yet lately that seems like a distant memory indeed.",
+      "tier": "T2",
+      "dsl_en": "My {F1:wife/husband} sadness hangs over {N1:Toponym} like a miasma, a dark cloud that has been infecting the entire {N2:FortifiedBuilding}.\\n\\nThe servants move more slowly, creeping through the corridors with tentative steps. If one listens carefully, they can hear the sound of {C1}'s quiet sobbing coming from {C1:her/his} bedchambers. Some days {C1:she/he} seems fine, and others? It is as if no force on earth could drag {C1:her/him} from the despair in which {C1:she/he} mired.\\n\\nWhat can I do? If I try to talk to {C1:her/him} about it, {C1:she/he} becomes silent. I could yell at {C1:her/him}, challenge {C1:her/him}, beseech {C1:her/him} to at least get out of bed and #EMP try#!... but none of it seems to work.\\n\\nIt's not always this bad. I seem to recall a {F1:wife/husband} who smiled, once. Yet lately that seems like a distant memory indeed.",
+      "tokens": {
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 2,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_toponym",
+          "raw_en": "[home_ruler.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip]",
+          "scope": "home_ruler.GetCapitalLocation.GetTitle",
+          "method": "GetNameNoTierNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "home_ruler.GetCapitalLocation.GetTitle",
+            "method": "GetNameNoTierNoTooltip",
+            "fmt": ""
+          }
+        },
+        "N2": {
+          "id": "N2",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[home_ruler.Custom('FortifiedBuilding')]",
+          "scope": "home_ruler",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "home_ruler",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        },
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNamePossessiveNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNamePossessiveNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": true,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNamePossessiveNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": true,
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1290.desc.reason",
+      "version": "0",
+      "en_raw": "My [ROOT.Char.GetPrimarySpouse.GetWifeHusband] continues to be angry at me. It's not without reason, I know. Still, the cold silences and the recriminating glares are difficult to take.\\n\\nI've tried speaking with [ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] on numerous occasions, to apologize or at least explain myself, but at such times I count myself lucky if all [ROOT.Char.GetPrimarySpouse.GetSheHe] does is walk away. Usually we end such discussions in yet another argument, one that sends the [ROOT.Char.Custom('FortifiedBuilding')] servants fleeing.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "My {F1:wife/husband} continues to be angry at me. It's not without reason, I know. Still, the cold silences and the recriminating glares are difficult to take.\\n\\nI've tried speaking with {C1} on numerous occasions, to apologize or at least explain myself, but at such times I count myself lucky if all {C1:she/he} does is walk away. Usually we end such discussions in yet another argument, one that sends the {N1:FortifiedBuilding} servants fleeing.\\n\\n",
+      "tokens": {
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1310.desc.start",
+      "version": "0",
+      "en_raw": "My [ROOT.Char.GetPrimarySpouse.GetWifeHusband] and I were recently out in the [ROOT.Char.Custom('FortifiedBuilding')] courtyard, ",
+      "tier": "T2",
+      "dsl_en": "My {F1:wife/husband} and I were recently out in the {N1:FortifiedBuilding} courtyard, ",
+      "tokens": {
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('FortifiedBuilding')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "FortifiedBuilding",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: Q8"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_army.1260.devoted.female",
+      "version": "0",
+      "en_raw": "a [army_stranger.GetFaith.DevoteeFemale] from a [army_stranger.GetFaith.HouseOfWorship] not far away.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "a {N1:Clergy} from a {W1:HouseOfWorship} not far away.\\n\\n",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_clergy",
+          "raw_en": "[army_stranger.GetFaith.DevoteeFemale]",
+          "scope": "army_stranger.GetFaith",
+          "method": "DevoteeFemale",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "army_stranger.GetFaith",
+            "method": "DevoteeFemale",
+            "fmt": ""
+          }
+        },
+        "W1": {
+          "id": "W1",
+          "prefix": "W",
+          "subtype": "W_def_art",
+          "raw_en": "[army_stranger.GetFaith.HouseOfWorship]",
+          "scope": "army_stranger.GetFaith",
+          "method": "HouseOfWorship",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "army_stranger.GetFaith",
+            "method": "HouseOfWorship",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_E05"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_army.1260.devoted.male",
+      "version": "0",
+      "en_raw": "a [army_stranger.GetFaith.DevoteeMale] from a [army_stranger.GetFaith.HouseOfWorship] not far away.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "a {N1:Clergy} from a {W1:HouseOfWorship} not far away.\\n\\n",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_clergy",
+          "raw_en": "[army_stranger.GetFaith.DevoteeMale]",
+          "scope": "army_stranger.GetFaith",
+          "method": "DevoteeMale",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "army_stranger.GetFaith",
+            "method": "DevoteeMale",
+            "fmt": ""
+          }
+        },
+        "W1": {
+          "id": "W1",
+          "prefix": "W",
+          "subtype": "W_def_art",
+          "raw_en": "[army_stranger.GetFaith.HouseOfWorship]",
+          "scope": "army_stranger.GetFaith",
+          "method": "HouseOfWorship",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "army_stranger.GetFaith",
+            "method": "HouseOfWorship",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_E05"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_birth.1006.monk",
+      "version": "0",
+      "en_raw": "It seems the young man took his vows and became a [stray_bastard.GetFaith.DevoteeMale]... one of considerable learning and virtue, according to everything we've heard. A [stray_bastard.GetFaith.GetAdherentNameNoTooltip] man of no small accomplishment, despite his age. ",
+      "tier": "T2",
+      "dsl_en": "It seems the young man took his vows and became a {N1:Clergy}... one of considerable learning and virtue, according to everything we've heard. A {N2:Clergy} man of no small accomplishment, despite his age. ",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_clergy",
+          "raw_en": "[stray_bastard.GetFaith.DevoteeMale]",
+          "scope": "stray_bastard.GetFaith",
+          "method": "DevoteeMale",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "stray_bastard.GetFaith",
+            "method": "DevoteeMale",
+            "fmt": ""
+          }
+        },
+        "N2": {
+          "id": "N2",
+          "prefix": "N",
+          "subtype": "N_clergy",
+          "raw_en": "[stray_bastard.GetFaith.GetAdherentNameNoTooltip]",
+          "scope": "stray_bastard.GetFaith",
+          "method": "GetAdherentNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "stray_bastard.GetFaith",
+            "method": "GetAdherentNameNoTooltip",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_E05"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_birth.1006.nun",
+      "version": "0",
+      "en_raw": "It seems the young woman took her vows and became a [stray_bastard.GetFaith.DevoteeFemale]... one of considerable learning and virtue, according to everything we've heard. A [stray_bastard.GetFaith.GetAdherentNameNoTooltip] woman of no small accomplishment, despite her age. ",
+      "tier": "T2",
+      "dsl_en": "It seems the young woman took her vows and became a {N1:Clergy}... one of considerable learning and virtue, according to everything we've heard. A {N2:Clergy} woman of no small accomplishment, despite her age. ",
+      "tokens": {
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_clergy",
+          "raw_en": "[stray_bastard.GetFaith.DevoteeFemale]",
+          "scope": "stray_bastard.GetFaith",
+          "method": "DevoteeFemale",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "stray_bastard.GetFaith",
+            "method": "DevoteeFemale",
+            "fmt": ""
+          }
+        },
+        "N2": {
+          "id": "N2",
+          "prefix": "N",
+          "subtype": "N_clergy",
+          "raw_en": "[stray_bastard.GetFaith.GetAdherentNameNoTooltip]",
+          "scope": "stray_bastard.GetFaith",
+          "method": "GetAdherentNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "stray_bastard.GetFaith",
+            "method": "GetAdherentNameNoTooltip",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_E05"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_scheme.1101.end",
+      "version": "0",
+      "en_raw": " Give me that and I shall consider whatever debt you owe me paid.\"",
+      "tier": "T0",
+      "dsl_en": " Give me that and I shall consider whatever debt you owe me paid.\"",
+      "tokens": {},
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_C05"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.101.desc.start.rulerrelative",
+      "version": "0",
+      "en_raw": "likely knew my new [new_spouse.GetWifeHusband] only as [spouse_relative.Custom2('LMF_BloodRelationToMe', SCOPE.sC('new_spouse'))|l] to the[AddLocalizationIf( Not( spouse_relative.IsAlive ), ' late' )] [spouse_relative.GetTitleAsNameNoTooltip] of [spouse_relative.GetPrimaryTitle.GetNameNoTierNoTooltip], if at all.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "likely knew my new {F1:wife/husband} only as {N1:LMF_BloodRelationToMe} to the{X1} {N2:OfficeTitle} of {N3:Toponym}, if at all.\\n\\n",
+      "tokens": {
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[new_spouse.GetWifeHusband]",
+          "scope": "new_spouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "new_spouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[spouse_relative.Custom2('LMF_BloodRelationToMe', SCOPE.sC('new_spouse'))|l]",
+          "scope": "spouse_relative",
+          "method": "",
+          "arg2": "SCOPE.sC('new_spouse')",
+          "fmt": "l",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "spouse_relative",
+            "custom": "LMF_BloodRelationToMe",
+            "arg2": "SCOPE.sC('new_spouse')",
+            "fmt": "l"
+          }
+        },
+        "X1": {
+          "id": "X1",
+          "prefix": "X",
+          "subtype": "X_static",
+          "raw_en": "[AddLocalizationIf( Not( spouse_relative.IsAlive ), ' late' )]",
+          "scope": "",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "fmt": ""
+          }
+        },
+        "N2": {
+          "id": "N2",
+          "prefix": "N",
+          "subtype": "N_office_title",
+          "raw_en": "[spouse_relative.GetTitleAsNameNoTooltip]",
+          "scope": "spouse_relative",
+          "method": "GetTitleAsNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "spouse_relative",
+            "method": "GetTitleAsNameNoTooltip",
+            "fmt": ""
+          }
+        },
+        "N3": {
+          "id": "N3",
+          "prefix": "N",
+          "subtype": "N_toponym",
+          "raw_en": "[spouse_relative.GetPrimaryTitle.GetNameNoTierNoTooltip]",
+          "scope": "spouse_relative.GetPrimaryTitle",
+          "method": "GetNameNoTierNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "spouse_relative.GetPrimaryTitle",
+            "method": "GetNameNoTierNoTooltip",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {},
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_C01"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1180.desc.start",
+      "version": "0",
+      "en_raw": "\"[focus_child.GetFirstNameNoTooltip] should be allowed to take up training in proper swordsmanship,\" my wife informed me this evening. \"She's already practically doing so, whether we like it or not.\"\\n\\nI was startled. \"And what? You wish me to send [focus_child.GetFirstNameNoTooltip] to war? As a #EMP [ROOT.Char.Custom('KnightCultureNoTooltipLowercase')]#!?!\"",
+      "tier": "T2",
+      "dsl_en": "\"{C1} should be allowed to take up training in proper swordsmanship,\" my wife informed me this evening. \"She's already practically doing so, whether we like it or not.\"\\n\\nI was startled. \"And what? You wish me to send {C1} to war? As a #EMP {N1:KnightCultureNoTooltipLowercase}#!?!\"",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[focus_child.GetFirstNameNoTooltip]",
+          "scope": "focus_child",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 2,
+          "meta": {
+            "scope": "focus_child",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_cloc_bare",
+          "raw_en": "[ROOT.Char.Custom('KnightCultureNoTooltipLowercase')]",
+          "scope": "ROOT.Char",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char",
+            "custom": "KnightCultureNoTooltipLowercase",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "focus_child": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_C05"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1260.b",
+      "version": "0",
+      "en_raw": "Perhaps I #EMP could #! be more like [ROOT.Char.GetPrimarySpouse.GetHerHim]...",
+      "tier": "T2",
+      "dsl_en": "Perhaps I #EMP could #! be more like {Q1:her/him}...",
+      "tokens": {
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetHerHim]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "her/him"
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_C01"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1260.desc.confider",
+      "version": "0",
+      "en_raw": "My [ROOT.Char.GetPrimarySpouse.GetWifeHusband] loves to talk, you see. [ROOT.Char.GetPrimarySpouse.GetSheHe|U]'ll talk with almost anyone about almost anything, and I'll spot [ROOT.Char.GetPrimarySpouse.GetHerHim] laughing with some newfound friend almost every other day. At first I thought this was all just idle gossip, yet I soon noticed that [ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] was just as good at getting people to confide in #EMP [ROOT.Char.GetPrimarySpouse.GetHerHim] #! as [ROOT.Char.GetPrimarySpouse.GetSheHe] was in confiding in them. [ROOT.Char.GetPrimarySpouse.GetSheHe|U] evidently learns a great deal about the goings-on in [ROOT.Char.GetPrimarySpouse.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip] this way and relays anything important to me. The makings of a spymaster, honestly, even though [ROOT.Char.GetPrimarySpouse.GetSheHe] claims to do it simply because [ROOT.Char.GetPrimarySpouse.GetSheHe] enjoys it.\\n\\n",
+      "tier": "T2",
+      "dsl_en": "My {F1:wife/husband} loves to talk, you see. {C1:she/he}'ll talk with almost anyone about almost anything, and I'll spot {C1:her/him} laughing with some newfound friend almost every other day. At first I thought this was all just idle gossip, yet I soon noticed that {C1} was just as good at getting people to confide in #EMP {C1:her/him} #! as {C1:she/he} was in confiding in them. {C1:she/he} evidently learns a great deal about the goings-on in {N1:Toponym} this way and relays anything important to me. The makings of a spymaster, honestly, even though {C1:she/he} claims to do it simply because {C1:she/he} enjoys it.\\n\\n",
+      "tokens": {
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetWifeHusband]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetWifeHusband",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetWifeHusband",
+            "role": "GetWifeHusband",
+            "fmt": ""
+          }
+        },
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        },
+        "N1": {
+          "id": "N1",
+          "prefix": "N",
+          "subtype": "N_toponym",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetCapitalLocation.GetTitle.GetNameNoTierNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse.GetCapitalLocation.GetTitle",
+          "method": "GetNameNoTierNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse.GetCapitalLocation.GetTitle",
+            "method": "GetNameNoTierNoTooltip",
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_C01"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1280.desc.faltering_heart",
+      "version": "0",
+      "en_raw": "Even a short walk leaves [ROOT.Char.GetPrimarySpouse.GetHerHim] winded, and I'll catch [ROOT.Char.GetPrimarySpouse.GetHerHim] from time to time standing still with [ROOT.Char.GetPrimarySpouse.GetHerHis] eyes closed and a hand placed on [ROOT.Char.GetPrimarySpouse.GetHerHis] chest. \"My heart keeps racing,\" [ROOT.Char.GetPrimarySpouse.GetSheHe] explained after one of those occasions. \"Sometimes it's all I can do even just to keep standing!\" I tell [ROOT.Char.GetPrimarySpouse.GetHerHim] that [ROOT.Char.GetPrimarySpouse.GetSheHe] #EMP shouldn't #! keep standing, that [ROOT.Char.GetPrimarySpouse.GetSheHe] should lie down, but [ROOT.Char.GetPrimarySpouse.GetSheHe] waves away the concern.\\n\\n[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] doesn't think the problem a large one, but I'm starting to wonder if the day will come when [ROOT.Char.GetPrimarySpouse.GetHerHis] heart gives out completely. ",
+      "tier": "T2",
+      "dsl_en": "Even a short walk leaves {C1:her/him} winded, and I'll catch {C1:her/him} from time to time standing still with {C1:her/his} eyes closed and a hand placed on {C1:her/his} chest. \"My heart keeps racing,\" {C1:she/he} explained after one of those occasions. \"Sometimes it's all I can do even just to keep standing!\" I tell {C1:her/him} that {C1:she/he} #EMP shouldn't #! keep standing, that {C1:she/he} should lie down, but {C1:she/he} waves away the concern.\\n\\n{C1} doesn't think the problem a large one, but I'm starting to wonder if the day will come when {C1:her/his} heart gives out completely. ",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_C01"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1280.desc.fragile_bones",
+      "version": "0",
+      "en_raw": "Over the last year, [ROOT.Char.GetPrimarySpouse.GetSheHe]'s had a frightening number of injuries: a broken hip after what appeared to be a minor fall, a broken ankle after a slip, a broken wrist after a fumble on the stairs which almost had [ROOT.Char.GetPrimarySpouse.GetHerHim] falling to the very bottom. Each time is more alarming than the last, though [ROOT.Char.GetPrimarySpouse.GetSheHe] waves away my concern. \"It's just my aging bones,\" [ROOT.Char.GetPrimarySpouse.GetSheHe] says dismissively. \"What's the alternative? That I stay in bed and never emerge?\"\\n\\nI can tell that [ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] is more terrified of [ROOT.Char.GetPrimarySpouse.GetHerHis] situation than [ROOT.Char.GetPrimarySpouse.GetSheHe] lets on, and I'm starting to wonder if the time will come when we #EMP do #! need to restrict [ROOT.Char.GetPrimarySpouse.GetHerHis] movements for [ROOT.Char.GetPrimarySpouse.GetHerHis] own good. ",
+      "tier": "T2",
+      "dsl_en": "Over the last year, {C1:she/he} had a frightening number of injuries: a broken hip after what appeared to be a minor fall, a broken ankle after a slip, a broken wrist after a fumble on the stairs which almost had {C1:her/him} falling to the very bottom. Each time is more alarming than the last, though {C1:she/he} waves away my concern. \"It's just my aging bones,\" {C1:she/he} says dismissively. \"What's the alternative? That I stay in bed and never emerge?\"\\n\\nI can tell that {C1} is more terrified of {C1:her/his} situation than {C1:she/he} lets on, and I'm starting to wonder if the time will come when we #EMP do #! need to restrict {C1:her/his} movements for {C1:her/his} own good. ",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_C01"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1280.desc.withering_mind",
+      "version": "0",
+      "en_raw": "[ROOT.Char.GetPrimarySpouse.GetSheHe|U]'s been forgetting things... sometimes simple things, like where [ROOT.Char.GetPrimarySpouse.GetSheHe] left something, or the name of a courtier. Sometimes, however, I'll see [ROOT.Char.GetPrimarySpouse.GetHerHim] standing in a room, and it's clear from the fear on [ROOT.Char.GetPrimarySpouse.GetHerHis] face that [ROOT.Char.GetPrimarySpouse.GetSheHe]'s completely forgotten where [ROOT.Char.GetPrimarySpouse.GetSheHe] is. I've even caught [ROOT.Char.GetPrimarySpouse.GetHerHim] looking at me in a quiet panic, and I'm certain [ROOT.Char.GetPrimarySpouse.GetSheHe] doesn't know who #EMP I #! am!\\n\\n[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] has always recovered, however, but I'm starting to wonder if the day will come when [ROOT.Char.GetPrimarySpouse.GetSheHe] doesn't. ",
+      "tier": "T2",
+      "dsl_en": "{C1:she/he} been forgetting things... sometimes simple things, like where {C1:she/he} left something, or the name of a courtier. Sometimes, however, I'll see {C1:her/him} standing in a room, and it's clear from the fear on {C1:her/his} face that {C1:she/he} completely forgotten where {C1:she/he} is. I've even caught {C1:her/him} looking at me in a quiet panic, and I'm certain {C1:she/he} doesn't know who #EMP I #! am!\\n\\n{C1} has always recovered, however, but I'm starting to wonder if the day will come when {C1:she/he} doesn't. ",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_C01"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    },
+    {
+      "key": "lmf_spouse.1310.desc.mid",
+      "version": "0",
+      "en_raw": " and [ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip] turned to me suddenly and smiled.\\n\\n\"[good_child.GetSheHe|U]'s a good [good_child.Custom('GetLassLad')], isn't [good_child.GetSheHe]? A fine [good_child.Custom('GetDaughterSon')].\"\\n\\nI had to smile. \"That [good_child.GetSheHe] is.\"\\n\\n\"And we made [good_child.GetHerHim].\"\\n\\n",
+      "tier": "T2",
+      "dsl_en": " and {C1} turned to me suddenly and smiled.\\n\\n\"{Q1:she/he} a good {F1:lass/lad}, isn't {Q1:she/he}? A fine {F2:daughter/son}.\"\\n\\nI had to smile. \"That {Q1:she/he} is.\"\\n\\n\"And we made {Q1:her/him}.\"\\n\\n",
+      "tokens": {
+        "C1": {
+          "id": "C1",
+          "prefix": "C",
+          "subtype": "C_FirstName",
+          "raw_en": "[ROOT.Char.GetPrimarySpouse.GetFirstNameNoTooltip]",
+          "scope": "ROOT.Char.GetPrimarySpouse",
+          "method": "GetFirstNameNoTooltip",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": true,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "ROOT.Char.GetPrimarySpouse",
+            "method": "GetFirstNameNoTooltip",
+            "base_method": "GetFirstName",
+            "no_tooltip": true,
+            "no_format": false,
+            "possessive": false,
+            "fmt": ""
+          }
+        },
+        "F1": {
+          "id": "F1",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[good_child.Custom('GetLassLad')]",
+          "scope": "good_child",
+          "method": "Custom('GetLassLad')",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "good_child",
+            "method": "Custom('GetLassLad')",
+            "role": "GetLassLad",
+            "fmt": ""
+          }
+        },
+        "F2": {
+          "id": "F2",
+          "prefix": "F",
+          "subtype": "F_singular",
+          "raw_en": "[good_child.Custom('GetDaughterSon')]",
+          "scope": "good_child",
+          "method": "Custom('GetDaughterSon')",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": false,
+          "en_count": 1,
+          "meta": {
+            "scope": "good_child",
+            "method": "Custom('GetDaughterSon')",
+            "role": "GetDaughterSon",
+            "fmt": ""
+          }
+        },
+        "Q1": {
+          "id": "Q1",
+          "prefix": "Q",
+          "subtype": "Q_pronoun",
+          "raw_en": "[good_child.GetSheHe|U]'s",
+          "scope": "good_child",
+          "method": "",
+          "arg2": "",
+          "fmt": "",
+          "no_tooltip": false,
+          "no_format": false,
+          "possessive": false,
+          "optional": true,
+          "en_count": 1,
+          "meta": {
+            "char_you": false,
+            "hint": "she/he"
+          }
+        }
+      },
+      "scope_to_id": {
+        "ROOT.Char.GetPrimarySpouse": "C1",
+        "good_child": "Q1"
+      },
+      "comments": [
+        "# [FILE]: 00_lmfmod_l_english.yml [CAT]: DA_TRADURRE",
+        "# [MOTIVO]: CTRL_C05"
+      ],
+      "source_file": "00_lmfmod_l_english.yml",
+      "category": "DA_TRADURRE"
+    }
+  ]
+}

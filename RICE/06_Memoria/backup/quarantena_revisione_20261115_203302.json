@@ -1,0 +1,3895 @@
+{
+  "game_concept_niger_delta_craft_guilds_desc": {
+    "en": "Historically, [rulers|E] in the [GetGeographicalRegion('RICE_niger_delta_region').GetName] organized occupational guilds, such as artisanal guilds, under royal patronage to raise their status and control the economy, but in exchange provide these guilds with stable work and political influence.\\n\\nIf your [culture|E] has either the $tradition_RICE_kinship_based_craft_guilds_name$ or $tradition_RICE_ritual_hegemony_name$ [traditions|E], and you are a [dynast|E], you can take the [decision|E] to $RICE_niger_delta_form_craft_guilds$. There are four to choose from, each with their own requirements: Bronze Casters, Ironsmiths, Ivory and Wood Carvers, and Beadmakers.\\n\\nEach guild gives your [dynasty|E] a unique [modifier|E], and unlocks the [decision|E] to $RICE_niger_delta_commission_art_from_craft_guilds$ (depending on which guilds your [dynasty|E] has organized). Taking this [decision|E] will let you gain various [artifacts|E], some of which you can [reforge|E] into a [court_artifact|E].",
+    "it_corrupted": "Storicamente, i [rulers|E] nel [GetGeographicalRegion('RICE_niger_delta_region').GetName] organizzavano le corporazioni professionali, come quelle artigiane, sotto il patrocinio regale per elevare il proprio status e controllare l’economia, ma in cambio fornivano a queste corporazioni un lavoro stabile e un’influenza politica.\\n\\nSe la tua [culture|E] possiede la [tradition|E] $tradition_RICE_kinship_based_craft_guilds_name$ o la [tradition|E] $tradition_RICE_ritual_hegemony_name$, e tu sei un [dynast|E], puoi prendere la [decision|E] di $RICE_niger_delta_form_craft_guilds$. Ce ne sono quattro tra cui scegliere, ognuna con i propri requisiti: i Fonditori del Bronzo, i Fabbri del Ferro, gli Intagliatori dell’Avorio e del Legno e i Fabbricanti di Perle.\\n\\nOgni gilda fornisce alla tua [dynasty|E] un [modifier|E] unico, e sblocca la [decision|E] di $RICE_niger_delta_commission_art_from_craft_guilds$ (a seconda della gilda che la tua [dynasty|E] ha organizzato). Prendendo questa [decision|E] potrai ottenere diversi [artifacts|E], alcuni dei quali possono essere [reforge|E] in un [court_artifact|E].",
+    "errors": [
+      "Concordanza plurale Concept violata: EN '[traditions|E]' è plurale ma IT usa l'ID breve singolare '[tradition|E]'"
+    ],
+    "warnings": [
+      "Preposizione articolata 'nel' davanti a [GetGeographicalRegion('RICE_niger_delta_region').GetName] (rischio doppio articolo)",
+      "Concept aggiuntivo non presente in EN: CONCEPT:tradition",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "A 1 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "marc_hegion": {
+    "en": "Marc'hegion",
+    "it_corrupted": "Marc’hegion",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "A 1 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_north_atlantic_shielings_option_tooltip": {
+    "en": "#V #Bold Minimum Cost: @gold_icon! [EmptyScope.ScriptValue('RICE_greenland_support_large_cost')|0]#!#!\\n\\n$EFFECT_LIST_BULLET$Get [prestige_i|E]75 and [piety_i|E]75\\n$EFFECT_LIST_BULLET$Earn additional [gold_i|E] annually from [greenland_estates_long|E]\\n$EFFECT_LIST_BULLET$Increases the chances of success from [greenland_expeditions|E]\\n$EFFECT_LIST_BULLET$Improves [greenlands|E]  @RICE_greenland_resilience_icon! [greenland_resilience|E] by random amount between #V 1#! and #V [EmptyScope.ScriptValue('RICE_greenland_support_medium_bonus_value')|0]#!\\n$EFFECT_LIST_BULLET$Improves [greenlands|E] @RICE_greenland_networks_icon! [greenland_networks|E] by random amount between #V 1#! and #V [EmptyScope.ScriptValue('RICE_greenland_support_medium_bonus_value')|0]#!\\n$EFFECT_LIST_BULLET$If this [greenland_support|E] fails to arrive, [greenlands|E] @RICE_greenland_resilience_icon! [greenland_resilience|E] and @RICE_greenland_networks_icon! [greenland_networks|E] decrease by a random amount between #V 0#! and #V [EmptyScope.ScriptValue('RICE_greenland_support_small_bonus_value')|0]#!",
+    "it_corrupted": "#V #Bold Costo minimo: @gold_icon! [EmptyScope.ScriptValue('RICE_greenland_support_large_cost')|0]#!#!\\n\\n$EFFECT_LIST_BULLET$ Ottieni [prestige_i|E] 75 e [piety_i|E] 75\\n$EFFECT_LIST_BULLET$ Guadagna ulteriore [gold_i|E] annualmente dalle [greenland_estates_long|E]\\n$EFFECT_LIST_BULLET$ Aumenta le probabilità di successo delle [greenland_expeditions|E]\\n$EFFECT_LIST_BULLET$ Aumenta la @RICE_greenland_resilience_icon! [greenland_resilience|E] [greenlands|E] di una grande quantità casuale\\n$EFFECT_LIST_BULLET$ Se questo [greenland_support|E] non arriva, la @RICE_greenland_resilience_icon! [greenland_resilience|E] e i @RICE_greenland_networks_icon! [greenland_networks|E] [greenlands|E] diminuiranno di una quantità casuale compresa tra #V 0#! e #V [EmptyScope.ScriptValue('RICE_greenland_support_small_bonus_value')|0]#!",
+    "errors": [
+      "Icone @ disallineate: EN=['@RICE_greenland_networks_icon!', '@RICE_greenland_networks_icon!', '@RICE_greenland_resilience_icon!', '@RICE_greenland_resilience_icon!', '@gold_icon!'] vs IT=['@RICE_greenland_networks_icon!', '@RICE_greenland_resilience_icon!', '@RICE_greenland_resilience_icon!', '@gold_icon!']",
+      "Funzione Data System mancante o alterata: [EmptyScope.ScriptValue('RICE_greenland_support_medium_bonus_value')]",
+      "Funzione Data System mancante o alterata: [EmptyScope.ScriptValue('RICE_greenland_support_medium_bonus_value')]",
+      "Tag di stile diversi da EN: EN=['Bold', 'V', 'V', 'V', 'V', 'V', 'V', 'V'] IT=['Bold', 'V', 'V', 'V']"
+    ],
+    "warnings": [
+      "Formattatori o ripetizioni variabili $ diversi: EN=['$EFFECT_LIST_BULLET$', '$EFFECT_LIST_BULLET$', '$EFFECT_LIST_BULLET$', '$EFFECT_LIST_BULLET$', '$EFFECT_LIST_BULLET$', '$EFFECT_LIST_BULLET$'] vs IT=['$EFFECT_LIST_BULLET$', '$EFFECT_LIST_BULLET$', '$EFFECT_LIST_BULLET$', '$EFFECT_LIST_BULLET$', '$EFFECT_LIST_BULLET$']",
+      "Ripetizione funzione omessa in IT (già presente nella frase): [CONCEPT:greenland]",
+      "Ripetizione funzione omessa in IT (già presente nella frase): [CONCEPT:greenland_network]",
+      "Numero di a capo \\n diverso da EN"
+    ],
+    "file": "A 11 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_north_atlantic_greenland_expedition_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Expedition to the West",
+    "it_corrupted": "Spedizione a Ovest di [ACTIVITY.GetOwner.GetName]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 11 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bininj_pagan_fate_god_name_possessive": {
+    "en": "$bininj_pagan_good_god_mamaragan_possessive$",
+    "it_corrupted": "di Mamaragan",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bininj_pagan_good_god_mamaragan_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bininj_pagan_fertility_god_name_possessive": {
+    "en": "$bininj_pagan_good_god_mamaragan_possessive$",
+    "it_corrupted": "di Mamaragan",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bininj_pagan_good_god_mamaragan_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bininj_pagan_health_god_name_possessive": {
+    "en": "$bininj_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "del Djang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bininj_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bininj_pagan_household_god_name_possessive": {
+    "en": "$bininj_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "del Djang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bininj_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bininj_pagan_knowledge_god_name_possessive": {
+    "en": "$bininj_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "del Djang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bininj_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bininj_pagan_night_god_name_possessive": {
+    "en": "$bininj_pagan_good_god_wayarra_possessive$",
+    "it_corrupted": "dei wayarra",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bininj_pagan_good_god_wayarra_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bininj_pagan_positive_afterlife": {
+    "en": "$bininj_pagan_divine_realm$",
+    "it_corrupted": "la Dimora degli Spiriti",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bininj_pagan_divine_realm$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bininj_pagan_trickster_god_name_possessive": {
+    "en": "$bininj_pagan_devil_name_possessive$",
+    "it_corrupted": "del mimih",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bininj_pagan_devil_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bininj_pagan_war_god_name_possessive": {
+    "en": "$bininj_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "del Djang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bininj_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bininj_pagan_wealth_god_name_possessive": {
+    "en": "$bininj_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "del Djang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bininj_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_fate_god_name_possessive": {
+    "en": "$tiwi_pagan_good_god_purrukapali_possessive$",
+    "it_corrupted": "di Purrukapali",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_purrukapali_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_fertility_god_name_possessive": {
+    "en": "$tiwi_pagan_good_god_wuriupranala_possessive$",
+    "it_corrupted": "di Wuriupranala",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_wuriupranala_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_health_god_name_possessive": {
+    "en": "$tiwi_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "degli Antenati",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_high_god_name_alternate_possessive": {
+    "en": "$tiwi_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "degli Antenati",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_high_god_name_possessive": {
+    "en": "$tiwi_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "degli Antenati",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_household_god_name_possessive": {
+    "en": "$tiwi_pagan_good_god_bima_possessive$",
+    "it_corrupted": "di Bima",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_bima_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_knowledge_god_name_possessive": {
+    "en": "$tiwi_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "degli Antenati",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_night_god_name_possessive": {
+    "en": "$tiwi_pagan_good_god_japara_possessive$",
+    "it_corrupted": "di Japara",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_japara_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_positive_afterlife": {
+    "en": "$tiwi_pagan_divine_realm$",
+    "it_corrupted": "il Mondo degli Spiriti",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_divine_realm$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_trickster_god_name_possessive": {
+    "en": "$tiwi_pagan_devil_name_possessive$",
+    "it_corrupted": "del Mapurtiti",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_devil_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_war_god_name_possessive": {
+    "en": "$tiwi_pagan_good_god_purrukapali_possessive$",
+    "it_corrupted": "di Purrukapali",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_purrukapali_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_water_god_name_possessive": {
+    "en": "$tiwi_pagan_good_god_purrukapali_possessive$",
+    "it_corrupted": "di Purrukapali",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_purrukapali_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tiwi_pagan_wealth_god_name_possessive": {
+    "en": "$tiwi_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "degli Antenati",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tiwi_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_creator_god_name_possessive": {
+    "en": "$yolngu_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Barnumbirr",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_fate_god_name_possessive": {
+    "en": "$yolngu_pagan_good_god_djangkawu_possessive$",
+    "it_corrupted": "del Djang’kawu",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_good_god_djangkawu_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_fertility_god_name_possessive": {
+    "en": "$yolngu_pagan_good_god_rainbow_serpent_possessive$",
+    "it_corrupted": "di Julunggul",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_good_god_rainbow_serpent_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_health_god_name_possessive": {
+    "en": "$yolngu_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "del Wangarr",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_household_god_name_possessive": {
+    "en": "$yolngu_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "del Wangarr",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_knowledge_god_name_possessive": {
+    "en": "$yolngu_pagan_good_god_djangkawu_possessive$",
+    "it_corrupted": "del Djang’kawu",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_good_god_djangkawu_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_night_god_name_possessive": {
+    "en": "$yolngu_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Barnumbirr",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_trickster_god_name_possessive": {
+    "en": "$yolngu_pagan_devil_name_possessive$",
+    "it_corrupted": "del Mokuy",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_devil_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_war_god_name_possessive": {
+    "en": "$yolngu_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "del Wangarr",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_water_god_name_possessive": {
+    "en": "$yolngu_pagan_good_god_rainbow_serpent_possessive$",
+    "it_corrupted": "di Julunggul",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_good_god_rainbow_serpent_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yolngu_pagan_wealth_god_name_possessive": {
+    "en": "$yolngu_pagan_good_god_ancestors_possessive$",
+    "it_corrupted": "del Wangarr",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yolngu_pagan_good_god_ancestors_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "fiji_pagan_creator_god_name_possessive": {
+    "en": "$fiji_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Degei",
+    "errors": [
+      "Variabili $ disallineate: EN=['$fiji_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "fiji_pagan_death_deity_name_possessive": {
+    "en": "$fiji_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Degei",
+    "errors": [
+      "Variabili $ disallineate: EN=['$fiji_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "fiji_pagan_high_god_name_alternate_possessive": {
+    "en": "$fiji_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Degei",
+    "errors": [
+      "Variabili $ disallineate: EN=['$fiji_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "fiji_pagan_knowledge_god_name_possessive": {
+    "en": "$fiji_pagan_fate_god_name_possessive$",
+    "it_corrupted": "di Yanolop",
+    "errors": [
+      "Variabili $ disallineate: EN=['$fiji_pagan_fate_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "fiji_pagan_night_god_name_possessive": {
+    "en": "$fiji_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Degei",
+    "errors": [
+      "Variabili $ disallineate: EN=['$fiji_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "fiji_pagan_witchgodname_possessive": {
+    "en": "$fiji_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Degei",
+    "errors": [
+      "Variabili $ disallineate: EN=['$fiji_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yap_pagan_knowledge_god_name_possessive": {
+    "en": "$yap_pagan_fate_god_name_possessive$",
+    "it_corrupted": "di Yanolop",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yap_pagan_fate_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yap_pagan_night_god_name_possessive": {
+    "en": "$yap_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Yälfaath",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yap_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yap_pagan_positive_afterlife": {
+    "en": "$yap_pagan_divine_realm$",
+    "it_corrupted": "il Tharami",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yap_pagan_divine_realm$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yap_pagan_war_god_name_possessive": {
+    "en": "$yap_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Yälfaath",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yap_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yap_pagan_wealth_god_name_possessive": {
+    "en": "$yap_pagan_fertility_god_name_possessive$",
+    "it_corrupted": "di Taliiw Kan",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yap_pagan_fertility_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "oceanic_animism_pantheon_term_2": {
+    "en": "$oceanic_animism_pantheon_term$",
+    "it_corrupted": "nell’Atua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$oceanic_animism_pantheon_term$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "oceanic_animism_pantheon_term_3": {
+    "en": "$oceanic_animism_pantheon_term$",
+    "it_corrupted": "dell’Atua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$oceanic_animism_pantheon_term$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "abui_pagan_high_god_name_alternate_possessive": {
+    "en": "$abui_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Lamòling",
+    "errors": [
+      "Variabili $ disallineate: EN=['$abui_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "abui_pagan_knowledge_god_name_possessive": {
+    "en": "$abui_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Lamòling",
+    "errors": [
+      "Variabili $ disallineate: EN=['$abui_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "abui_pagan_night_god_name_possessive": {
+    "en": "$abui_pagan_devil_mon_mot_name_possessive$",
+    "it_corrupted": "di Mon Mot",
+    "errors": [
+      "Variabili $ disallineate: EN=['$abui_pagan_devil_mon_mot_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "abui_pagan_positive_afterlife": {
+    "en": "$abui_pagan_divine_realm$",
+    "it_corrupted": "la Terra del Lamòling",
+    "errors": [
+      "Variabili $ disallineate: EN=['$abui_pagan_divine_realm$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "abui_pagan_trickster_god_name_possessive": {
+    "en": "$abui_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Lamòling",
+    "errors": [
+      "Variabili $ disallineate: EN=['$abui_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "abui_pagan_war_god_name_possessive": {
+    "en": "$abui_pagan_devil_mon_mot_name_possessive$",
+    "it_corrupted": "di Mon Mot",
+    "errors": [
+      "Variabili $ disallineate: EN=['$abui_pagan_devil_mon_mot_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "abui_pagan_water_god_name_possessive": {
+    "en": "$abui_pagan_good_god_lamoling_servants_possessive$",
+    "it_corrupted": "dei Servitori di Lamòling",
+    "errors": [
+      "Variabili $ disallineate: EN=['$abui_pagan_good_god_lamoling_servants_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "abui_witchgodname_possessive": {
+    "en": "$abui_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Lamòling",
+    "errors": [
+      "Variabili $ disallineate: EN=['$abui_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "biak_pagan_positive_afterlife": {
+    "en": "$biak_pagan_divine_realm$",
+    "it_corrupted": "il Sornduka",
+    "errors": [
+      "Variabili $ disallineate: EN=['$biak_pagan_divine_realm$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "biak_pagan_war_god_name_possessive": {
+    "en": "$biak_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Manarmakeri",
+    "errors": [
+      "Variabili $ disallineate: EN=['$biak_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "fakfak_pagan_positive_afterlife": {
+    "en": "$fakfak_pagan_divine_realm$",
+    "it_corrupted": "il Paradiso",
+    "errors": [
+      "Variabili $ disallineate: EN=['$fakfak_pagan_divine_realm$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tehit_pagan_positive_afterlife": {
+    "en": "$tehit_pagan_divine_realm$",
+    "it_corrupted": "il Mlfitain",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tehit_pagan_divine_realm$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "semang_pagan_fertility_god_name_possessive": {
+    "en": "$semang_pagan_creator_god_name_possessive$",
+    "it_corrupted": "di Manoij",
+    "errors": [
+      "Variabili $ disallineate: EN=['$semang_pagan_creator_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "semang_pagan_health_god_name_possessive": {
+    "en": "$semang_pagan_creator_god_name_possessive$",
+    "it_corrupted": "di Manoij",
+    "errors": [
+      "Variabili $ disallineate: EN=['$semang_pagan_creator_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "semang_pagan_household_god_name_possessive": {
+    "en": "$semang_pagan_creator_god_name_possessive$",
+    "it_corrupted": "di Manoij",
+    "errors": [
+      "Variabili $ disallineate: EN=['$semang_pagan_creator_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "semang_pagan_night_god_name_possessive": {
+    "en": "$semang_pagan_trickster_god_name_possessive$",
+    "it_corrupted": "di Karey",
+    "errors": [
+      "Variabili $ disallineate: EN=['$semang_pagan_trickster_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "semang_pagan_war_god_name_possessive": {
+    "en": "$semang_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Karey",
+    "errors": [
+      "Variabili $ disallineate: EN=['$semang_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "semang_pagan_water_god_name_possessive": {
+    "en": "$semang_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Karey",
+    "errors": [
+      "Variabili $ disallineate: EN=['$semang_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "senoi_pagan_fertility_god_name_possessive": {
+    "en": "$senoi_pagan_good_god_possessive$",
+    "it_corrupted": "degli Spiriti Amichevoli",
+    "errors": [
+      "Variabili $ disallineate: EN=['$senoi_pagan_good_god_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "senoi_pagan_household_god_name_possessive": {
+    "en": "$senoi_pagan_good_god_possessive$",
+    "it_corrupted": "degli Spiriti Amichevoli",
+    "errors": [
+      "Variabili $ disallineate: EN=['$senoi_pagan_good_god_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "senoi_pagan_knowledge_god_name_possessive": {
+    "en": "$senoi_pagan_fate_god_name_possessive$",
+    "it_corrupted": "di Naga",
+    "errors": [
+      "Variabili $ disallineate: EN=['$senoi_pagan_fate_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "senoi_pagan_positive_afterlife": {
+    "en": "$senoi_pagan_divine_realm$",
+    "it_corrupted": "l’Oos Nyeng",
+    "errors": [
+      "Variabili $ disallineate: EN=['$senoi_pagan_divine_realm$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "senoi_pagan_trickster_god_name_possessive": {
+    "en": "$senoi_pagan_devil_name_possessive$",
+    "it_corrupted": "degli Spiriti Ostili",
+    "errors": [
+      "Variabili $ disallineate: EN=['$senoi_pagan_devil_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "senoi_pagan_water_god_name_possessive": {
+    "en": "$senoi_pagan_good_god_possessive$",
+    "it_corrupted": "degli Spiriti Amichevoli",
+    "errors": [
+      "Variabili $ disallineate: EN=['$senoi_pagan_good_god_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bahnar_pagan_creator_god_name_possessive": {
+    "en": "$bahnar_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Bok Kei Dei e Yă Kuh Keh",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bahnar_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bahnar_pagan_death_name_possessive": {
+    "en": "$bahnar_pagan_devil_name_possessive$",
+    "it_corrupted": "di O Ma Lai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bahnar_pagan_devil_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bahnar_pagan_fate_god_name_possessive": {
+    "en": "$bahnar_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Bok Kei Dei e Yă Kuh Keh",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bahnar_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bahnar_pagan_high_god_name_alternate_possessive": {
+    "en": "$bahnar_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Bok Kei Dei e Yă Kuh Keh",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bahnar_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bahnar_pagan_knowledge_god_name_possessive": {
+    "en": "$bahnar_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Bok Kei Dei e Yă Kuh Keh",
+    "errors": [
+      "Variabili $ disallineate: EN=['$bahnar_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bahnar_pagan_the_yangs_2": {
+    "en": "$religion_the_yangs$",
+    "it_corrupted": "negli Yang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$religion_the_yangs$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "bahnar_pagan_the_yangs_3": {
+    "en": "$religion_the_yangs$",
+    "it_corrupted": "degli Yang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$religion_the_yangs$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "khasi_animism_religious_symbol_2": {
+    "en": "$khasi_animism_religious_symbol$",
+    "it_corrupted": "nel Gallo",
+    "errors": [
+      "Variabili $ disallineate: EN=['$khasi_animism_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "khasi_animism_religious_symbol_3": {
+    "en": "$khasi_animism_religious_symbol$",
+    "it_corrupted": "del Gallo",
+    "errors": [
+      "Variabili $ disallineate: EN=['$khasi_animism_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "wa_animism_creator_god_name_possessive": {
+    "en": "$wa_animism_high_god_name_possessive$",
+    "it_corrupted": "di Mujij",
+    "errors": [
+      "Variabili $ disallineate: EN=['$wa_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "wa_animism_fertility_god_name_possessive": {
+    "en": "$wa_animism_high_god_name_possessive$",
+    "it_corrupted": "di Mujij",
+    "errors": [
+      "Variabili $ disallineate: EN=['$wa_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "wa_animism_health_god_name_possessive": {
+    "en": "$wa_animism_high_god_name_possessive$",
+    "it_corrupted": "di Mujij",
+    "errors": [
+      "Variabili $ disallineate: EN=['$wa_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "wa_animism_house_of_worship_2": {
+    "en": "$wa_animism_house_of_worship$",
+    "it_corrupted": "nel Nyiex Moeg",
+    "errors": [
+      "Variabili $ disallineate: EN=['$wa_animism_house_of_worship$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "wa_animism_house_of_worship_3": {
+    "en": "$wa_animism_house_of_worship$",
+    "it_corrupted": "del Nyiex Moeg",
+    "errors": [
+      "Variabili $ disallineate: EN=['$wa_animism_house_of_worship$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "wa_animism_household_god_name_possessive": {
+    "en": "$wa_animism_high_god_name_possessive$",
+    "it_corrupted": "di Mujij",
+    "errors": [
+      "Variabili $ disallineate: EN=['$wa_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "wa_animism_knowledge_god_name_possessive": {
+    "en": "$wa_animism_high_god_name_possessive$",
+    "it_corrupted": "di Mujij",
+    "errors": [
+      "Variabili $ disallineate: EN=['$wa_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "wa_animism_religious_symbol_2": {
+    "en": "$wa_animism_religious_symbol$",
+    "it_corrupted": "nel Buffalo",
+    "errors": [
+      "Variabili $ disallineate: EN=['$wa_animism_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "wa_animism_religious_symbol_3": {
+    "en": "$wa_animism_religious_symbol$",
+    "it_corrupted": "del Buffalo",
+    "errors": [
+      "Variabili $ disallineate: EN=['$wa_animism_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "wa_animism_wealth_god_name_possessive": {
+    "en": "$wa_animism_high_god_name_possessive$",
+    "it_corrupted": "di Mujij",
+    "errors": [
+      "Variabili $ disallineate: EN=['$wa_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "austronesian_creator_god_name_possessive": {
+    "en": "$austronesian_high_god_name_possessive$",
+    "it_corrupted": "di Bathala",
+    "errors": [
+      "Variabili $ disallineate: EN=['$austronesian_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "austronesian_knowledge_god_name_possessive": {
+    "en": "$austronesian_high_god_name_possessive$",
+    "it_corrupted": "di Bathala",
+    "errors": [
+      "Variabili $ disallineate: EN=['$austronesian_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "batak_health_god_name_possessive": {
+    "en": "$batak_high_god_name_possessive$",
+    "it_corrupted": "di Mulajadi Nabolon",
+    "errors": [
+      "Variabili $ disallineate: EN=['$batak_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kadai_creator_god_name_possessive": {
+    "en": "$kadai_high_god_name_possessive$",
+    "it_corrupted": "di Kadai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kadai_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kadai_fertility_god_name_possessive": {
+    "en": "$kadai_high_god_name_possessive$",
+    "it_corrupted": "di Kadai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kadai_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kadai_health_god_name_possessive": {
+    "en": "$kadai_high_god_name_possessive$",
+    "it_corrupted": "di Kadai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kadai_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kadai_household_god_name_possessive": {
+    "en": "$kadai_high_god_name_possessive$",
+    "it_corrupted": "di Kadai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kadai_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kadai_knowledge_god_name_possessive": {
+    "en": "$kadai_high_god_name_possessive$",
+    "it_corrupted": "di Kadai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kadai_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kadai_night_god_name_possessive": {
+    "en": "$kadai_trickster_god_name_possessive$",
+    "it_corrupted": "del Padre Cielo",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kadai_trickster_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kadai_war_god_name_possessive": {
+    "en": "$kadai_high_god_name_possessive$",
+    "it_corrupted": "di Kadai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kadai_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kadai_water_god_name_possessive": {
+    "en": "$kadai_high_god_name_possessive$",
+    "it_corrupted": "di Kadai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kadai_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kadai_wealth_god_name_possessive": {
+    "en": "$kadai_high_god_name_possessive$",
+    "it_corrupted": "di Kadai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kadai_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "malayic_fate_god_name_possessive": {
+    "en": "$malayic_high_god_name_alternate_possessive$",
+    "it_corrupted": "di Yang Maha Kuasa",
+    "errors": [
+      "Variabili $ disallineate: EN=['$malayic_high_god_name_alternate_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "malayic_fertility_god_name_possessive": {
+    "en": "$malayic_health_god_name_possessive$",
+    "it_corrupted": "di Dewi Asri",
+    "errors": [
+      "Variabili $ disallineate: EN=['$malayic_health_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "malayic_household_god_name_possessive": {
+    "en": "$malayic_high_god_name_possessive$",
+    "it_corrupted": "di Sang Hyang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$malayic_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "malayic_knowledge_god_name_possessive": {
+    "en": "$malayic_high_god_name_alternate_possessive$",
+    "it_corrupted": "di Yang Maha Kuasa",
+    "errors": [
+      "Variabili $ disallineate: EN=['$malayic_high_god_name_alternate_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "malayic_night_god_name_possessive": {
+    "en": "$malayic_trickster_god_name_possessive$",
+    "it_corrupted": "di Orang Bunian",
+    "errors": [
+      "Variabili $ disallineate: EN=['$malayic_trickster_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "malayic_war_god_name_possessive": {
+    "en": "$malayic_high_god_name_possessive$",
+    "it_corrupted": "di Sang Hyang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$malayic_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "malayic_wealth_god_name_possessive": {
+    "en": "$malayic_high_god_name_possessive$",
+    "it_corrupted": "di Sang Hyang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$malayic_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_creator_god_name_possessive": {
+    "en": "$mentawai_animism_health_god_name_possessive$",
+    "it_corrupted": "di Tai Kalelu",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_health_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_fate_god_name_possessive": {
+    "en": "$mentawai_animism_high_god_name_alternate_possessive$",
+    "it_corrupted": "di Tai Kamanua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_high_god_name_alternate_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_fertility_god_name_possessive": {
+    "en": "$mentawai_animism_health_god_name_possessive$",
+    "it_corrupted": "di Tai Kalelu",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_health_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_household_god_name_possessive": {
+    "en": "$mentawai_animism_high_god_name_possessive$",
+    "it_corrupted": "di Tai Kamanua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_knowledge_god_name_possessive": {
+    "en": "$mentawai_animism_high_god_name_alternate_possessive$",
+    "it_corrupted": "di Tai Kamanua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_high_god_name_alternate_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_negative_afterlife": {
+    "en": "$mentawai_animism_afterlife$",
+    "it_corrupted": "l’Ulaumanua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_night_god_name_possessive": {
+    "en": "$mentawai_animism_trickster_god_name_possessive$",
+    "it_corrupted": "di Sanitu",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_trickster_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_positive_afterlife": {
+    "en": "$mentawai_animism_afterlife$",
+    "it_corrupted": "l’Ulaumanua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_war_god_name_possessive": {
+    "en": "$mentawai_animism_high_god_name_possessive$",
+    "it_corrupted": "di Tai Kamanua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_wealth_god_name_possessive": {
+    "en": "$mentawai_animism_high_god_name_possessive$",
+    "it_corrupted": "di Tai Kamanua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "mentawai_animism_witch_god_name_possessive": {
+    "en": "$mentawai_animism_high_god_name_alternate_possessive$",
+    "it_corrupted": "di Tai Kamanua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$mentawai_animism_high_god_name_alternate_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nias_animism_divine_realm": {
+    "en": "$nias_animism_afterlife$",
+    "it_corrupted": "il Tetehöli Ana’a",
+    "errors": [
+      "Variabili $ disallineate: EN=['$nias_animism_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nias_animism_fate_god_name_possessive": {
+    "en": "$nias_animism_high_god_name_alternate_possessive$",
+    "it_corrupted": "di Aloloa Nangi",
+    "errors": [
+      "Variabili $ disallineate: EN=['$nias_animism_high_god_name_alternate_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nias_animism_fertility_god_name_possessive": {
+    "en": "$nias_animism_high_god_name_possessive$",
+    "it_corrupted": "di Lowalangi",
+    "errors": [
+      "Variabili $ disallineate: EN=['$nias_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nias_animism_household_god_name_possessive": {
+    "en": "$nias_animism_high_god_name_possessive$",
+    "it_corrupted": "di Lowalangi",
+    "errors": [
+      "Variabili $ disallineate: EN=['$nias_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nias_animism_knowledge_god_name_possessive": {
+    "en": "$nias_animism_high_god_name_alternate_possessive$",
+    "it_corrupted": "di Aloloa Nangi",
+    "errors": [
+      "Variabili $ disallineate: EN=['$nias_animism_high_god_name_alternate_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nias_animism_negative_afterlife": {
+    "en": "$nias_animism_afterlife$",
+    "it_corrupted": "del Tetehöli Ana’a",
+    "errors": [
+      "Variabili $ disallineate: EN=['$nias_animism_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nias_animism_night_god_name_possessive": {
+    "en": "$nias_animism_trickster_god_name_possessive$",
+    "it_corrupted": "di Sowanua",
+    "errors": [
+      "Variabili $ disallineate: EN=['$nias_animism_trickster_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nias_animism_positive_afterlife": {
+    "en": "$nias_animism_afterlife$",
+    "it_corrupted": "nel Tetehöli Ana’a",
+    "errors": [
+      "Variabili $ disallineate: EN=['$nias_animism_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nias_animism_wealth_god_name_possessive": {
+    "en": "$nias_animism_high_god_name_possessive$",
+    "it_corrupted": "di Lowalangi",
+    "errors": [
+      "Variabili $ disallineate: EN=['$nias_animism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "jatisunda_fate_god_name_possessive": {
+    "en": "$jatisunda_creator_god_name_possessive$",
+    "it_corrupted": "di Sunan Ambu",
+    "errors": [
+      "Variabili $ disallineate: EN=['$jatisunda_creator_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "jatisunda_household_god_name_possessive": {
+    "en": "$jatisunda_wealth_god_name_possessive$",
+    "it_corrupted": "di Ki Sadana",
+    "errors": [
+      "Variabili $ disallineate: EN=['$jatisunda_wealth_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "jatisunda_knowledge_god_name_possessive": {
+    "en": "$jatisunda_high_god_name_possessive$",
+    "it_corrupted": "di Sang Hyang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$jatisunda_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "jatisunda_night_god_name_possessive": {
+    "en": "$jatisunda_devil_name_possessive$",
+    "it_corrupted": "di Ranjing",
+    "errors": [
+      "Variabili $ disallineate: EN=['$jatisunda_devil_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "jatisunda_trickster_god_name_possessive": {
+    "en": "$jatisunda_devil_name_possessive$",
+    "it_corrupted": "di Ranjing",
+    "errors": [
+      "Variabili $ disallineate: EN=['$jatisunda_devil_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "jatisunda_war_god_name_possessive": {
+    "en": "$jatisunda_high_god_name_possessive$",
+    "it_corrupted": "di Sang Hyang",
+    "errors": [
+      "Variabili $ disallineate: EN=['$jatisunda_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "jatisunda_water_god_name_possessive": {
+    "en": "$jatisunda_health_god_name_possessive$",
+    "it_corrupted": "di Ni Pauhaci",
+    "errors": [
+      "Variabili $ disallineate: EN=['$jatisunda_health_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_creator_god_name_possessive": {
+    "en": "$javanist_high_god_name_possessive$",
+    "it_corrupted": "della Madre Terra",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanist_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_desc": {
+    "en": "$javanese_religion_desc$",
+    "it_corrupted": "Definite comunemente dalla venerazione per la natura, dal culto degli antenati e dalla credenza negli spiriti, molte fedi native sono considerate varie forme di paganesimo.",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanese_religion_desc$'] vs IT=[]"
+    ],
+    "warnings": [
+      "Punteggiatura finale disallineata: EN='nessuna' vs IT='.'"
+    ],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_fertility_god_name_possessive": {
+    "en": "$javanist_high_god_name_possessive$",
+    "it_corrupted": "della Madre Terra",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanist_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_health_god_name_possessive": {
+    "en": "$javanist_high_god_name_possessive$",
+    "it_corrupted": "della Madre Terra",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanist_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_household_god_name_possessive": {
+    "en": "$javanist_high_god_name_possessive$",
+    "it_corrupted": "della Madre Terra",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanist_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_knowledge_god_name_possessive": {
+    "en": "$javanist_high_god_name_possessive$",
+    "it_corrupted": "della Madre Terra",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanist_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_night_god_name_possessive": {
+    "en": "$javanist_trickster_god_name_possessive$",
+    "it_corrupted": "del Padre Cielo",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanist_trickster_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_old_desc": {
+    "en": "$javanese_religion_desc$",
+    "it_corrupted": "Definite comunemente dalla venerazione per la natura, dal culto degli antenati e dalla credenza negli spiriti, molte fedi native sono considerate varie forme di paganesimo.",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanese_religion_desc$'] vs IT=[]"
+    ],
+    "warnings": [
+      "Punteggiatura finale disallineata: EN='nessuna' vs IT='.'"
+    ],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_war_god_name_possessive": {
+    "en": "$javanist_high_god_name_possessive$",
+    "it_corrupted": "della Madre Terra",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanist_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_water_god_name_possessive": {
+    "en": "$javanist_high_god_name_possessive$",
+    "it_corrupted": "della Madre Terra",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanist_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "javanist_wealth_god_name_possessive": {
+    "en": "$javanist_high_god_name_possessive$",
+    "it_corrupted": "della Madre Terra",
+    "errors": [
+      "Variabili $ disallineate: EN=['$javanist_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "marapu_high_god_name_alternate_possessive": {
+    "en": "$marapu_high_god_name_possessive$",
+    "it_corrupted": "di Ina Kalada e Ama Kalada",
+    "errors": [
+      "Variabili $ disallineate: EN=['$marapu_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "marapu_pantheon_term_2": {
+    "en": "$marapu_pantheon_term$",
+    "it_corrupted": "negli Antenati",
+    "errors": [
+      "Variabili $ disallineate: EN=['$marapu_pantheon_term$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "marapu_pantheon_term_3": {
+    "en": "$marapu_pantheon_term$",
+    "it_corrupted": "degli Antenati",
+    "errors": [
+      "Variabili $ disallineate: EN=['$marapu_pantheon_term$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "papuan_creator_god_name_possessive": {
+    "en": "$papuan_high_god_name_possessive$",
+    "it_corrupted": "del Signore dei Cieli",
+    "errors": [
+      "Variabili $ disallineate: EN=['$papuan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "papuan_fate_god_name_possessive": {
+    "en": "$papuan_high_god_name_possessive$",
+    "it_corrupted": "del Signore dei Cieli",
+    "errors": [
+      "Variabili $ disallineate: EN=['$papuan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tagai_creator_god_name_possessive": {
+    "en": "$tagai_high_god_name_possessive$",
+    "it_corrupted": "di Tagai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tagai_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "tagai_fate_god_name_possessive": {
+    "en": "$tagai_high_god_name_possessive$",
+    "it_corrupted": "di Tagai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$tagai_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "sarnaism_house_of_worship_2": {
+    "en": "$sarnaism_house_of_worship$",
+    "it_corrupted": "nel Sarna",
+    "errors": [
+      "Variabili $ disallineate: EN=['$sarnaism_house_of_worship$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "sarnaism_house_of_worship_3": {
+    "en": "$sarnaism_house_of_worship$",
+    "it_corrupted": "del Sarna",
+    "errors": [
+      "Variabili $ disallineate: EN=['$sarnaism_house_of_worship$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "sarnaism_religious_symbol_2": {
+    "en": "$sarnaism_religious_symbol$",
+    "it_corrupted": "nell’Albero di Sal",
+    "errors": [
+      "Variabili $ disallineate: EN=['$sarnaism_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "sarnaism_religious_symbol_3": {
+    "en": "$sarnaism_religious_symbol$",
+    "it_corrupted": "dell’Albero di Sal",
+    "errors": [
+      "Variabili $ disallineate: EN=['$sarnaism_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "sarnaism_religious_text_2": {
+    "en": "$sarnaism_religious_symbol$",
+    "it_corrupted": "nelle storie sacre",
+    "errors": [
+      "Variabili $ disallineate: EN=['$sarnaism_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "sarnaism_religious_text_3": {
+    "en": "$sarnaism_religious_symbol$",
+    "it_corrupted": "delle storie sacre",
+    "errors": [
+      "Variabili $ disallineate: EN=['$sarnaism_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_fate_god_name_possessive": {
+    "en": "$embera_pagan_good_god_jai_possessive$",
+    "it_corrupted": "di Jai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_good_god_jai_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_fertility_god_name_possessive": {
+    "en": "$embera_pagan_good_god_awena_possessive$",
+    "it_corrupted": "di Awena",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_good_god_awena_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_health_god_name_possessive": {
+    "en": "$embera_pagan_good_god_jai_possessive$",
+    "it_corrupted": "di Jai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_good_god_jai_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_household_god_name_possessive": {
+    "en": "$embera_pagan_good_god_jai_possessive$",
+    "it_corrupted": "di Jai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_good_god_jai_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_knowledge_god_name_possessive": {
+    "en": "$embera_pagan_good_god_jai_possessive$",
+    "it_corrupted": "di Jai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_good_god_jai_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_night_god_name_possessive": {
+    "en": "$embera_pagan_good_god_jedeko_possessive$",
+    "it_corrupted": "di Jedeko",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_good_god_jedeko_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_positive_afterlife": {
+    "en": "$embera_pagan_divine_realm$",
+    "it_corrupted": "il Mondo delle Cose Blu",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_divine_realm$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_trickster_god_name_possessive": {
+    "en": "$embera_pagan_devil_name_possessive$",
+    "it_corrupted": "di Tutuicá",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_devil_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_war_god_name_possessive": {
+    "en": "$embera_pagan_good_god_jai_possessive$",
+    "it_corrupted": "di Jai",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_good_god_jai_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_water_god_name_possessive": {
+    "en": "$embera_pagan_good_god_betenabe_possessive$",
+    "it_corrupted": "di Betenabe",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_good_god_betenabe_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "embera_pagan_wealth_god_name_possessive": {
+    "en": "$embera_pagan_good_god_betenabe_possessive$",
+    "it_corrupted": "di Betenabe",
+    "errors": [
+      "Variabili $ disallineate: EN=['$embera_pagan_good_god_betenabe_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_aachen_hot_springs_visit_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Visit to the Hot Springs of Aachen",
+    "it_corrupted": "Visita alle sorgenti termali di Aquisgrana di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_aachen_pilgrimage_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Pilgrimage to Aachen",
+    "it_corrupted": "Pellegrinaggio ad Aquisgrana di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_venerate_ancestors_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Ceremony to Venerate the Ancestors",
+    "it_corrupted": "Cerimonia di [ACTIVITY.GetOwner.GetName|U] per venerare gli antenati",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_visit_tapama_djenepo_tomb_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Visit to the Tomb of Tapama Djenepo",
+    "it_corrupted": "Visita di [ACTIVITY.GetOwner.GetName|U] alla Tomba di Tapama Djenepo",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_tro_breizh_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U]'s Pilgrimage to Seven Cities in Brittany",
+    "it_corrupted": "Pellegrinaggio di [ACTIVITY.GetOwner.GetName|U] alle Sette città della Bretagna",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_attend_mostra_of_thymiana_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Trip to Celebrate the Mostra of Thymiana",
+    "it_corrupted": "Viaggio di [ACTIVITY.GetOwner.GetName|U] per celebrare la Mostra di Thymiana",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_chios_patmos_pilgrimage_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Pilgrimage to the Cave of the Apocalypse in Patmos",
+    "it_corrupted": "Pellegrinaggio di [ACTIVITY.GetOwner.GetName|U] alla Grotta dell’Apocalisse di Patmos",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_galicia_compose_cantiga_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Break to Focus on Composing a Cantiga",
+    "it_corrupted": "Sosta di [ACTIVITY.GetOwner.GetName|U] per concentrarsi sulla composizione di una Cantiga",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_granada_alhambra_comares_baths_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Visit to the Comares Baths",
+    "it_corrupted": "Visita alle Terme di Comares di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_granada_alhambra_gardens_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Tour of the Alhambra's Gardens",
+    "it_corrupted": "Visita dei giardini dell’Alhambra di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_granada_munya_vacation_group_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Group Vacation at a Munya",
+    "it_corrupted": "Vacanza di gruppo presso una Munya di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_granada_munya_vacation_private_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Private Vacation at a Munya",
+    "it_corrupted": "Vacanza privata presso una Munya di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "granada.0073.desc": {
+    "en": "All good things have come to an end. While the last few days at my #italic munya#! have been quite fun, I and the others who have joined [host.GetTitledFirstName] at [host.GetHerHis] #italic munya#! for many days of relaxation and leisure have to return to our daily lives at some point. We had a great final banquet last night, and now, on this fine, beautiful morning, we must depart.\\n\\nNonetheless, I know we all had a great time, and it was a nice diversion from the stresses of daily life.",
+    "it_corrupted": "Tutte le cose belle finiscono. Sebbene gli ultimi giorni nella #italic munya#! di [host.GetTitledFirstName] siano stati piuttosto divertenti, io e gli altri ospiti che abbiamo goduto di molti giorni di riposo e di svago, a un certo punto dobbiamo ritornare alla nostra vita quotidiana. Ieri sera abbiamo partecipato a un grande banchetto finale e ora, in questa bella mattinata, dobbiamo ripartire.\\n\\nTuttavia, so che ci siamo divertiti tutti e che è stato un bel diversivo dallo stress della vita quotidiana.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['italic', 'italic'] IT=['italic']"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_harran_make_offerings_to_moon_temple_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U]'s Worship at the Moon Temple",
+    "it_corrupted": "Adorazione al Tempio della Luna di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_semitic_praying_to_a_planet_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U]'s Prayers to the Sacred Luminaries",
+    "it_corrupted": "Preghiere alle Sacre Luminarie di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_dualist_baptism_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Gnostic Baptism Ritual",
+    "it_corrupted": "Rituale del Battesimo Gnostico di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_khuzestan_tomb_of_daniel_pilgrimage_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Pilgrimage to the Tomb of Daniel in Šuš",
+    "it_corrupted": "Pellegrinaggio di [ACTIVITY.GetOwner.GetName|U] alla Tomba di Daniele a Šuš",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_mandaean_parwanaya_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Parwanaya Festival",
+    "it_corrupted": "Festa di Parwanaya di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_yazata_worship_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Yazata Worship Ceremony",
+    "it_corrupted": "Cerimonia di Adorazione Yazata di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "khwarezm.0012.desc": {
+    "en": "We [ROOT.Char.GetCulture.GetCollectiveNoun] have traditionally built and maintained a distinct style of #italic kalas#! to protect ourselves, and facilitate growth and trade in our homelands. These sites are a hybrid of settlement, fortress, and agricultural farmland, and they are important in ensuring the continued prosperity of [ROOT.Char.GetPrimaryTitle.GetName].\\n\\nAnyways, I have given the order for various #italic kalas#! in my domains to be reinforced through various means. Some will receive repairs and other maintenance work. Others will be renovated or even expanded upon. Even less well-defended areas may see the construction of new #italica kala#! structures.",
+    "it_corrupted": "Noi [ROOT.Char.GetCulture.GetCollectiveNoun] abbiamo tradizionalmente costruito e mantenuto uno stile distinto di #italic kala#! per proteggerci e facilitare la crescita e il commercio nelle nostre terre d’origine. Questi siti sono un ibrido di insediamento, fortezza e terreno agricolo e sono importanti per garantire la continua prosperità di [ROOT.Char.GetPrimaryTitle.GetName].\\n\\nIn ogni caso, ho dato l’ordine di rinforzare vari #italic kala#! nei miei domini attraverso vari mezzi. Alcuni riceveranno riparazioni e altri lavori di manutenzione. Altri verranno rinnovati o addirittura ampliati. Anche le zone meno difese potranno vedere la costruzione di nuove strutture #italic kala#!.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['italic', 'italic', 'italica'] IT=['italic', 'italic', 'italic']"
+    ],
+    "warnings": [
+      "Preposizione semplice 'di' davanti a funzione titolo articolata [ROOT.Char.GetPrimaryTitle.GetName] (genera costrutto sgrammaticato come 'di il Re')"
+    ],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_magadha_convert_rajgir_hot_springs_effect_tooltip_1.buddhist": {
+    "en": "Buddhist [rulers|E] who [decide|E] to go to the [hot_springs_of_rajgir|E] will now receive the [GetModifier('RICE_magadha_rajgir_bonus_buddhist').GetNameWithTooltip] [character_modifier|E] when doing so.",
+    "it_corrupted": "I [Concept('ruler', 'governanti')|E] buddisti che decidono di andare alle [hot_springs_of_rajgir|E] riceveranno ora il [character_modifier|E] [GetModifier('RICE_magadha_rajgir_bonus_buddhist').GetNameWithTooltip] quando lo faranno.",
+    "errors": [
+      "Funzione Data System mancante o alterata: [CONCEPT:decide]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_magadha_convert_rajgir_hot_springs_effect_tooltip_1.hindu": {
+    "en": "Hindu [rulers|E] who [decide|E] to go to the [hot_springs_of_rajgir|E] will now receive the [GetModifier('RICE_magadha_rajgir_bonus_hindu').GetNameWithTooltip] [character_modifier|E] when doing so.",
+    "it_corrupted": "I [Concept('ruler', 'governanti')|E] induisti che decidono di andare alle [hot_springs_of_rajgir|E] riceveranno ora il [character_modifier|E] [GetModifier('RICE_magadha_rajgir_bonus_hindu').GetNameWithTooltip] quando lo faranno.",
+    "errors": [
+      "Funzione Data System mancante o alterata: [CONCEPT:decide]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_magadha_convert_rajgir_hot_springs_effect_tooltip_1.jain": {
+    "en": "Jain [rulers|E] who [decide|E] to go to the [hot_springs_of_rajgir|E] will now receive the [GetModifier('RICE_magadha_rajgir_bonus_jain').GetNameWithTooltip] [character_modifier|E] when doing so.",
+    "it_corrupted": "I [Concept('ruler', 'governanti')|E] giainisti che decidono di andare alle [hot_springs_of_rajgir|E] riceveranno ora il [character_modifier|E] [GetModifier('RICE_magadha_rajgir_bonus_jain').GetNameWithTooltip] quando lo faranno.",
+    "errors": [
+      "Funzione Data System mancante o alterata: [CONCEPT:decide]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_magadha_convert_rajgir_hot_springs_effect_tooltip_2.buddhist": {
+    "en": "Buddhist [rulers|E] who [decide|E] to go to the [hot_springs_of_rajgir|E] will #N no longer#! receive the [GetModifier('RICE_magadha_rajgir_bonus_buddhist').GetNameWithTooltip] [character_modifier|E] when doing so.",
+    "it_corrupted": "I [Concept('ruler', 'governanti')|E] buddisti che decidono di andare alle [hot_springs_of_rajgir|E] #N non riceveranno più#! il [character_modifier|E] [GetModifier('RICE_magadha_rajgir_bonus_buddhist').GetNameWithTooltip] quando lo faranno.",
+    "errors": [
+      "Funzione Data System mancante o alterata: [CONCEPT:decide]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_magadha_convert_rajgir_hot_springs_effect_tooltip_2.hindu": {
+    "en": "Hindu [rulers|E] who [decide|E] to go to the [hot_springs_of_rajgir|E] will #N no longer#! receive the [GetModifier('RICE_magadha_rajgir_bonus_hindu').GetNameWithTooltip] [character_modifier|E] when doing so.",
+    "it_corrupted": "I [Concept('ruler', 'governanti')|E] induisti che decidono di andare alle [hot_springs_of_rajgir|E] #N non riceveranno più#! il [character_modifier|E] [GetModifier('RICE_magadha_rajgir_bonus_hindu').GetNameWithTooltip] quando lo faranno.",
+    "errors": [
+      "Funzione Data System mancante o alterata: [CONCEPT:decide]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_magadha_convert_rajgir_hot_springs_effect_tooltip_2.jain": {
+    "en": "Jain [rulers|E] who [decide|E] to go to the [hot_springs_of_rajgir|E] will #N no longer#! receive the [GetModifier('RICE_magadha_rajgir_bonus_jain').GetNameWithTooltip] [character_modifier|E] when doing so.",
+    "it_corrupted": "I [Concept('ruler', 'governanti')|E] giainisti che decidono di andare alle [hot_springs_of_rajgir|E] #N non riceveranno più#! il [character_modifier|E] [GetModifier('RICE_magadha_rajgir_bonus_jain').GetNameWithTooltip] quando lo faranno.",
+    "errors": [
+      "Funzione Data System mancante o alterata: [CONCEPT:decide]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_magadha_life_release_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Life Release Ceremony",
+    "it_corrupted": "Cerimonia di Liberazione della Vita di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_magadha_rajgir_hot_springs_visit_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Visit to the Hot Springs of Rajgir",
+    "it_corrupted": "Visita alle Sorgenti Termali di Rajgir di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_magadha_vassa_retreat_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Abstinence From Vices During Vassa",
+    "it_corrupted": "Astinenza dai Vizi durante il Vassa di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_magadha_wash_bodhi_tree_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Bathing Ceremony of the Bodhi Tree",
+    "it_corrupted": "Cerimonia del Bagno dell’Albero di Bodhi di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "c_nf_RICE_zhai_dunhuang_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_abd_al_latif_al_baghdadi_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ahmad_ibn_rusta_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_al_balkhi_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_al_kanemi_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_al_kashgari_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "L’",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_al_tabari_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_al_turki_egypt_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_al_wuhsha_al_dallala_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_al_yaqubi_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ali_al_harawi_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ali_kalbid_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_andreas_archbishop_of_bari_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_audun_of_the_west_fjords_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_bappa_beary_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_bartholomew_leslie_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_chakrapani_datta_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_chen_pingshan_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_cynewulf_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_eldad_ha_dani_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_geoffrey_burel_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_guglielmo_grasso_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_guido_of_nubia_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_hafsa_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_hiwi_al_balkhi_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_hugo_von_hildesheim_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ibn_al_qatta_al_siqilli_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Le ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ibn_nabhan_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "L’",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ibn_wahab_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ibn_wahshiyya_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ikhshidid_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ishaq_bin_yahuda_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ishaq_ibn_kundaj_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Il ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_japheth_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_khutsa_dawo_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_korean_867_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_last_murong_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_longibardopoulos_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_malay_1066_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_malay_1178_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_malay_867_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_manikkavacakar_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_mardan_farrukh_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_margaret_of_beverley_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_michael_scot_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_nasir_khusraw_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_nyangrel_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_ohthere_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_oranmiyan_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_shingqo_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_solomon_ibn_gabirol_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_swahili_1066_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_swahili_1178_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_swahili_867_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_symeon_seth_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Il ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_tatatunga_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_thabit_ibn_qurra_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_trapelicino_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_tzachas_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_wangara_1066_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_wangara_1178_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_wangara_867_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_wulfstan_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_yusuf_balasaguni_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_laamp_RICE_zhao_weiyi_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "Gli ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_al_uzgandi_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_an_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_cao_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_gao_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_kang_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_li_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_song_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_suo_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_wu_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_yan_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_yin_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_zhang_2_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_zhang_3_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_zhang_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_dunhuang_zhu_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "La ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_li_shichang_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "d_nf_RICE_mahmud_yalavach_article": {
+    "en": "$DEFAULT_TITLE_NAME_ARTICLE$",
+    "it_corrupted": "I ",
+    "errors": [
+      "Variabili $ disallineate: EN=['$DEFAULT_TITLE_NAME_ARTICLE$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_horse_sacrifice_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Horse Sacrifice",
+    "it_corrupted": "Sacrificio dei Cavalli di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_mordvin_ine_ozks_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Ine Ozks",
+    "it_corrupted": "Ine Ozks di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_niger_delta_beaded_crown_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Trip to $c_ife$ to Receive a [beaded_crown|E]",
+    "it_corrupted": "Viaggio a $c_ife$ di [ACTIVITY.GetOwner.GetName|U] per Ricevere una [beaded_crown|E]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_niger_delta_new_yam_festival_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] New Yam Festival",
+    "it_corrupted": "Festa dell’Igname Novello di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_niger_delta_olojo_festival_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Attendance at the Olojo Festival",
+    "it_corrupted": "Partecipazione alla Festa di Olojo di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "niger_delta.0022.quality_tooltip": {
+    "en": "Because the [artifact|E] was of #bold excellent#! quality, it is possible to [reforge|E] it into a [court_artifact|E]",
+    "it_corrupted": "Poiché il [artifact|E] era di #bold eccellente#! qualità, è possibile riforgiarlo in un [court_artifact|E]",
+    "errors": [
+      "Funzione Data System mancante o alterata: [CONCEPT:reforge]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "viet_pagan_creator_god_name_possessive": {
+    "en": "$viet_pagan_high_god_name_possessive$",
+    "it_corrupted": "di Ong Troi",
+    "errors": [
+      "Variabili $ disallineate: EN=['$viet_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kurdish_pagan_creator_god_name_possessive": {
+    "en": "$zoroastrianism_high_god_name_possessive$",
+    "it_corrupted": "di Ohrmazd",
+    "errors": [
+      "Variabili $ disallineate: EN=['$zoroastrianism_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kurdish_pagan_house_of_worship_2": {
+    "en": "$kurdish_pagan_house_of_worship$",
+    "it_corrupted": "nel Santuario Naturale",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kurdish_pagan_house_of_worship$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kurdish_pagan_house_of_worship_3": {
+    "en": "$kurdish_pagan_house_of_worship$",
+    "it_corrupted": "del Santuario Naturale",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kurdish_pagan_house_of_worship$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kurdish_pagan_positive_afterlife_2": {
+    "en": "$kurdish_pagan_positive_afterlife$",
+    "it_corrupted": "nel Paradiso",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kurdish_pagan_positive_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kurdish_pagan_positive_afterlife_3": {
+    "en": "$kurdish_pagan_positive_afterlife$",
+    "it_corrupted": "del Paradiso",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kurdish_pagan_positive_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kurdish_pagan_religious_symbol_2": {
+    "en": "$kurdish_pagan_religious_symbol$",
+    "it_corrupted": "nel Sole",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kurdish_pagan_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kurdish_pagan_religious_symbol_3": {
+    "en": "$kurdish_pagan_religious_symbol$",
+    "it_corrupted": "del Sole",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kurdish_pagan_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kurdish_pagan_religious_text_2": {
+    "en": "$kurdish_pagan_religious_text$",
+    "it_corrupted": "nelle antiche leggende",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kurdish_pagan_religious_text$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "kurdish_pagan_religious_text_3": {
+    "en": "$kurdish_pagan_religious_text$",
+    "it_corrupted": "delle antiche leggende",
+    "errors": [
+      "Variabili $ disallineate: EN=['$kurdish_pagan_religious_text$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "south_mesopotamian_pagan_creator_god_name_possessive": {
+    "en": "$south_mesopotamian_pagan_high_god_name_possessive$",
+    "it_corrupted": "di ash-Shams",
+    "errors": [
+      "Variabili $ disallineate: EN=['$south_mesopotamian_pagan_high_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "south_mesopotamian_pagan_fertility_god_name_possessive": {
+    "en": "$south_mesopotamian_pagan_health_god_name_possessive$",
+    "it_corrupted": "di Tammuz",
+    "errors": [
+      "Variabili $ disallineate: EN=['$south_mesopotamian_pagan_health_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "south_mesopotamian_pagan_night_god_name_possessive": {
+    "en": "$south_mesopotamian_pagan_good_god_name_possessive$",
+    "it_corrupted": "di al-Qamar",
+    "errors": [
+      "Variabili $ disallineate: EN=['$south_mesopotamian_pagan_good_god_name_possessive$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yarsani_house_of_worship_2": {
+    "en": "$yarsani_house_of_worship$",
+    "it_corrupted": "nella Jamkhaneh",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yarsani_house_of_worship$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yarsani_house_of_worship_3": {
+    "en": "$yarsani_house_of_worship$",
+    "it_corrupted": "della Jamkhaneh",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yarsani_house_of_worship$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yarsani_positive_afterlife_2": {
+    "en": "$yarsani_positive_afterlife$",
+    "it_corrupted": "nel 1001° Don",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yarsani_positive_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yarsani_positive_afterlife_3": {
+    "en": "$yarsani_positive_afterlife$",
+    "it_corrupted": "del 1001° Don",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yarsani_positive_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yarsani_religious_symbol_2": {
+    "en": "$yarsani_religious_symbol$",
+    "it_corrupted": "nel Tambur",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yarsani_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yarsani_religious_symbol_3": {
+    "en": "$yarsani_religious_symbol$",
+    "it_corrupted": "del Tambur",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yarsani_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yarsani_religious_text_2": {
+    "en": "$yarsani_religious_text$",
+    "it_corrupted": "nel Kalams",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yarsani_religious_text$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yarsani_religious_text_3": {
+    "en": "$yarsani_religious_text$",
+    "it_corrupted": "del Kalams",
+    "errors": [
+      "Variabili $ disallineate: EN=['$yarsani_religious_text$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_hold_reindeer_sacrifice_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Reindeer Sacrifice",
+    "it_corrupted": "Sacrificio delle Renne di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_oracle_amun_visit_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Visit to the Oracle of Amun for Guidance",
+    "it_corrupted": "Visita per Chiedere la Guida dell’Oracolo di Amun di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_siwa_spring_visit_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Trip to the Fountain of the Sun in Siwa",
+    "it_corrupted": "Viaggio alla Fontana del Sole di [ACTIVITY.GetOwner.GetName|U] a Siwa",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_temple_hibis_visit_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Visit to the Temple of Hibis for Prayer",
+    "it_corrupted": "Visita di Preghiera al Tempio di Hibis di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_indian_ocean_renege_on_pirate_collaboration_effect_tooltip_1": {
+    "en": "All [counties|E] you own with the #V $building_type_RICE_pirate_den_01$#! [special_building|E] will have those [buildings|E] removed",
+    "it_corrupted": "In tutte le [Concept('county', 'contee')|E] che possiedi verrà rimosso l’[special_building|E] #V $building_type_RICE_pirate_den_01$#! se presente",
+    "errors": [
+      "Funzione Data System mancante o alterata: [CONCEPT:building]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_socotra_host_poetry_contest_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Poetry Contest",
+    "it_corrupted": "Concorso di Poesia di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_socotra_moon_sacrifice_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Sacrifice to the Moon",
+    "it_corrupted": "Sacrificio alla Luna di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_sri_lanka_clan_invasion_war": {
+    "en": "Clan Invasion ([GetGeographicalRegion('RICE_sri_lanka_struggle_region').GetName] [region|E])",
+    "it_corrupted": "Invasione dei Clan ([GetGeographicalRegion('RICE_sri_lanka_struggle_region').GetName])",
+    "errors": [
+      "Funzione Data System mancante o alterata: [CONCEPT:region]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_RICE_sri_lanka_relic_veneration_context_tooltip": {
+    "en": "#emphasis Historical Context:#! Sri Lanka is home to a number of Buddhist relics, most prominently the tooth relic of the Buddha; controlling it was even seen as a kind of divine right for the island's kings. In modern times, the procession of the tooth relic is arguably Sri Lanka's most famous ritual and celebration, but its present form is actually relatively recent, having undergone many changes over the centuries. Ironically, during the game's timeframe, the tooth was initially scoffed at by the Mahavihara that eventually became the dominant monastery in Sri Lanka, given it was strongly associated with their rivals, the Abhayagiri, and the Mahavihara focused their veneration on other relics, in particular the Bodhi tree in Anuradhapura.",
+    "it_corrupted": "#emphasis Contesto Storico:#! Lo Sri Lanka ospita numerose reliquie Buddiste, tra cui spicca la reliquia del Dente di Buddha, il cui controllo era addirittura considerato una sorta di diritto divino per i Re dell’isola. In tempi moderni, la processione della reliquia del Dente è probabilmente il rituale e la celebrazione più famosa dello Sri Lanka, ma la sua forma attuale è in realtà relativamente recente, avendo subito molti cambiamenti nel corso dei secoli. Ironia della sorte, all’epoca del gioco il Dente fu inizialmente disprezzato dai Mahavihara, che alla fine divennero il monastero dominante dello Sri Lanka, poiché era fortemente associato ai loro rivali, gli Abhayagiri, e i Mahavihara concentrarono la loro venerazione su altre reliquie, in particolare sull’Albero di Bodhi ad Anuradhapura.",
+    "errors": [
+      "Falso amico / calco vietato 'actually': usa effettivo / in realtà (NON 'attuale/attualmente')"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_tuyuhun_nadun_festival_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Attendance of the Nadun Festival",
+    "it_corrupted": "Partecipazione di [ACTIVITY.GetOwner.GetName|U] alla Festa di Nadun",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_upper_egypt_open_nile_canals_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Opening of the Nile Canals",
+    "it_corrupted": "Apertura dei Canali del Nilo da parte di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_upper_egypt_pray_at_elephantine_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Trip to Pray at Elephantine",
+    "it_corrupted": "Viaggio di Preghiera a Elefantina di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_upper_egypt_pray_at_kalabsha_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Trip to Pray at Kalabsha",
+    "it_corrupted": "Viaggio di Preghiera a Kalabsha di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_upper_egypt_pray_at_philae_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Trip to Pray at Philae",
+    "it_corrupted": "Viaggio di Preghiera a File di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_upper_egypt_pray_good_nile_flood_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Repentance After a Poor Nile Flood",
+    "it_corrupted": "Penitenza dopo una Scarsa Inondazione del Nilo da parte di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_yazd_sadeh_festival_chak_chak_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Sadeh Festival at Chak-Chak",
+    "it_corrupted": "Festa della Sadeh di [ACTIVITY.GetOwner.GetName|U] a Chak-Chak",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "activity_yazd_sadeh_festival_name": {
+    "en": "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Sadeh Festival",
+    "it_corrupted": "Festa della Sadeh di [ACTIVITY.GetOwner.GetName|U]",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [ACTIVITY.GetOwner.GetName] (scope 'ACTIVITY' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "yazd.0040.desc": {
+    "en": "These days, many kings and lords across the Iranian plateau have practiced the custom of lighting birds and animals on fire during Sadeh. That is, these wild beasts would be driven into the fire, and the spectators would eat and drink and be merry as they observe the commotion (preferably from a safe distance).\\n\\nPious scholars and holy people of all religions - including that of Islam #italic and#! Zoroastrianism - have condemned the practice as cruel and contrary to their faiths’ teachings. However… it #italic could#! be a lot of fun, if we did it. Should I order such a spectacle to be carried out this year?",
+    "it_corrupted": "In questi giorni, molti Re e signori dell’altopiano Iraniano hanno praticato l’usanza di dare fuoco a uccelli e animali durante la Sadeh. In altre parole, queste bestie selvatiche vengono spinte nel fuoco e gli spettatori mangiano, bevono e si rallegrano osservando il trambusto (preferibilmente da una distanza di sicurezza).\\n\\nGli eruditi devoti e le persone sante di tutte le religioni – comprese quelle Islamiche #italic e#! Zoroastriane – hanno condannato questa pratica come crudele e contraria agli insegnamenti delle loro fedi. Tuttavia… potrebbe essere molto divertente, se lo facessimo. Dovrei ordinare la realizzazione di questo spettacolo quest’anno?",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['italic', 'italic'] IT=['italic']"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_yazidi_house_of_worship_2": {
+    "en": "$RICE_yazidi_house_of_worship$",
+    "it_corrupted": "nel tempio",
+    "errors": [
+      "Variabili $ disallineate: EN=['$RICE_yazidi_house_of_worship$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_yazidi_house_of_worship_3": {
+    "en": "$RICE_yazidi_house_of_worship$",
+    "it_corrupted": "del tempio",
+    "errors": [
+      "Variabili $ disallineate: EN=['$RICE_yazidi_house_of_worship$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_yazidi_negative_afterlife_2": {
+    "en": "$RICE_yazidi_negative_afterlife$",
+    "it_corrupted": "nell’Esterno",
+    "errors": [
+      "Variabili $ disallineate: EN=['$RICE_yazidi_negative_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_yazidi_negative_afterlife_3": {
+    "en": "$RICE_yazidi_negative_afterlife$",
+    "it_corrupted": "dell’Esterno",
+    "errors": [
+      "Variabili $ disallineate: EN=['$RICE_yazidi_negative_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_yazidi_positive_afterlife_2": {
+    "en": "$RICE_yazidi_positive_afterlife$",
+    "it_corrupted": "nella Prossima Vita",
+    "errors": [
+      "Variabili $ disallineate: EN=['$RICE_yazidi_positive_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_yazidi_positive_afterlife_3": {
+    "en": "$RICE_yazidi_positive_afterlife$",
+    "it_corrupted": "della Prossima Vita",
+    "errors": [
+      "Variabili $ disallineate: EN=['$RICE_yazidi_positive_afterlife$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_yazidi_religious_symbol_2": {
+    "en": "$RICE_yazidi_religious_symbol$",
+    "it_corrupted": "nel Sinjaq",
+    "errors": [
+      "Variabili $ disallineate: EN=['$RICE_yazidi_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_yazidi_religious_symbol_3": {
+    "en": "$RICE_yazidi_religious_symbol$",
+    "it_corrupted": "del Sinjaq",
+    "errors": [
+      "Variabili $ disallineate: EN=['$RICE_yazidi_religious_symbol$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_yazidi_religious_text_2": {
+    "en": "$RICE_yazidi_religious_text$",
+    "it_corrupted": "nelle Qawl",
+    "errors": [
+      "Variabili $ disallineate: EN=['$RICE_yazidi_religious_text$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_yazidi_religious_text_3": {
+    "en": "$RICE_yazidi_religious_text$",
+    "it_corrupted": "delle Qawl",
+    "errors": [
+      "Variabili $ disallineate: EN=['$RICE_yazidi_religious_text$'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "A 12 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "galicia2.0084.desc": {
+    "en": "While traveling in [ROOT.Char.GetCurrentLocation.GetName], we rested in the house of some humble [culture.GetName] farmers for the night. It was not the most comfortable place to sleep in, but it was better than sleeping outside, and our hosts were quite hospitable.\\n\\nLater the next day, we were fed soup made from the #italic hogweed#! plant. Or, more correctly, it was made from the pickled stems, leaves, and umbels of this plant. This may have been a modest peasant’s food, but it was quite flavorful, in a tart and pungent way!",
+    "it_corrupted": "Mentre viaggiavamo a [ROOT.Char.GetCurrentLocation.GetName], abbiamo trascorso la notte nella casa di alcuni umili contadini di cultura [culture.GetName]. Non era il posto più comodo in cui dormire, ma era pur sempre meglio che dormire all’addiaccio, e i nostri ospiti sono stati assai ospitali.\\n\\nIl giorno seguente ci è stata servita una zuppa preparata con la pianta del #italic panace#! (#italic hogweed#!). O, più precisamente, era fatta con gli steli, le foglie e le ombrelle messe in salamoia di questa pianta. Sarà anche stato un modesto cibo contadino, ma era davvero saporito, con un gusto acidulo e pungente!",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['italic'] IT=['italic', 'italic']"
+    ],
+    "warnings": [],
+    "file": "A 2 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "galicia2.0084.info": {
+    "en": "#emphasis Historical Context:#! #italic borscht#! is an ubiquitous part of the cuisines of several Slavic countries including Ukraine, Poland, and Russia; it is a soup soup made out of red beets. Its historical predecessor was a sour soup made out of #italic hogweed#!. After chopping up parts of the hogweed plant and leaving it in water to pickle, people would use the resulting fermented product to make the soup.",
+    "it_corrupted": "#emphasis Contesto storico:#! Il #italic borscht#! è un piatto onnipresente nelle cucine di diversi paesi slavi, tra cui Ucraina, Polonia e Russia; è una zuppa preparata con barbabietole rosse. Il suo antenato storico era una zuppa acidula a base di #italic panace#! (#italic hogweed#!). Dopo aver tagliato a pezzi la pianta e averla lasciata fermentare in acqua, il prodotto ottenuto veniva utilizzato per preparare la zuppa.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['emphasis', 'italic', 'italic'] IT=['emphasis', 'italic', 'italic', 'italic']"
+    ],
+    "warnings": [],
+    "file": "A 2 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "hangzhou.0104.info": {
+    "en": "#emphasis Historical Context:#! Though [RICE_west_lake|E] in Hángzhōu has been a famous tourist site for centuries, it especially gained popularity during the Southern Sòng Dynasty, when Hángzhōu was the capital. As a symbol of the bustling city’s culture and leisurely activities, it invited criticism from some commentators like Lín Shēng, who famously wrote the following satirical poem about what he perceived was people’s indulgence in pleasures and a lack of desire to reconquer northern China and the old capital Biànzhōu (i.e. Kāifēng) from the Jurchen:\\n\\n#italicBeyond the hills, more hills rise, beyond the pavilions, more pavilions stand.\\nWhen will the songs and dances on West Lake finally end?\\nThe warm breeze intoxicates the travellers,\\nMaking them mistake Hangzhou for Bianzhou.#!\\n\\n",
+    "it_corrupted": "#emphasis Contesto storico:#! Sebbene il [RICE_west_lake|E] a Hángzhōu sia stato per secoli un celebre luogo di svago, guadagnò particolare popolarità durante la dinastia Sòng Meridionale, quando Hángzhōu divenne la capitale. Simbolo della cultura vivace e delle attività mondane della città, attirò le critiche di commentatori come Lín Shēng, che scrisse la famosa poesia satirica su quella che percepiva come l’indulgenza della popolazione nei piaceri e la mancanza di volontà di riconquistare dai Jurchen la Cina settentrionale e l’antica capitale Biànzhōu (ossia Kāifēng):\\n\\n#italic Oltre i colli sorgono altri colli, oltre i padiglioni si ergono altri padiglioni.\\nQuando mai avranno fine i canti e le danze sul Lago dell’Ovest?\\nLa brezza tiepida inebria i viandanti,\\nfacendo loro scambiare Hángzhōu per Biànzhōu.#!\\n\\n",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['emphasis', 'italicBeyond'] IT=['emphasis', 'italic']"
+    ],
+    "warnings": [],
+    "file": "A 4 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "manichean.0078.info": {
+    "en": "#emphasis Historical Context:#! This is an actual line from the Dublin Kephalaia, a manuscript originally found in Egypt, likely belonging to an Egyptian Manichean community from late antiquity. Kephalaia are Manichean texts that expand on Mani’s teachings, often drawing from stories of his life, and are thus analogous to Islamic [Glossary( 'hadiths', 'HADITHS_GLOSS' )]. The Dublin Kephalaia’s contents, written in the Coptic language, reveal a community with knowledge of different religions’ beliefs and issues, indicating it was created in a multicultural, multireligious milieu. Interestingly, the original papyrus manuscript was badly damaged after centuries of wear and tear, burial, soaking in liquid, painted over, and so on, so much that it was only until 2007 that scholars were able to use modern technology – mainly multispectral and computer-enhanced photographic techniques – to painstakingly translate the writing. The manuscript is currently housed at the Chester Beatty Library in Dublin, Ireland.",
+    "it_corrupted": "#emphasis Contesto storico:#! Questa è una frase autentica tratta dai Kephalaia di Dublino, un manoscritto rinvenuto originariamente in Egitto, appartenente con ogni probabilità a una comunità manichea egiziana della tarda antichità. I Kephalaia sono testi manichei che ampliano gli insegnamenti di Mani, attingendo spesso a episodi della sua vita, e sono dunque analoghi agli [Glossary( 'hadith', 'HADITHS_GLOSS' )] islamici. Il contenuto dei Kephalaia di Dublino, scritti in lingua copta, rivela una comunità a conoscenza delle credenze e delle questioni di diverse religioni, indicando che fu prodotta in un ambiente multiculturale e multireligioso. È interessante notare che il papiro originale era gravemente danneggiato dopo secoli di usura, sepoltura, immersione in liquidi, ridipinture e altro ancora, al punto che solo nel 2007 gli eruditi sono riusciti a utilizzare tecnologie moderne – soprattutto tecniche fotografiche multispettrali e migliorate al computer – per tradurre faticosamente il testo. Il manoscritto è attualmente conservato presso la Chester Beatty Library di Dublino, in Irlanda.",
+    "errors": [
+      "Falso amico / calco vietato 'actually': usa effettivo / in realtà (NON 'attuale/attualmente')"
+    ],
+    "warnings": [],
+    "file": "A 4 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "RICE_nubia_baqt_real_document_excerpt_26": {
+    "en": "I send the honourable [ROOT.Char.Custom('RICE_nubia_egypt_border_official_gloss_type_loc')] the warmest greetings, the purest love and respect, wishes for future good, if [ROOT.Char.GetFaith.HighGodName] wills it. Please do not delay sending letters to me about your news.",
+    "it_corrupted": "Invio all’onorevole [ROOT.Char.Custom('RICE_nubia_egypt_border_official_gloss_type_loc')] i più calorosi saluti, il più puro affetto e rispetto, e auguri di ogni bene futuro, se [random_different.GetFaith.HighGodName] vorrà. Vi prego di non tardare a inviarmi lettere con le vostre notizie.",
+    "errors": [
+      "Funzione Data System mancante o alterata: [ROOT.Char.GetFaith.HighGodName]",
+      "Funzione Data System sconosciuta o tradotta: [random_different.GetFaith.HighGodName] (scope 'random_different' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 6 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nubia.0103.desc.reception.somewhat_enthusiastic": {
+    "en": "#P somewhat enthusiastic reception#! of me, and they seem to want to hear what I have to say as a son of the Tribe of Dan.",
+    "it_corrupted": "#V accoglienza piuttosto entusiasta#! nei miei confronti, e sembrano desiderosi di ascoltare ciò che ho da dire quale figlio della Tribù di Dan.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['P'] IT=['V']"
+    ],
+    "warnings": [],
+    "file": "A 7 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nubia.0103.desc.reception.somewhat_skeptical": {
+    "en": "#N somewhat skeptical reception#! of me, as they’re not sure whether I truly am a son of the Tribe of Dan.",
+    "it_corrupted": "#V accoglienza piuttosto scettica#! nei miei confronti, poiché non sono sicuri che io sia davvero un figlio della Tribù di Dan.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['N'] IT=['V']"
+    ],
+    "warnings": [],
+    "file": "A 7 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nubia.0103.desc.reception.very_enthusiastic": {
+    "en": "#P very enthusiastic reception#! of me, undoubtedly eager to hear what I have to say about my travels and my tribe.",
+    "it_corrupted": "#V accoglienza molto entusiasta#! nei miei confronti, senza dubbio impazienti di udire ciò che ho da raccontare sui miei viaggi e sulla mia tribù.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['P'] IT=['V']"
+    ],
+    "warnings": [],
+    "file": "A 7 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "nubia.0103.desc.reception.very_skeptical": {
+    "en": "#N very skeptical reception#! of me; they assume I’m a fraud making up nonsense about the Tribe of Dan.",
+    "it_corrupted": "#V accoglienza molto scettica#! nei miei confronti; presumono che io sia un impostore che inventa fandonie sulla Tribù di Dan.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['N'] IT=['V']"
+    ],
+    "warnings": [],
+    "file": "A 7 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  },
+  "sicily.0207.desc": {
+    "en": "While inspecting my officials at work one day, a high-ranking official complained that more and more of my scribes have been making frequent errors with the dating systems on various administrative documents.\\n\\n“My [ROOT.Char.GetLadyLord], as you know,” the official states, “[GetGeographicalRegion('custom_sicily').GetName] is a diverse land, and we need to ensure our documents are understandable to those of different creeds and origins, which means our scribes have to understand multiple calendar systems when dating these documents.”\\n\\nThe official says this is a concerning trend, reflecting how some of my scribes have grown lazy, being sloppy with recording dates in calendars not used by the [ROOT.Char.GetCulture.GetCollectiveNoun]. My official is, alas, unsure what can be done about this.",
+    "it_corrupted": "Mentre ispezionavo i miei funzionari al lavoro, un alto funzionario si è lamentato del fatto che un numero crescente di scribi commette frequenti errori nei sistemi di datazione su vari documenti amministrativi.\\n\\n\\\"[GetLibraryName()|U], come sapete,\\\" afferma il funzionario, \\\"la [GetGeographicalRegion('custom_sicily').GetName] è una terra varia, e dobbiamo garantire che i nostri documenti siano comprensibili a persone di fedi e origini differenti, il che significa che i nostri scribi devono padroneggiare molteplici sistemi di calendario nel datare tali atti.\\\"\\n\\nIl funzionario sostiene che questa sia una tendenza preoccupante, a testimonianza di come alcuni scribi siano divenuti pigri, dimostrandosi negligenti nel registrare le date in calendari non adottati dai [ROOT.Char.GetCulture.GetCollectiveNoun]. Tale inconveniente, purtroppo, non trova al momento facili soluzioni.",
+    "errors": [
+      "Funzione Data System sconosciuta o tradotta: [GetLibraryName()] (scope 'GetLibraryName' assente o metodo alterato)"
+    ],
+    "warnings": [],
+    "file": "A 9 su 13.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:25:05"
+  }
+}

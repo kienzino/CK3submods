@@ -1,0 +1,64 @@
+{
+  "total_unique": 5,
+  "tokens": [
+    {
+      "token": "BetrothalMarriage",
+      "kind": "custom",
+      "count": 4,
+      "reasons": {
+        "missing_cloc_def": 4
+      },
+      "examples": [
+        "refuse_marriage_intro.tt",
+        "refuse_marriage_intro_fail_rec.tt",
+        "refuse_marriage_intro_send_act.tt"
+      ]
+    },
+    {
+      "token": "[TARGET_CHARACTER.GetHerHisMy]",
+      "kind": "bracket",
+      "count": 2,
+      "reasons": {
+        "unresolved_bracket:GetHerHisMy": 2
+      },
+      "examples": [
+        "lover_showed_at_family_feast",
+        "refused_to_dump_lover"
+      ]
+    },
+    {
+      "token": "direct_address_by_familiarity",
+      "kind": "custom",
+      "count": 2,
+      "reasons": {
+        "missing_cloc_def": 2
+      },
+      "examples": [
+        "lmf_spouse.1330.desc.start",
+        "lmf_spouse.1340.a"
+      ]
+    },
+    {
+      "token": "LMF_RelationToMeShort",
+      "kind": "custom",
+      "count": 1,
+      "reasons": {
+        "missing_cloc_def": 1
+      },
+      "examples": [
+        "lmf_spouse.1330.desc.start"
+      ]
+    },
+    {
+      "token": "[CHARACTER.GetHerHisMy]",
+      "kind": "bracket",
+      "count": 1,
+      "reasons": {
+        "unresolved_bracket:GetHerHisMy": 1
+      },
+      "examples": [
+        "lover_showed_at_family_feast_corresponding"
+      ]
+    }
+  ]
+}

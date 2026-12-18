@@ -1,0 +1,45 @@
+﻿l_spanish: # DA TRADURRE
+SHEN_GARDEN_GLOSS: "Il #bold Giardino Shěn#! è uno dei luoghi più famosi della città di Shàoxīng (storicamente chiamata Kuàijī) nel nord-est dello Zhèjiāng. Il giardino esisteva già dalla Dinastia Song ed è famoso per essere legato alla tragica storia d’amore tra il poeta Lù Yóu e la sua prima moglie, Táng Wǎn, da cui era stato costretto a divorziare. Otto anni dopo il divorzio, i due si erano rincontrati nel giardino e si erano scambiati delle poesie, poco prima che lei morisse nel giro di un anno. In età avanzata, più di cinquant’anni dopo, nel suo ultimo anno di vita, Lù Yóu era tornato a visitare il giardino per scrivere un’altra serie di famose poesie, riflettendo con tristezza sull’amore e sul trascorrere del tempo."
+# yóushǒu = 游手
+# Zhōu Mì = 周密
+# Wǔlín Jiùshì = 武林舊事
+YOU_SHOU_GLOSS: "Il termine #bold yóushǒu#! è stato usato nel corso della storia Cinese per riferirsi a un certo tipo di vagabondi di città. Durante l’era Song, ad esempio, l’aumento dell’urbanizzazione aveva portato a un numero crescente di disoccupati e vagabondi nelle città. Ad esempio, Zhōu Mì, uno scrittore del XIII° secolo, osserva nel suo Wǔlín Jiùshì, un resoconto dei suoi ricordi di Hangzhou, che "Nei quartieri affollati e caotici, le persone si riunivano in gruppi. I vagabondi erano persone astute e infide, e questo tipo di persone era molto diffuso." I documenti Cinesi riportano diversi modi in cui i funzionari hanno cercato di affrontare il problema dello yóushǒu nel corso delle varie dinastie." # 游手
+WO_YOU_GLOSS: "Il termine #bold Wòyóu#!, che si traduce come 'viaggiare stando comodamente sdraiati', era un’attività ricreativa praticata storicamente in Cina da coloro che non potevano visitare dei luoghi famosi o delle attrazioni turistiche, soprattutto se ne erano fisicamente impossibilitati, ad esempio a causa di una malattia o della vecchiaia. Ad esempio, i dipinti raffiguranti le [RICE_ten_scenes_of_west_lake|E] erano molto diffusi a partire dalla Dinastia Song, poiché permettevano a chi non poteva o non aveva ancora avuto modo di visitarlo di scoprire le bellezze del luogo." # 臥游
+GLOSS_DING_SHENG_GAO: "Il #bold Dìngshèng gāo#! (Torta della Vittoria) è un dolce a base di riso glutinoso, zucchero bianco e pasta di fagioli rossi dolci, dal colore leggermente rosato, originario della zona intorno a Hángzhōu. La leggenda narra che durante la Dinastia Song queste torte venissero decorate con la scritta Dìngshèng, che significa 'Vittoria', e fossero offerte ai soldati prima della battaglia per augurare loro buona fortuna." # 定胜糕
+WINDING_STREAM_PARTY_GLOSS: "#bold Le feste lungo il torrente sinuoso#! erano un tipo di raduno tradizionale che risale all’antica Cina. I partecipanti attendevano lungo un torrente sinuoso. Qualcuno faceva galleggiare lungo il torrente una coppa di vino di riso, e i poeti dovevano comporre delle poesie prima che la coppa li raggiungesse. In seguito, l’usanza si diffuse in altre parti dell’Asia influenzate dalla Cina, come la Corea e il Giappone." # 流觞曲水
+# 四大美女
+# Idioms: 
+# 西施沉魚	Xi Shi sinks fish
+# 貂蟬閉月	Diaochan eclipses the moon
+# 昭君落雁	Wang Zhaojun entices birds into falling
+# 貴妃羞花	Yang Guifei shames flowers
+# 沉魚落雁，閉月羞花
+FOUR_BEAUTIES_GLOSS: "Le #bold Quattro Grandi Bellezze#! erano quattro donne famose non solo per la loro bellezza, ma anche per il loro impatto e la loro influenza nella storia Cinese. Tradizionalmente, le quattro bellezze canoniche sono identificate nelle figure si Xī Shī, Wáng Zhāojūn, Diāo Chán e Yáng Guìfēi, sebbene in passato esistessero altre varianti di questo elenco. A ciascuna di esse sono tradizionalmente associati quattro modi di dire:\n\nXī Shī fa affondare i pesci\nDiāo Chán eclissa la luna\nWáng Zhāojūn induce gli uccelli a cadere\nYáng Guìfēi fa impallidire i fiori\n\nUn modo di dire che li riunisce tutti è #italic fa affondare i pesci e induce gli uccelli a cadere, eclissa la luna e fa impallidire i fiori#!." 
+# Two death poems used below:
+# Bashō 
+# 旅に病んで
+# 夢は枯れ野を
+# かけめぐる
+# Tokō 杜口
+# 辞世とは
+# 即ちまよひ
+# たゞ死なん
+DEATH_POEM_GLOSS: "La #bold poesia della Morte#! è un genere poetico originario della Sinosfera (ovvero della Cina, del Giappone, della Corea e del Vietnam), tipicamente scritto prima della morte dell’autore, fosse essa per cause naturali o meno (ad esempio prima di un’esecuzione), mentre questi riflette sulla suaa vita e sulla sua imminente morte. Un esempio famoso è l’ultima poesia scritta dal monaco Giapponese Bashō, generalmente considerata una poesia d’addio:\n#italic Ammalarmi durante un viaggio\ni miei sogni vagano\nsu dei campi appassiti#!\n\nSebbene la maggior parte delle poesie sulla morte fosse seria, occasionalmente alcune contenevano elementi sarcastici o comici, come questa poesia sulla morte del monaco Giapponese Tokō (1710-1795), che rifletteva sulla pretenziosità di alcune poesie sulla morte:\n\n#italic Le poesie sulla Morte\nsono una mera illusione –\nla morte è morte.#!" 
+# Note to non-Chinese Translators concerning the poems below:
+# I used one of the shorter translations to ensure the text could fit comfortably on a gloss tooltip.
+# Sadly, as we all know, translations can lose some of the nuances of the original (as the Italians say, "traduttore, traditore," i.e., "translator, traitor")
+# If you have time and want to refer to a variety of translations to decide which one is best for your needs, here's a few English translations:
+# https://loveinanotherlanguage.wordpress.com/2017/08/18/phoenix-hairpin/ - translation I used
+# https://chinesepoetry.substack.com/p/two-love-poems-written-by-a-couple
+# https://www.classicchinesepoetry.com/2021/09/208/
+# https://bearbeartranslations.wordpress.com/2016/01/30/poetry-translation-phoenix-hairpin-%e9%92%97%e5%a4%b4%e5%87%a4%c2%b7%e7%ba%a2%e9%85%a5%e6%89%8b%e9%92%97%e5%a4%b4%e5%87%a4%c2%b7%e4%b8%96%e6%83%85%e8%96%84/
+# Note to Chinese Translators (or others who know Chinese) concerning the poems below:
+# I assume you guys probably know the originals, but in case you don't, Wikisource has the original Chinese versions
+# Lu You's poem: https://zh.wikisource.org/zh-hant/%E9%87%B5%E9%A0%AD%E9%B3%B3_(%E9%99%B8%E6%B8%B8)
+# Tang Wan's response poem: https://zh.wikisource.org/wiki/%E9%87%B5%E9%A0%AD%E9%B3%B3_(%E5%94%90%E7%90%AC)
+LU_YOU_PHOENIX_HAIRPIN_GLOSS: "La #bold La Forcina della Fenice#! (Lù Yóu)\n\n#italic Fine, pink hands. Yellow sealed wine –\nThe town is filled with Spring’s colours but\nThe willows remain trapped within the palace.\nFine east winds, short happiness –\nGloomy spirits, separated for years.\nWrong! Wrong! Wrong!\n\nSame old Spring, haggard looks,\nSilk handkerchief stained pink with tears.\nPeach blossoms fall, ponds and pavilions empty.\nOaths and promises remain but brocade undelivered.\nNo! No! No!#!"
+TANG_WAN_PHOENIX_HAIRPIN_GLOSS: "#bold La Forcina della Fenice#! (Táng Wǎn)\n\n#italic Sympathy is lacking, people are unkind,\nRain at dusk cause flowers to tumble.\nDry whipping winds, drying sad tears.\nWishing to unfold matters of the heart,\nMurmuring alone by the banister.\nHard! Hard! Hard!\n\nOn our separate ways, we’re now different from before,\nThe ailing spirit often drifts and sways like the swing.\nCold horn signals, night will soon end.\nFear of being questioned,\nTears are awallowed to feign contentment.\nPretend! Pretend! Pretend!#!"
+# This is Lu You's poem he wrote late in life reflecting on his first wife and his old age
+# The English translation I used, which includes original Chinese characters, is here: https://www.chilearner.com/post/1135/
+LU_YOU_SHEN_GARDEN_TWO_POEMS_GLOSS: "#bold Due poesie sul Giardino di Shěn#!\n\n#italic The setting sun on the city wall, the painted horn's mournful sound.\nShěn Garden is no longer the same ponds and terraces of old.\nBeneath the heartbroken bridge, spring waves gleam green,\nOnce reflected the fleeting grace of her who came.\n\nDreams shattered, fragrance faded—forty years have passed.\nShěn Garden's willows are old, no longer shedding down.\nThis body will soon become earth of Mount Jī,\nYet I linger by these traces, tears welling up.#!"
+BUDDHIST_SUTRAS_GLOSS: " I #bold Sutra Buddhisti#! sono dei testi canonici considerati la parola pronunciata dal Buddha. Poiché il Buddhismo primitivo era una tradizione tramandata oralmente, esiste un vivace dibattito sull’autenticità di molti Sutra. Si ritiene che alcuni di questi Sutra siano stati composti da autori successivi, poiché i primi testi Buddhisti giunti fino a noi risalgono all’incirca al I° secolo a.C."

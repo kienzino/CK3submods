@@ -1,0 +1,13 @@
+{
+  "lmf_interaction.1000.desc": {
+    "en": "You have the #EMP A Game of Thrones#! mod loaded along with #EMP Love, Marriage, Family!#!\\n\\nUntil recently, that would have been fine. Now, however, LMF has been incorporated into AGOT... and the main LMF mod is no longer compatible with AGOT. Period.\\n\\nYou need to stop your game, go back to your Playset, and either disable or remove LMF entirely. If you don't, a world of errors awaits!",
+    "it_corrupted": "Hai caricato la mod #EMP A Game of Thrones#! insieme a #EMP Love, Marriage, Family!#!\\n\\nFino a poco tempo fa sarebbe andato bene. Ora, tuttavia, LMF è stata integrata in AGOT... e la mod principale LMF non è più compatibile con AGOT. Punto.\\n\\nDevi chiudere il gioco, tornare al tuo set di gioco e disattivare o rimuovere del tutto LMF. Altrimenti ti attende un mare di errori!",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_RELEASE_FINAL_2_Rifinito.yaml",
+    "attempts": 2,
+    "ts": "2026-12-15T15:34:37"
+  }
+}

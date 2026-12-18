@@ -1,0 +1,1 @@
+[B 3 su 3.yml] khwarezm.0012.desc: Preposizione semplice 'di' davanti a funzione titolo articolata [ROOT.Char.GetPrimaryTitle.GetName] (genera costrutto sgrammaticato come 'di il Re')

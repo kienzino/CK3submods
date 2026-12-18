@@ -1,0 +1,58 @@
+================================================================================
+REPORT AVANZAMENTO TRADUZIONE CK3 — Versione 4.0.1 (Progetto Mod: RICE)
+Data generazione: 2026-11-25 18:40:32
+================================================================================
+
+--- STATISTICHE GLOBALI ---
+Chiavi totali EN analizzate: 52,859
+Copertura Italiana effettiva: 51,725 / 52,859 (97.85%)
+
+--- DETTAGLIO SORGENTI MOD ---
+  - TWR / Mod_Old_ITA (Base valida):   46,263 (87.52%)
+  - MASTER_TWR (Ereditate da Base):    114 (0.22%)
+  - MEM (Memoria verificata):          5,348 (10.12%)
+  - MEM_STALE (Memoria EN obsoleto):   0 (0.00%)
+  - TWR_INVALID (TWR con errori):      0 (0.00%)
+  - TWR_EN_RESIDUO (Residui inglesi):  71 (0.13%)
+  - EN (Fallback originale):           1,063 (2.01%)
+
+--- PENDENTI E BATCH ---
+Numero batch generati in 02_Da_Rifinire_Gem/Giacimenti_Batch: 3
+Stringhe in quarantena: 0
+Voci con avvisi euristici: 539
+Righe non parsate: 0
+
+--- TOP 30 FILE CON STRINGHE PENDENTI ---
+File                                          | Totale   | Tradotte | %      | Pendenti
+-------------------------------------------------------------------------------------
+RICE_north_atlantic_l_english.yml             | 2215     | 2143     | 96.7 % | 72      
+rice_tarim_basin_l_english.yml                | 1956     | 1889     | 96.6 % | 67      
+rice_normandy_l_english.yml                   | 1424     | 1366     | 95.9 % | 58      
+rice_sri_lanka_l_english.yml                  | 1677     | 1621     | 96.7 % | 56      
+rice_socotra_l_english.yml                    | 1133     | 1078     | 95.1 % | 55      
+rice_sicily_l_english.yml                     | 2148     | 2095     | 97.5 % | 53      
+rice_nubia_l_english.yml                      | 2690     | 2641     | 98.2 % | 49      
+rice_pamir_l_english.yml                      | 1677     | 1629     | 97.1 % | 48      
+rice_niger_delta_l_english.yml                | 1114     | 1068     | 95.9 % | 46      
+RICE_south_ethiopia_l_english.yml             | 596      | 558      | 93.6 % | 38      
+rice_magadha_l_english.yml                    | 983      | 945      | 96.1 % | 38      
+rice_siwa_l_english.yml                       | 501      | 474      | 94.6 % | 27      
+rice_guanche_l_english.yml                    | 440      | 415      | 94.3 % | 25      
+rice_tuareg_l_english.yml                     | 555      | 530      | 95.5 % | 25      
+rice_zhangzhung_l_english.yml                 | 1368     | 1343     | 98.2 % | 25      
+rice_khuzestan_l_english.yml                  | 521      | 499      | 95.8 % | 22      
+rice_bozo_l_english.yml                       | 538      | 517      | 96.1 % | 21      
+rice_siberia_l_english.yml                    | 496      | 476      | 96.0 % | 20      
+rice_upper_egypt_l_english.yml                | 736      | 716      | 97.3 % | 20      
+rice_yazd_l_english.yml                       | 581      | 561      | 96.6 % | 20      
+rice_sardinia_l_english.yml                   | 693      | 674      | 97.3 % | 19      
+rice_yazidi_l_english.yml                     | 542      | 523      | 96.5 % | 19      
+rice_granada_l_english.yml                    | 752      | 734      | 97.6 % | 18      
+rice_mayo_l_english.yml                       | 532      | 514      | 96.6 % | 18      
+rice_mordvin_l_english.yml                    | 506      | 488      | 96.4 % | 18      
+rice_bamian_l_english.yml                     | 436      | 420      | 96.3 % | 16      
+rice_galicia2_l_english.yml                   | 603      | 587      | 97.3 % | 16      
+rice_misc_l_english.yml                       | 1269     | 1253     | 98.7 % | 16      
+rice_aachen_l_english.yml                     | 447      | 432      | 96.6 % | 15      
+rice_bookmarks_l_english.yml                  | 379      | 364      | 96.0 % | 15      
+================================================================================

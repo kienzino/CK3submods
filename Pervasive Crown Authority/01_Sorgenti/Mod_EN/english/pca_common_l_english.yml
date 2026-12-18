@@ -1,0 +1,52 @@
+﻿l_english:
+ pca_declare_war_hook_on_top_liege: "I cannot declare this war without using a [hook|E] on my [top_liege|E] due to [GetPlayer.GetTopLiege.GetHerHis] [crown_authority|E]"
+ PCA_I_CANNOT_DECLARE_WAR_WITHOUT_USING_HOOK_ON_LIEGE_OF_LIEGE: "I cannot declare this war without using a [hook|E] on my [pca_liege_of_liege|E] due to [GetPlayer.GetLiege.GetLiege.GetHerHis] [crown_authority|E]"
+ PCA_I_CANNOT_DECLARE_WAR_WITHOUT_USING_HOOK_ON_LIEGE_UNDER_TOP_LIEGE: "I cannot declare this war without using a [hook|E] on my [pca_liege_under_top_liege|E] due to [GetPlayer.GetLiege.GetLiege.GetLiege.GetHerHis] [crown_authority|E]"
+ pca_admin_all_vassal_wars_banned: "The [laws|E] of your [top_liege|E] prevents you from declaring [war|E]"
+ 
+ PCA_WAR_TOP_LIEGE_HOOK: "Use a [hook|E] on [top_liege|E]"
+ PCA_WAR_LIEGE_OF_LIEGE_HOOK: "Use a [hook|E] on [pca_liege_of_liege|E]"
+ PCA_WAR_LIEGE_UNDER_TOP_LIEGE_HOOK: "Use a [hook|E] on [pca_liege_under_top_liege|E]"
+ 
+ game_concept_pca_liege_of_liege: "Liege's Liege"
+ game_concept_pca_liege_of_liege_desc: "This is the [liege|E] of your [liege|E]. They are not your [top_liege|E]."
+ 
+ game_concept_pca_liege_under_top_liege: "Liege's Liege's Liege"
+ game_concept_pca_liege_under_top_liege_desc: "This is the [liege|E] of your [pca_liege_of_liege|E]. They are a [direct_vassal|E] of your [top_liege|E]."
+ 
+ game_rule_category_pca_pervasiveness: "Law Pervasiveness"
+ 
+ rule_pca_vassal_war_law_strength: "Vassal War Law Pervasiveness"
+ setting_pca_lax_vassal_war_law: "Lax"
+ setting_pca_lax_vassal_war_law_desc: "[vassals|E] need a [hook|E] to declare a [war|E] if their direct [liege_possessive|E] [crown_authority|E] prevents it, as per the vanilla CK3 experience."
+ setting_pca_medium_vassal_war_law: "#high Default#!"
+ setting_pca_medium_vassal_war_law_desc: "[vassals|E] need a [hook|E] to declare internal [war|E] if their target's [liege_possessive|E] [crown_authority|E] prevents internal wars. Vassals need a hook to declare external wars if their liege or above's crown authority prevents external wars."
+ setting_pca_strict_vassal_war_law: "Strict"
+ setting_pca_strict_vassal_war_law_desc: "[vassals|E] need a [hook|E] to declare [war|E] if their [liege|E] or above's [crown_authority|E] prevents it."
+ 
+ rule_pca_vassal_hook_requirement: "Vassal War Hook Requirement"
+ setting_pca_vassal_hook_requirement_usable: "Any Usable Hook"
+ setting_pca_vassal_hook_requirement_usable_desc: "If prevented by the realm's [laws|E] from declaring [war|E], a [vassal|E] only needs usable [hooks|E] on the relavant [lieges|E] to declare war."
+ setting_default_pca_vassal_hook_requirement: "#high Default#!"
+ setting_default_pca_vassal_hook_requirement_desc: "If prevented by the realm's [laws|E] from declaring [war|E], a [vassal|E] only needs a usable [hook|E] on their direct [liege|E] to declare war, but needs [strong_hooks|E] on the relevant higher lieges to declare war."
+ setting_pca_vassal_hook_requirement_strong: "Strong Hook"
+ setting_pca_vassal_hook_requirement_strong_desc: "If prevented by the realm's [laws|E] from declaring [war|E], a [vassal|E] needs [strong_hooks|E] on the relavant [lieges|E] to declare war."
+ 
+ rule_pca_vassal_war_law_government: "Vassal War Law Government"
+ setting_default_pca_vassal_war_law_government: "#high Default#!"
+ setting_default_pca_vassal_war_law_government_desc: "In [mandala|E], [tribal|E], or [wanua|E] realms, [vassals|E] never need a [hook|E] on their [liege|E] to declare [war|E], as per the vanilla CK3 experience."
+ setting_pca_vassal_war_law_government_mandala: "Mandala"
+ setting_pca_vassal_war_law_government_mandala_desc: "[vassals|E] under a [liege|E] with the [mandala_decree_reverence|E] need a [hook|E] to declare internal [wars|E]. While vassals under a liege with the [mandala_decree_prosperity|E] need a hook to declare internal and external wars."
+ setting_pca_vassal_war_law_government_mandala_tribal: "Mandala, Tribal, & Wanua"
+ setting_pca_vassal_war_law_government_mandala_tribal_desc: "In [mandala|E], [tribal|E], or [wanua|E] realms, [vassals|E] need a [hook|E] on their [liege|E] to declare [war|E] if their leige has the relavant [law|E]."
+ setting_pca_vassal_war_law_government_tribal: "Tribal & Wanua"
+ setting_pca_vassal_war_law_government_tribal_desc: "[vassals|E] under a [liege|E] with [high_tribal_authority|E] need a [hook|E] to declare internal [wars|E]. While vassals under a liege with [absolute_tribal_authority|E] need a hook need a hook to declare internal and external wars."
+ 
+ pca_mandala_interal_vassal_war_effect_check: "[SelectLocalization( AccessGameRules.HasRuleWithFlag( 'pca_mandala_law' ), 'pca_interal_vassal_war_effect', 'pca_no_effect' )]"
+ pca_mandala_any_vassal_war_effect_check: "[SelectLocalization( AccessGameRules.HasRuleWithFlag( 'pca_mandala_law' ), 'pca_any_vassal_war_effect', 'pca_no_effect' )]"
+ pca_tribal_interal_vassal_war_effect_check: "[SelectLocalization( AccessGameRules.HasRuleWithFlag( 'pca_tribal_law' ), 'pca_interal_vassal_war_effect', 'pca_no_effect' )]"
+ pca_tribal_any_vassal_war_effect_check: "[SelectLocalization( AccessGameRules.HasRuleWithFlag( 'pca_tribal_law' ), 'pca_any_vassal_war_effect', 'pca_no_effect' )]"
+ 
+ pca_no_effect: ""
+ pca_interal_vassal_war_effect: "\n$EFFECT_LIST_BULLET$[vassals|E] cannot wage [war|E] against other Vassals unless they use a [hook|E] on their [liege|E]"
+ pca_any_vassal_war_effect: "\n$EFFECT_LIST_BULLET$[vassals|E] cannot wage any [war|E] unless they use a [hook|E] on their [liege|E]"

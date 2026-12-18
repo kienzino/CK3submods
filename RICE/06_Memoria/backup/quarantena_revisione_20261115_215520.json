@@ -1,0 +1,112 @@
+{
+  "game_concept_expedition_episode_long_desc": {
+    "en": "Each [greenland_expedition|E] is divided into three \\\"episodes\\\" that can have #Bold #P positive#!#!, #Bold neutral#!, or #Bold #N negative#!#! outcomes. Sometimes, these outcomes can be influenced by the [greenland_expedition_leader_s|E] [skills|E]. Regardless, these outcomes determine whether an [greenland_expedition|E] is considered a success or a failure.",
+    "it_corrupted": "Ogni [greenland_expedition|E] è suddivisa in tre \\\"episodi\\\" che possono concludersi #Bold #P positivamente#!#!, #Bold in modo neutro#!, oppure #Bold #N negativamente#!. A volte, questi risultati possono essere influenzati dalle [Concept('skill', 'abilità')|E] [greenland_expedition_leader_s|E]. Indipendentemente da ciò, questi risultati determinano se una [greenland_expedition|E] sarà considerata un successo oppure un fallimento.",
+    "errors": [
+      "Tag di stile (#TAG … #!) non bilanciati (profondità negativa o non chiusi)"
+    ],
+    "warnings": [],
+    "file": "Batch_TWR_INVALIDO.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T21:54:20"
+  },
+  "RICE_sicily_virgil_negative_modifier_17_desc": {
+    "en": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Vendidit hic auro patriam.\\n\\n\\\"This one sold his country for gold.\\\"#!\\n\\n",
+    "it_corrupted": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Vendidit hic auro patriam.\\n\\n\\\"Costui vendette la patria per l’oro.\\\"#!\\n\\n",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_TWR_INVALIDO.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T21:54:20"
+  },
+  "RICE_sicily_virgil_negative_modifier_21_desc": {
+    "en": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Spargere voces in vulgum ambiguas.\\n\\n\\\"Hence would he sow dark rumours in the crowd.\\\"#!\\n\\n",
+    "it_corrupted": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Spargere voces in vulgum ambiguas.\\n\\n\\\"Quindi spargeva voci ambigue tra il volgo.\\\"#!\\n\\n",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_TWR_INVALIDO.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T21:54:20"
+  },
+  "RICE_sicily_virgil_negative_modifier_23_desc": {
+    "en": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Sequiturque patrem non passibus aequis.\\n\\n\\\"He follows his father, but not with equal steps.\\\"#!\\n\\n",
+    "it_corrupted": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Sequiturque patrem non passibus aequis.\\n\\n\\\"E segue il padre con passi non uguali.\\\"#!\\n\\n",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_TWR_INVALIDO.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T21:54:20"
+  },
+  "RICE_sicily_virgil_negative_modifier_24_desc": {
+    "en": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Obstupui, steteruntque comae, et vox faucibus haesit.\\n\\n\\\"I was dismayed; my hair stood stiff, my voice held fast within my jaws.\\\"#!\\n\\n",
+    "it_corrupted": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Obstupui, steteruntque comae, et vox faucibus haesit.\\n\\n\\\"Rimasi sbigottito, si rizzarono i capelli e la voce si arrestò nella gola.\\\"#!\\n\\n",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_TWR_INVALIDO.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T21:54:20"
+  },
+  "RICE_sicily_virgil_negative_modifier_25_desc": {
+    "en": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic O nimium caelo et pelago confise sereno, nudus in ignota, Palinure, iacebis harena.\\n\\n\\\"You trusted — oh, Palinurus — far too much to a calm sky and sea. Your naked corpse will lie on an unknown shore.\\\"#!\\n\\n",
+    "it_corrupted": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic O nimium caelo et pelago confise sereno, nudus in ignota, Palinure, iacebis harena.\\n\\n\\\"Oh, Palinuro, troppo confidasti nel cielo e nel mare sereno: nudo giacerai su una sabbia ignota.\\\"#!\\n\\n",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_TWR_INVALIDO.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T21:54:20"
+  },
+  "RICE_sicily_virgil_negative_modifier_26_desc": {
+    "en": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Horror ubique animo, simul ipsa silentia terrent.\\n\\n\\\"All things were full of horror and affright, and dreadful even the silence of the night.\\\"#!\\n\\n",
+    "it_corrupted": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Horror ubique animo, simul ipsa silentia terrent.\\n\\n\\\"Orrore ovunque nell’animo, e al tempo stesso i silenzi stessi atterriscono.\\\"#!\\n\\n",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_TWR_INVALIDO.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T21:54:20"
+  },
+  "RICE_sicily_virgil_negative_modifier_28_desc": {
+    "en": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Tollimur in coelum curvato gurgite, et iidem subducta ad manes imos descendimus unda.\\n\\n\\\"Up to the sky an immense billow hoists us, then at once, as the wave sank down, down we plunge to the pit of hell.\\\"#!\\n\\n",
+    "it_corrupted": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Tollimur in coelum curvato gurgite, et iidem subducta ad manes imos descendimus unda.\\n\\n\\\"Veniamo sollevati al cielo dal gorgo ricurvo e subito, ritiratasi l’onda, sprofondiamo fino ai più bassi abissi.\\\"#!\\n\\n",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_TWR_INVALIDO.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T21:54:20"
+  },
+  "RICE_sicily_virgil_negative_modifier_29_desc": {
+    "en": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Omnia tuta timens.\\n\\n\\\"She fears everything now, even with all secure.\\\"#!\\n\\n",
+    "it_corrupted": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Omnia tuta timens.\\n\\n\\\"Teme tutto ormai, pur essendo tutto al sicuro.\\\"#!\\n\\n",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_TWR_INVALIDO.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T21:54:20"
+  },
+  "RICE_sicily_virgil_negative_modifier_30_desc": {
+    "en": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Quisque suos patimur manis.\\n\\n\\\"Each of us must suffer his own demanding ghost.\\\"#!\\n\\n",
+    "it_corrupted": "$RICE_sicily_virgil_modifier_intro_desc$\\n\\n#italic Quisque suos patimur manis.\\n\\n\\\"Ciascuno di noi soffre il proprio demone esigente.\\\"#!\\n\\n",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "Batch_TWR_INVALIDO.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T21:54:20"
+  }
+}

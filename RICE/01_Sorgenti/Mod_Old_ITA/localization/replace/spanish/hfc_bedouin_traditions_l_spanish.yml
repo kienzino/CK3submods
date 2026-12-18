@@ -1,0 +1,7 @@
+﻿l_spanish:
+tradition_hfc_bedouin_honor_codes_name: "Codice d’Onore dei Beduini"
+tradition_hfc_bedouin_honor_codes_desc: "Per i Beduini, l’onore è tutto: è definito dall’ospitalità e dalla sincerità, anche nei confronti dei nemici, e dal coraggio, per difendere la propria famiglia e la tribù. I capi che infrangono questo codice affrontano ostacoli da ogni parte, ma quelli che lo rispettano trovano nella benevolenza del loro popolo una potente risorsa."
+culture_parameter_generous_honest_brave_traits_more_valued: "I [personality_traits|E] come il tratto [GetTrait('generous').GetName( GetNullCharacter )], [GetTrait('honest').GetName( GetNullCharacter )], e [GetTrait('brave').GetName( GetNullCharacter )] sono considerati un segno di #P grande#! [prestige_i]"
+culture_parameter_greedy_deceitful_craven_traits_looked_down_upon: "I [personality_traits|E] come il tratto [GetTrait('craven').GetName( GetNullCharacter )], [GetTrait('deceitful').GetName( GetNullCharacter )], e [GetTrait('greedy').GetName( GetNullCharacter )] sono considerati un segno di #N disonorevole#! [prestige_i]"
+tradition_hfc_bedouin_oral_poetry_name: "Poesia Orale Beduina"
+tradition_hfc_bedouin_oral_poetry_desc: "La poesia è considerata un’arte nobile per i Beduini, quasi esclusivamente in forma orale e imparata a memoria. Una delle poche forme di intrattenimento nel deserto, molti passano il tempo a mettere insieme parole che abbiano un significato e un senso. I bambini crescono ascoltando per molte ore le storie di eroi e di valori culturali."

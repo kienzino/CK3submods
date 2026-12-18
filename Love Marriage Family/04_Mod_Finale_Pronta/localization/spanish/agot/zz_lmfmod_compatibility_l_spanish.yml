@@ -1,0 +1,10 @@
+﻿l_spanish:
+
+ # included from Travel the Distance
+ SAME_LOCATION_BONUS_DESC:0 "Stessa posizione: $VALUE|0=-+$"
+
+ # included from Dark Ages
+ darkages_difficult_marriage_modifier_lvl1:0 "Buona abilità non eguagliata: $VALUE|+=0$"
+ darkages_difficult_marriage_modifier_lvl2:0 "Ottima abilità non eguagliata: $VALUE|+=0$"
+ darkages_difficult_marriage_modifier_lvl3:0 "Abilità brillante non eguagliata: $VALUE|+=0$"
+ darkages_difficult_marriage_modifier_lvl4:0 "Abilità di livello mondiale non eguagliata: $VALUE|+=0$"

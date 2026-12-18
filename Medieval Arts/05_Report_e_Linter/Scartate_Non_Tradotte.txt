@@ -1,0 +1,3 @@
+[Batch_Quarantena_Da_Correggere_Rifinito.yml] MA_peel_castle3: Castello di Peel
+[Batch_Quarantena_Da_Correggere_Rifinito.yml] building_type_MA_athenaion: Athenaion di Siracusa
+[Batch_Quarantena_Da_Correggere_Rifinito.yml] building_type_MA_parigoritissa: Panagia Parigoritissa

@@ -1,0 +1,3 @@
+﻿l_spanish:
+ interactive_help_house_member_interaction_desc:3 "[recipient.LocalPlayerString('Offriti di unirti alla tua ', 'Offriti di unirti alla ')][war|e][Select_CString(recipient.IsLocalPlayer, '', ' ')][Select_CString(recipient.IsLocalPlayer, '', recipient.Custom('ITA_di_te_ShortUINameNoTooltip'))] in qualità di membro della stessa [house|E]."
+ setting_vassal_distance_land_or_sea:0 "Confinanti via terra o mare"

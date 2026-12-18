@@ -1,0 +1,404 @@
+﻿l_spanish:
+# ==============================================================================
+# BATCH MIV BANNERMEN RESIDUI 002 (100 chiavi)
+# ==============================================================================
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [hostage|E]"
+ interactive_bannermen_desc_hostage_self:0 "È [hostage|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [child|E] is $MIV_P_YOUR$ [hostage|E]"
+ interactive_bannermen_desc_hostage_child:0 "Un suo [child|E] è [hostage|E] $MIV_P_YOUR$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [guardian|E]"
+ interactive_bannermen_desc_guardian:0 "È [guardian|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are of $MIV_P_YOUR$ [dynasty|E]"
+ interactive_bannermen_desc_dynasty:0 "Appartiene alla [dynasty|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_amity_desc #E $default_house_relation_level_amity$#!#!"
+ interactive_bannermen_desc_hr_amity:0 "$MIV_P_YOUR_C$, la [Concept('house_relation', 'relazione tra casate')|E] è #TOOLTIP:default_house_relation_level_amity_desc #E $default_house_relation_level_amity$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_cordial_desc #E $default_house_relation_level_cordial$#!#!"
+ interactive_bannermen_desc_hr_cordial:0 "$MIV_P_YOUR_C$, la [Concept('house_relation', 'relazione tra casate')|E] è #TOOLTIP:default_house_relation_level_cordial_desc #E $default_house_relation_level_cordial$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_feud_desc #E $default_house_relation_level_feud$#!#!"
+ interactive_bannermen_desc_hr_feud:0 "$MIV_P_YOUR_C$, la [Concept('house_relation', 'relazione tra casate')|E] è #TOOLTIP:default_house_relation_level_feud_desc #E $default_house_relation_level_feud$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_friendly_desc #E $default_house_relation_level_friendly$#!#!"
+ interactive_bannermen_desc_hr_friendly:0 "$MIV_P_YOUR_C$, la [Concept('house_relation', 'relazione tra casate')|E] è #TOOLTIP:default_house_relation_level_friendly_desc #E $default_house_relation_level_friendly$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_quarrel_desc #E $default_house_relation_level_quarrel$#!#!"
+ interactive_bannermen_desc_hr_quarrel:0 "$MIV_P_YOUR_C$, la [Concept('house_relation', 'relazione tra casate')|E] è #TOOLTIP:default_house_relation_level_quarrel_desc #E $default_house_relation_level_quarrel$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_relation|E] is #TOOLTIP:default_house_relation_level_rivalry_desc #E $default_house_relation_level_rivalry$#!#!"
+ interactive_bannermen_desc_hr_rivalry:0 "$MIV_P_YOUR_C$, la [Concept('house_relation', 'relazione tra casate')|E] è #TOOLTIP:default_house_relation_level_rivalry_desc #E $default_house_relation_level_rivalry$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are in $MIV_P_YOUR$ [house_bloc|E]"
+ interactive_bannermen_desc_bloc_same:0 "Appartiene alla stessa [Concept('house_bloc', 'coalizione di casate')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [best_friend|E]"
+ interactive_bannermen_desc_rel_best_friend:0 "È [Concept('best_friend', 'miglior amico')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [friend|E]"
+ interactive_bannermen_desc_rel_friend:0 "È [friend|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [lover|E]"
+ interactive_bannermen_desc_rel_lover:0 "È [lover|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [nemesis|E]"
+ interactive_bannermen_desc_rel_nemesis:0 "È [nemesis|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [rival|E]"
+ interactive_bannermen_desc_rel_rival:0 "È [rival|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [blood_brother|E]"
+ interactive_bannermen_desc_rel_fam_bloodbro:0 "È [Concept('blood_brother', 'fratello di sangue')|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [soulmate|E]"
+ interactive_bannermen_desc_rel_fam_soulmate:0 "È [Concept('soulmate', 'anima gemella')|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [lover|E]"
+ interactive_bannermen_desc_rel_fam_lover:0 "È [lover|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [best_friend|E]"
+ interactive_bannermen_desc_rel_fam_best_friend:0 "È [Concept('best_friend', 'miglior amico')|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [friend|E]"
+ interactive_bannermen_desc_rel_fam_friend:0 "È [friend|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [nemesis|E]"
+ interactive_bannermen_desc_rel_fam_nemesis:0 "È [nemesis|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [close_family|E]#E 's#! [rival|E]"
+ interactive_bannermen_desc_rel_fam_rival:0 "È [rival|E] dei #E suoi#! [Concept('close_family', 'parenti stretti')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [soulmate|E]"
+ interactive_bannermen_desc_rel_soulmate:0 "È [Concept('soulmate', 'anima gemella')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share $MIV_P_YOUR$ [rite|E] (#E $trait_zealous$#!)"
+ interactive_bannermen_desc_trait_zealous:0 "Condivide il [rite|E] ($MIV_P_YOUR$) (#E $trait_zealous$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They do not share $MIV_P_YOUR$ [faith|E] (#E $trait_zealous$#!)"
+ interactive_bannermen_desc_trait_zealous_righteous:0 "Non condivide la [faith|E] ($MIV_P_YOUR$) (#E $trait_zealous$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They follow another [rite|E] of $MIV_P_YOUR$ [faith|E] (#E $trait_zealous$#!)"
+ interactive_bannermen_desc_trait_zealous_other_rite:0 "Segue un altro [rite|E] della [faith|E] ($MIV_P_YOUR$) (#E $trait_zealous$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [rite|E] embraces $MIV_P_YOUR$ [faith|E] (#E $trait_zealous$#!)"
+ interactive_bannermen_desc_trait_zealous_syncretic:0 "Il suo [rite|E] accoglie la [faith|E] ($MIV_P_YOUR$) (#E $trait_zealous$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share $MIV_P_YOUR$ [rite|E] (#E $trait_cynical$#!)"
+ interactive_bannermen_desc_trait_cynical:0 "Condivide il [rite|E] ($MIV_P_YOUR$) (#E $trait_cynical$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They do not share $MIV_P_YOUR$ [faith|E] (#E $trait_cynical$#!)"
+ interactive_bannermen_desc_trait_cynical_righteous:0 "Non condivide la [faith|E] ($MIV_P_YOUR$) (#E $trait_cynical$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They follow another [rite|E] of $MIV_P_YOUR$ [faith|E] (#E $trait_cynical$#!)"
+ interactive_bannermen_desc_trait_cynical_other_rite:0 "Segue un altro [rite|E] della [faith|E] ($MIV_P_YOUR$) (#E $trait_cynical$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [rite|E] embraces $MIV_P_YOUR$ [faith|E] (#E $trait_cynical$#!)"
+ interactive_bannermen_desc_trait_cynical_syncretic:0 "Il suo [rite|E] accoglie la [faith|E] ($MIV_P_YOUR$) (#E $trait_cynical$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share $MIV_P_YOUR$ [culture|E]"
+ interactive_bannermen_desc_same_culture:0 "Condivide la [culture|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [house_relation|E] with $MIV_P_YOUR$ enemy is #TOOLTIP:default_house_relation_level_amity_desc #E $default_house_relation_level_amity$#!#!"
+ interactive_bannermen_desc_hre_amity:0 "La sua [Concept('house_relation', 'relazione tra casate')|E] con il nemico ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_amity_desc #E $default_house_relation_level_amity$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [house_relation|E] with $MIV_P_YOUR$ enemy is #TOOLTIP:default_house_relation_level_friendly_desc #E $default_house_relation_level_friendly$#!#!"
+ interactive_bannermen_desc_hre_friendly:0 "La sua [Concept('house_relation', 'relazione tra casate')|E] con il nemico ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_friendly_desc #E $default_house_relation_level_friendly$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [house_relation|E] with $MIV_P_YOUR$ enemy is #TOOLTIP:default_house_relation_level_cordial_desc #E $default_house_relation_level_cordial$#!#!"
+ interactive_bannermen_desc_hre_cordial:0 "La sua [Concept('house_relation', 'relazione tra casate')|E] con il nemico ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_cordial_desc #E $default_house_relation_level_cordial$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [house_relation|E] with $MIV_P_YOUR$ enemy is #TOOLTIP:default_house_relation_level_quarrel_desc #E $default_house_relation_level_quarrel$#!#!"
+ interactive_bannermen_desc_hre_quarrel:0 "La sua [Concept('house_relation', 'relazione tra casate')|E] con il nemico ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_quarrel_desc #E $default_house_relation_level_quarrel$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [house_relation|E] with $MIV_P_YOUR$ enemy is #TOOLTIP:default_house_relation_level_rivalry_desc #E $default_house_relation_level_rivalry$#!#!"
+ interactive_bannermen_desc_hre_rivalry:0 "La sua [Concept('house_relation', 'relazione tra casate')|E] con il nemico ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_rivalry_desc #E $default_house_relation_level_rivalry$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [house_relation|E] with $MIV_P_YOUR$ enemy is #TOOLTIP:default_house_relation_level_feud_desc #E $default_house_relation_level_feud$#!#!"
+ interactive_bannermen_desc_hre_feud:0 "La sua [Concept('house_relation', 'relazione tra casate')|E] con il nemico ($MIV_P_YOUR$) è #TOOLTIP:default_house_relation_level_feud_desc #E $default_house_relation_level_feud$#!#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [blood_brother|E]"
+ interactive_bannermen_desc_bloodbro:0 "È [Concept('blood_brother', 'fratello di sangue')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share $MIV_P_YOUR$ [rite|E]"
+ interactive_bannermen_desc_same_faith:0 "Condivide il [rite|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are of $MIV_P_YOUR$ [house|E]"
+ interactive_bannermen_desc_house:0 "Appartiene alla [house|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [close_family|E] claims $MIV_P_YOUR$ [titles|E]"
+ interactive_bannermen_desc_pretender_kin:0 "I suoi [Concept('close_family', 'parenti stretti')|E] vantano pretese sui [titles|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [house|E] claims $MIV_P_YOUR$ [titles|E]"
+ interactive_bannermen_desc_pretender_house:0 "La sua [house|E] vanta pretese sui [titles|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [rival|E] claims $MIV_P_YOUR$ [titles|E]"
+ interactive_bannermen_desc_pretender_foe:0 "Il suo [rival|E] vanta pretese sui [titles|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [spouse|E] claims $MIV_P_YOUR$ [titles|E]"
+ interactive_bannermen_desc_pretender_spouse:0 "Il suo [spouse|E] vanta pretese sui [titles|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [heir|E] claims $MIV_P_YOUR$ [titles|E]"
+ interactive_bannermen_desc_pretender_heir:0 "Il suo [heir|E] vanta pretese sui [titles|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [extended_family|E] claims $MIV_P_YOUR$ [titles|E]"
+ interactive_bannermen_desc_pretender_extkin:0 "La sua [Concept('extended_family', 'famiglia allargata')|E] vanta pretese sui [titles|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [dynasty|E] claims $MIV_P_YOUR$ [titles|E]"
+ interactive_bannermen_desc_pretender_dynasty:0 "La sua [dynasty|E] vanta pretese sui [titles|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante tra parola e funzione [liege.LocalPlayerString('', ' ]"]
+# [EN]: "Their [courtier|E] is $MIV_P_YOUR$ enemy's [hostage|E]"
+ interactive_bannermen_desc_hostage_war:0 "Un suo [courtier|E] è [hostage|E] del nemico $MIV_P_YOUR$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They do not share $MIV_P_YOUR$ [government|E]"
+ interactive_bannermen_desc_government_different:0 "Non condivide il [government|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [prestige_level|E] far exceeds theirs"
+ interactive_bannermen_desc_gov_prestige_you_far_exceed:0 "Il [Concept('prestige_level', 'livello di fama')|E] ($MIV_P_YOUR_C$) lo supera di molto"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [prestige_level|E] exceeds theirs"
+ interactive_bannermen_desc_gov_prestige_you_exceed:0 "Il [Concept('prestige_level', 'livello di fama')|E] ($MIV_P_YOUR_C$) supera il suo"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [prestige_level|E] exceeds $MIV_P_YOURS$"
+ interactive_bannermen_desc_gov_prestige_they_exceed:0 "Il suo [Concept('prestige_level', 'livello di fama')|E] supera $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [prestige_level|E] far exceeds $MIV_P_YOURS$"
+ interactive_bannermen_desc_gov_prestige_they_far_exceed:0 "Il suo [Concept('prestige_level', 'livello di fama')|E] supera di gran lunga $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [influence_level|E] far exceeds theirs"
+ interactive_bannermen_desc_gov_influence_you_far_exceed:0 "Il [Concept('influence_level', 'livello d’influenza')|E] ($MIV_P_YOUR_C$) lo supera di molto"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [influence_level|E] exceeds theirs"
+ interactive_bannermen_desc_gov_influence_you_exceed:0 "Il [Concept('influence_level', 'livello d’influenza')|E] ($MIV_P_YOUR_C$) supera il suo"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [influence_level|E] exceeds $MIV_P_YOURS$"
+ interactive_bannermen_desc_gov_influence_they_exceed:0 "Il suo [Concept('influence_level', 'livello d’influenza')|E] supera $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [influence_level|E] far exceeds $MIV_P_YOURS$"
+ interactive_bannermen_desc_gov_influence_they_far_exceed:0 "Il suo [Concept('influence_level', 'livello d’influenza')|E] supera di gran lunga $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [merit_level|E] far exceeds theirs"
+ interactive_bannermen_desc_gov_merit_you_far_exceed:0 "Il [Concept('merit_level', 'grado di merito')|E] ($MIV_P_YOUR_C$) lo supera di molto"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [merit_level|E] exceeds theirs"
+ interactive_bannermen_desc_gov_merit_you_exceed:0 "Il [Concept('merit_level', 'grado di merito')|E] ($MIV_P_YOUR_C$) supera il suo"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [merit_level|E] exceeds $MIV_P_YOURS$"
+ interactive_bannermen_desc_gov_merit_they_exceed:0 "Il suo [Concept('merit_level', 'grado di merito')|E] supera $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [merit_level|E] far exceeds $MIV_P_YOURS$"
+ interactive_bannermen_desc_gov_merit_they_far_exceed:0 "Il suo [Concept('merit_level', 'grado di merito')|E] supera di gran lunga $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] far exceeds theirs"
+ interactive_bannermen_desc_gov_devotion_you_far_exceed:0 "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR_C$) lo supera di molto"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [piety_level|E] exceeds theirs"
+ interactive_bannermen_desc_gov_devotion_you_exceed:0 "Il [Concept('piety_level', 'livello di devozione')|E] ($MIV_P_YOUR_C$) supera il suo"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [piety_level|E] exceeds $MIV_P_YOURS$"
+ interactive_bannermen_desc_gov_devotion_they_exceed:0 "Il suo [Concept('piety_level', 'livello di devozione')|E] supera $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [piety_level|E] far exceeds $MIV_P_YOURS$"
+ interactive_bannermen_desc_gov_devotion_they_far_exceed:0 "Il suo [Concept('piety_level', 'livello di devozione')|E] supera di gran lunga $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] far exceeds theirs"
+ interactive_bannermen_desc_gov_splendor_you_far_exceed:0 "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR_C$) lo supera di molto"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "$MIV_P_YOUR_C$ [dynasty_prestige_level|E] exceeds theirs"
+ interactive_bannermen_desc_gov_splendor_you_exceed:0 "Il [Concept('dynasty_prestige_level', 'livello di splendore')|E] ($MIV_P_YOUR_C$) supera il suo"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [dynasty_prestige_level|E] exceeds $MIV_P_YOURS$"
+ interactive_bannermen_desc_gov_splendor_they_exceed:0 "Il suo [Concept('dynasty_prestige_level', 'livello di splendore')|E] supera $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "Their [dynasty_prestige_level|E] far exceeds $MIV_P_YOURS$"
+ interactive_bannermen_desc_gov_splendor_they_far_exceed:0 "Il suo [Concept('dynasty_prestige_level', 'livello di splendore')|E] supera di gran lunga $MIV_P_YOURS$"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_unity|E] is #E $harmonious$#!"
+ interactive_bannermen_desc_gov_clan_unity_harmonious:0 "$MIV_P_YOUR_C$, l’[Concept('house_unity', 'unità della casata')|E] è #E $harmonious$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_unity|E] is #E $friendly$#!"
+ interactive_bannermen_desc_gov_clan_unity_friendly:0 "$MIV_P_YOUR_C$, l’[Concept('house_unity', 'unità della casata')|E] è #E $friendly$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_unity|E] is #E $impassive$#!"
+ interactive_bannermen_desc_gov_clan_unity_impassive:0 "$MIV_P_YOUR_C$, l’[Concept('house_unity', 'unità della casata')|E] è #E $impassive$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_unity|E] is #E $competitive$#!"
+ interactive_bannermen_desc_gov_clan_unity_competitive:0 "$MIV_P_YOUR_C$, l’[Concept('house_unity', 'unità della casata')|E] è #E $competitive$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [house_unity|E] is #E $antagonistic$#!"
+ interactive_bannermen_desc_gov_clan_unity_antagonistic:0 "$MIV_P_YOUR_C$, l’[Concept('house_unity', 'unità della casata')|E] è #E $antagonistic$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [title_tier|E] is [hegemony|E]"
+ interactive_bannermen_desc_liege_hegemony:0 "$MIV_P_YOUR_C$, il [Concept('title_tier', 'livello')|E] è [hegemony|E]"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [title_tier|E] is [empire|E]"
+ interactive_bannermen_desc_liege_empire:0 "$MIV_P_YOUR_C$, il [Concept('title_tier', 'livello')|E] è [empire|E]"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [title_tier|E] is [kingdom|E]"
+ interactive_bannermen_desc_liege_kingdom:0 "$MIV_P_YOUR_C$, il [Concept('title_tier', 'livello')|E] è [kingdom|E]"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They have #E $game_concept_tamed_dragons$#! and are $MIV_P_YOUR$ [ally|E]"
+ interactive_bannermen_desc_dragons_tamed_ally:0 "Ha #E $game_concept_tamed_dragons$#! e sono [ally|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They have #E $game_concept_owned_dragons$#! and are $MIV_P_YOUR$ [ally|E]"
+ interactive_bannermen_desc_dragons_owned_ally:0 "Possiede #E $game_concept_owned_dragons$#! e sono [ally|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [government|E] is #E $nights_watch_government$#!"
+ interactive_bannermen_desc_liege_nights_watch:0 "$MIV_P_YOUR_C$, il [government|E] è #E $nights_watch_government$#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [ally|E]"
+ interactive_bannermen_desc_allied:0 "È [ally|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [heir|E]"
+ interactive_bannermen_desc_heir:0 "È [heir|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [knight|E]"
+ interactive_bannermen_desc_knight:0 "È [knight|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They hold a [pressed_claim|E] on $MIV_P_YOUR$ [primary_title|E]"
+ interactive_bannermen_desc_claimant_strong:0 "Possiede una [Concept('pressed_claim', 'rivendicazione esercitata')|E] sul [Concept('primary_title', 'titolo primario')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They hold an [unpressed_claim|E] on $MIV_P_YOUR$ [primary_title|E]"
+ interactive_bannermen_desc_claimant_weak:0 "Possiede una [Concept('unpressed_claim', 'rivendicazione non esercitata')|E] sul [Concept('primary_title', 'titolo primario')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They are $MIV_P_YOUR$ [favorite_child|E]"
+ interactive_bannermen_desc_favchild:0 "È [Concept('favorite_child', 'figlio preferito')|E] ($MIV_P_YOUR$)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 500#!"
+ interactive_bannermen_desc_realm_size_500:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 500#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 450#!"
+ interactive_bannermen_desc_realm_size_450:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 450#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 400#!"
+ interactive_bannermen_desc_realm_size_400:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 400#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 350#!"
+ interactive_bannermen_desc_realm_size_350:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 350#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 300#!"
+ interactive_bannermen_desc_realm_size_300:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 300#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 250#!"
+ interactive_bannermen_desc_realm_size_250:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 250#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 200#!"
+ interactive_bannermen_desc_realm_size_200:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 200#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 150#!"
+ interactive_bannermen_desc_realm_size_150:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 150#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 100#!"
+ interactive_bannermen_desc_realm_size_100:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 100#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 50#!"
+ interactive_bannermen_desc_realm_size_50:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 50#!"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 500#! (mitigated by [opinion|e])"
+ interactive_bannermen_desc_realm_liked_500:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 500#! (attenuata dall’[opinion|e])"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: validate_full: ["Spazio mancante dopo funzione [liege.LocalPlayerString('', 'd] prima della parola successiva"]
+# [EN]: "$MIV_P_YOUR_C$ [realm_size|E] is over #E 450#! (mitigated by [opinion|e])"
+ interactive_bannermen_desc_realm_liked_450:0 "$MIV_P_YOUR_C$, la [Concept('realm_size', 'grandezza del regno')|E] supera #E 450#! (attenuata dall’[opinion|e])"
+

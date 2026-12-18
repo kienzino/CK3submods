@@ -1,0 +1,13 @@
+{
+  "VIETmisc.0402.info": {
+    "en": "#emphasis Historical Context:#! This eye salve recipe comes from a 10th or 11th century medical book from Anglo-Saxon England, called #italic Lanucgna#! (meaning \\\"remedies\\\" in Old English). It lists a variety of cures for minor medical ailments for people and animals; most of the remedies are simple ointments or drinks made of few ingredients. Wild strawberries (#italic Fragaria vesca#!), the kind that was commonly consumed in the medieval Old World, have traditionally been used for a variety of medicinal reasons.",
+    "it_corrupted": "#emphasis Contesto storico:#! Questa ricetta per un collirio proviene dal #italic Lacnunga#! (parola che in antico inglese significa \\\"rimedi\\\"), un ricettario medico anglosassone del X o XI secolo. Il manoscritto raccoglie una vasta gamma di cure per piccoli malanni di uomini e animali, composte perlopiù da semplici unguenti o infusi a base di erbe. Le fragole di bosco (#italic Fragaria vesca#!), la varietà comunemente diffusa nel Vecchio Mondo medievale, trovavano largo impiego nella medicina tradizionale dell’epoca.",
+    "errors": [
+      "Numeri cablati / segni / percentuali disallineati: EN=['10', '11'] vs IT=[]"
+    ],
+    "warnings": [],
+    "file": "Fix_Audit_Finale_VIET.yml",
+    "attempts": 2,
+    "ts": "2026-11-26T12:20:19"
+  }
+}

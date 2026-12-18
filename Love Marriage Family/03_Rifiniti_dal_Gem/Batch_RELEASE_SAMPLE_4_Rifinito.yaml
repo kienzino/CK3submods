@@ -1,0 +1,5 @@
+l_spanish:
+ lmf_heir.2052.desc.two:0 "i nomi di due [suitor_1.Custom('WomenMenGirlsBoys')] che potrebbero interessar[Select_CString(secondary_actor.IsFemale, 'le', 'gli')] "
+ given_leave_to_marry_corresponding:0 "[CHARACTER.Custom('ITA_il_Char_U_Pi')|U][CHARACTER.GetShortUIName|U] e [TARGET_CHARACTER.Custom('ITA_il_Char_U_Pi')][TARGET_CHARACTER.GetShortUIName] [Select_CString(Or(CHARACTER.IsLocalPlayer, TARGET_CHARACTER.IsLocalPlayer), 'avete trovato', 'hanno trovato')] il vero amore dopo aver ricevuto il permesso di [Select_CString(Or(CHARACTER.IsLocalPlayer, TARGET_CHARACTER.IsLocalPlayer), 'sposarvi', 'sposarsi')]."
+ allow_love_match_interaction_tt:0 "[recipient.Custom('ITA_a_te_ShortUIName')|U] sarà concesso il permesso di [recipient.LocalPlayerString('sposarti', 'sposarsi')] per amore e di cercare un partito in autonomia"
+ lmf_extoll_virtuous:0 "[ROOT.GetCharacter.Custom('lmf_extoll_trait')][Select_CString(ROOT.GetCharacter.IsFemale, 'una', 'un')] [ROOT.GetCharacter.GetWomanMan] di virtù [ROOT.GetCharacter.GetFaith.GetReligion.GetAdjectiveNoTooltip]."

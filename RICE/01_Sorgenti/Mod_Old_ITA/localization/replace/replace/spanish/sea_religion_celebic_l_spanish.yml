@@ -1,0 +1,190 @@
+﻿l_spanish:
+# ALL ADAPTED FROM RAJAS OF ASIA
+# Aluk / Alukta tweaks and changes
+aluk:0 "Aluk To Dolo"
+aluk_adj:0 "Aluk To Dolo"
+aluk_adherent:0 "Aluk To Dolo"
+aluk_adherent_plural:0 "Aluk To Dolo" #
+aluk_old:0 "Aluk To Dolo" # Antico(a) Aluk To Dolo
+aluk_old_adj:0 "Aluk To Dolo" # Antico(a) Aluk To Dolo
+aluk_old_adherent:0 "Aluk To Dolo" # Antico(a) Aluk To Dolo
+aluk_old_adherent_plural:0 "Aluk To Dolo" # Antichi(e) Aluk To Dolo
+## Little dictionary of Aluk deities
+# Puang Matua - Aluk chief deity and ruler of heavens ; "the old lord"
+# Gaun ti Kembong - god of sky, resides between heaven and earth ; "the swollen cloud / the self-expanding cloud"
+# Pong Banggai di Rante - god of earth ; first to do ubi ritual and thus creator of yams ; "the master of the plains"
+# Indo' Belo Tumbang - goddess of the medicine that cures the sick in the Maro ritual ; "the lady who dances beautifully"
+# Pong Tulak Padang - god of the underworld ; carries the earth in the palms of his hands ; "supporter of the earth"
+# Indo' Ongon-Ongon - bad tempered spouse of Pong Tulak Padang, responsible for Earthquakes ; untranslatable
+# Pong Tulangdenna - resides in the irrigation canals serving the rice fields
+# Pong Lalondong - judge of the dead ; "the lord who is a cock"
+# To Sopai - frightful river-god of the Sa'dan, often visualized as a gigantic eel ; should probably not be water god though
+# Tim-bayo Kila - "the flash of lightning"
+# Usuk Sangbamban - "rib of one piece"
+# Indo' Samadenna - "mother all there is"
+# Indo' Pare'-Pare' - "mother small rice species"
+# Heaven and Earth gods be both very important
+aluk_high_god_name_alternate:0 "$aluk_fertility_god_name$"
+aluk_high_god_name_alternate_possessive:0 "di $aluk_fertility_god_name$" #
+# household-size deity that is responisble for protection of rice fields
+aluk_household_god_name:0 "Pong Tulangdenna"
+aluk_household_god_name_possessive:0 "di Pong Tulangdenna"
+# no specific night god, but Pong Tulak Padang is associated with day-night cycle
+aluk_night_god_name:0 "$aluk_wealth_god_name$"
+aluk_night_god_name_possessive:0 "di $aluk_wealth_god_name$" #
+#alukta_desc:0 "Aluk To Dolo, or simply Alukta, is the native faith of Toraja and Mandarese people. They believe that heaven and earth were once united, until came a darkness, a separation, and finally the light. Traditional law governs social life, agriculture, and the rituals undertaken at life and death."
+# rante - cerempnial site
+aluk_house_of_worship_2:0 "nel Rante" # $aluk_house_of_worship$
+# bate - enormous bamboo pole adorned with sacral objects which is erected during a great maro-ritual
+# Sureq Galigo - creation myth of Bugis people ; written down around 18th century
+aluk_religious_text:0 "le storie sacre" # i racconti sacri
+aluk_religious_text_2:0 "nel Burake Tambolang" #
+aluk_religious_text_3:0 "del Burake Tambolang" # $aluk_religious_text$
+aluk_religious_symbol_2: "le Corna di Bufalo" #
+# Langi' - 'the heavens' ; realm of gods and spirits
+aluk_divine_realm: "il Langi'" #
+# Puya - the afterlife ; "la terra delle anime"
+# generic Sulawesi shamanism
+sulawesi_religion:0 "Sulawesi"
+sulawesi_religion_adj:0 "Sulawesiano" # (a) Sulawesi Nome geografico usato come denominazione religiosa
+sulawesi_religion_adherent:0 "Sulawesiano" # (a)
+sulawesi_religion_adherent_plural:0 "Sulawesiani" # (e)
+sulawesi_religion_desc:0 "Caratterizzate in genere dal rispetto per la natura, dal culto degli antenati e dalla fede negli spiriti, molte religioni indigene sono considerate diverse forme di paganesimo."
+celebic:0 "Padukunan"
+celebic_adj:0 "Padukunanista" #
+celebic_adherent:0 "Padukunanista" #
+celebic_adherent_plural:0 "Padukunanisti" # (a)
+celebic_desc:0 "Caratterizzate in genere dal rispetto per la natura, dal culto degli antenati e dalla fede negli spiriti, molte religioni indigene sono considerate diverse forme di paganesimo."
+celebic_old:0 "Antica Padukunan" # (o)
+celebic_old_adj:0 "Antico Padukunanista" # (a)
+celebic_old_adherent:0 "Antica Padukunanista" # (o)
+celebic_old_adherent_plural:0 "Antichi Padukunanisti" # (e), (e)
+celebic_old_desc:0 "Caratterizzate in genere dal rispetto per la natura, dal culto degli antenati e dalla fede negli spiriti, molte religioni indigene sono considerate diverse forme di paganesimo."
+# Malesung faith
+malesung:0 "Malesung"
+malesung_adj:0 "Malesung" #
+malesung_adherent:0 "Malesung" #
+malesung_adherent_plural:0 "Malesung" #
+malesung_desc:0 "Caratterizzate in genere dal rispetto per la natura, dal culto degli antenati e dalla fede negli spiriti, molte religioni indigene sono considerate diverse forme di paganesimo."
+malesung_old:0 "Antica Malesung" # (o)
+malesung_old_adj:0 "Antico Malesung" # (a)
+malesung_old_adherent:0 "Antico Malesungista" # (a)
+malesung_old_adherent_plural:0 "Antichi Malesungisti" # (e), (e)
+malesung_old_desc:0 "Caratterizzate in genere dal rispetto per la natura, dal culto degli antenati e dalla fede negli spiriti, molte religioni indigene sono considerate diverse forme di paganesimo."
+malesung_high_god_name:0 "Opo Empung Wangko"
+malesung_high_god_name_possessive:0 "di Opo Empung Wangko" #
+malesung_high_god_name_alternate:0 "Opo Wailan Wangko"
+malesung_high_god_name_alternate_possessive:0 "di Opo Wailan Wangko" #
+malesung_high_god_shehe:0 "Lui" # (Lei) Egli, Ella
+malesung_high_god_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+malesung_high_god_herhis:0 "Suo" # (a)
+malesung_high_god_herhim:0 "Lui" # (Lei) Egli, Ella
+malesung_good_god_father_sky:0 "$malesung_trickster_god_name$"
+malesung_good_god_ancestors:0 "il dotu-dotu"
+malesung_devil_name:0 "la Corruzione"
+malesung_devil_name_possessive:0 "della Corruzione"
+malesung_devil_shehe:0 "Lui" # (Lei) Egli, Ella
+malesung_devil_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+malesung_devil_herhis:0 "Suo" # (a)
+malesung_evil_god_decay:0 "il Degrado" # la Piaga
+malesung_evil_god_decay_possessive:0 "del Degrado" # della Paiaga
+malesung_evil_god_drought:0 "la Siccità"
+malesung_death_name:0 "la Morte"
+malesung_death_name_possessive:0 "della Morte"
+malesung_death_shehe:0 "Lui" # (Lei) Egli, Ella
+malesung_death_herhis:0 "Suo" # (a)
+malesung_death_herhim:0 "Lui" # (Lei) Egli, Ella
+malesung_creator_god_name:0 "$malesung_high_god_name$"
+malesung_creator_god_name_possessive:0 "di $malesung_high_god_name$" #
+malesung_creator_god_shehe:0 "$malesung_high_god_shehe$" # Lui # (Lei) Egli, Ella
+malesung_creator_god_herselfhimself:0 "$malesung_high_god_herselfhimself$" # Lui stesso # (Lei), (a), Egli(Ella) stesso(a)
+malesung_creator_god_herhis:0 "$malesung_high_god_herhis$" # Suo(a)
+malesung_creator_god_herhim:0 "$malesung_high_god_herhim$" # Lui(Lei) Egli, Ella
+malesung_health_god_name:0 "$malesung_high_god_name$"
+malesung_health_god_name_possessive:0 "di $malesung_high_god_name$"
+malesung_health_god_shehe:0 "$malesung_high_god_shehe$" # Lui # (Lei) Egli, Ella
+malesung_health_god_herselfhimself:0 "$malesung_high_god_herselfhimself$" # Lui stesso # (Lei), (a), Egli(Ella) stesso(a)
+malesung_health_god_herhis:0 "$malesung_high_god_herhis$" # Suo(a)
+malesung_health_god_herhim:0 "$malesung_high_god_herhim$" # Lui(Lei) Egli, Ella
+malesung_fertility_god_name:0 "$malesung_high_god_name$"
+malesung_fertility_god_name_possessive:0 "di $malesung_high_god_name$" #
+malesung_fertility_god_shehe:0 "$malesung_high_god_shehe$" # Lui # (Lei) Egli, Ella
+malesung_fertility_god_herselfhimself:0 "$malesung_high_god_herselfhimself$" # Lui stesso # (Lei), (a), Egli(Ella) stesso(a)
+malesung_fertility_god_herhis:0 "$malesung_high_god_herhis$" # Suo(a)
+malesung_fertility_god_herhim:0 "$malesung_high_god_herhim$" # Suo(a)
+malesung_wealth_god_name:0 "$malesung_high_god_name$"
+malesung_wealth_god_name_possessive:0 "di $malesung_high_god_name$" #
+malesung_wealth_god_shehe:0 "$malesung_high_god_shehe$" # Lui # (Lei) Egli, Ella
+malesung_wealth_god_herselfhimself:0 "$malesung_high_god_herselfhimself$" # Lui stesso # (Lei), (a), Egli(Ella) stesso(a)
+malesung_wealth_god_herhis:0 "$malesung_high_god_herhis$" # Suo(a)
+malesung_wealth_god_herhim:0 "$malesung_high_god_herhim$" # Lui (Lei) Egli, Ella
+malesung_household_god_name:0 "$malesung_high_god_name$"
+malesung_household_god_name_possessive:0 "di $malesung_high_god_name$" #
+malesung_household_god_shehe:0 "$malesung_high_god_shehe$" # Lui # (Lei) Egli, Ella
+malesung_household_god_herhis:0 "$malesung_high_god_herhis$" # Suo(a)
+malesung_household_god_herhim:0 "$malesung_high_god_herhim$" # Lui # (Lei) Egli, Ella
+malesung_fate_god_name:0 "il Destino"
+malesung_fate_god_name_possessive:0 "del Destino"
+malesung_fate_god_shehe:0 "Lui" # (Lei) Egli, Ella
+malesung_fate_god_herhim:0 "Lui" # (Lei) Egli, Ella
+malesung_fate_god_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+malesung_fate_god_herhis:0 "Suo" # (a)
+malesung_knowledge_god_name:0 "$malesung_high_god_name$"
+malesung_knowledge_god_name_possessive:0 "di $malesung_high_god_name$" #
+malesung_knowledge_god_shehe:0 "$malesung_high_god_shehe$" # Lui # (Lei) Egli, Ella
+malesung_knowledge_god_herselfhimself:0 "$malesung_high_god_herselfhimself$" # Lui stesso # (Lei), (a), Egli(Ella) stesso(a)
+malesung_knowledge_god_herhis:0 "$malesung_high_god_herhis$" # Suo(a)
+malesung_knowledge_god_herhim:0 "$malesung_high_god_herhim$" # Lui # (Lei) Egli, Ella
+malesung_war_god_name:0 "$malesung_high_god_name$"
+malesung_war_god_name_possessive:0 "di $malesung_high_god_name$" #
+malesung_war_god_shehe:0 "$malesung_high_god_shehe$" # Lui # (Lei) Egli, Ella
+malesung_war_god_herselfhimself:0 "$malesung_high_god_herselfhimself$" # Lui stesso # (Lei), (a), Egli(Ella) stesso(a)
+malesung_war_god_herhis:0 "$malesung_high_god_herhis$" # Suo(a)
+malesung_war_god_herhim:0 "$malesung_high_god_herhim$" # Lui # (Lei) Egli, Ella
+malesung_trickster_god_name:0 "Kokelebo"
+malesung_trickster_god_name_possessive:0 "di Kokelebo"
+malesung_trickster_god_herselfhimself:0 "Lui stesso" # (Lei), (a), Egli(Ella) stesso(a)
+malesung_trickster_god_herhis:0 "Suo" # (a)
+malesung_trickster_god_herhim:0 "Lui" # (Lei) Egli, Ella
+malesung_trickster_god_shehe:0 "Lui" # (Lei) Egli, Ella
+malesung_witch_god_name:0 "$malesung_trickster_god_name$"
+malesung_witch_god_name_possessive:0 "di $malesung_trickster_god_name$" #
+malesung_witch_god_herselfhimself:0 "$malesung_trickster_god_herselfhimself$" # Lui stesso (Lei), (a), Egli(Ella) stesso(a)
+malesung_witch_god_herhis:0 "$malesung_trickster_god_herhis$" # Suo(a)
+malesung_witch_god_herhim:0 "$malesung_trickster_god_herhim$" # Lui # (Lei) Egli, Ella
+malesung_witch_god_shehe:0 "$malesung_trickster_god_shehe$" # Lui # (Lei) Egli, Ella
+malesung_night_god_name:0 "$malesung_trickster_god_name$"
+malesung_night_god_name_possessive:0 "di $malesung_trickster_god_name$" #
+malesung_night_god_herselfhimself:0 "$malesung_trickster_god_herselfhimself$" # Lui stesso (Lei), (a), Egli(Ella) stesso(a)
+malesung_night_god_herhis:0 "$malesung_trickster_god_herhis$" # Suo(a)
+malesung_night_god_herhim:0 "$malesung_trickster_god_herhim$" # Lui # (Lei) Egli, Ella
+malesung_night_god_shehe:0 "$malesung_trickster_god_shehe$" # Lui # (Lei) Egli, Ella
+malesung_water_god_name:0 "$malesung_high_god_name$"
+malesung_water_god_name_possessive:0 "di $malesung_high_god_name$" #
+malesung_water_god_herselfhimself:0 "$malesung_high_god_herselfhimself$" # Lui stesso # (Lei), (a), Egli(Ella) stesso(a)
+malesung_water_god_herhis:0 "$malesung_high_god_herhis$" # Suo(a)
+malesung_water_god_shehe:0 "$malesung_high_god_shehe$" # Lui # (Lei) Egli, Ella
+malesung_water_god_herhim:0 "$malesung_high_god_herhim$" # Lui # (Lei) Egli, Ella
+malesung_bishop:0 "Tona'as"
+malesung_bishop_plural:0 "Tona'as"
+malesung_pantheon_term:0 "l’Opo-opo"
+malesung_pantheon_term_hashave:0 "hanno" # ha
+malesung_house_of_worship:0 "il tempio" #
+malesung_house_of_worship_plural:0 "i templi" #
+malesung_religious_symbol:0 "la Triquetra" #
+malesung_religious_text:0 "le storie sacre" # i racconti sacri
+malesung_religious_head_title:0 "Grande Sciamano" # Sommo(a), (a)
+malesung_religious_head_title_name:0 "Gran Consiglio" # Alto
+malesung_devotee:0 "devoto" # (a)
+malesung_devotee_plural:0 "devoti" # (e)
+malesung_priest:0 "Walian" # (o)
+malesung_priest_plural:0 "Waliani" # (e)
+malesung_priest_term_plural:0 "Waliani" # (e)
+malesung_priest_alternate_plural:1 "Anziani" # (e)
+malesung_divine_realm:0 "il Kalahwakan" #
+malesung_divine_realm_2:0 "nel Kasendukan" #
+malesung_divine_realm_3:0 "del Kasendukan" #
+malesung_positive_afterlife:0 "il Kasendukan" #
+malesung_positive_afterlife_2:0 "nel Kalahwakan" #
+malesung_positive_afterlife_3:0 "del Kalahwakan" #
+malesung_negative_afterlife:0 "gli Inferi" #

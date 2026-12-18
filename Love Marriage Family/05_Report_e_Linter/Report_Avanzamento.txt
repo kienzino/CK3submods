@@ -1,0 +1,31 @@
+================================================================================
+REPORT AVANZAMENTO TRADUZIONE CK3 — Versione 4.0.1 (Progetto Mod: Love Marriage Family)
+Data generazione: 2026-12-15 15:51:32
+================================================================================
+
+--- STATISTICHE GLOBALI ---
+Chiavi totali EN analizzate: 5,306
+Copertura Italiana effettiva: 5,304 / 5,306 (99.96%)
+
+--- DETTAGLIO SORGENTI MOD ---
+  - TWR / Mod_Old_ITA (Base valida):   68 (1.28%)
+  - MASTER_TWR (Ereditate da Base):    99 (1.87%)
+  - MEM (Memoria verificata):          5,137 (96.81%)
+  - MEM_STALE (Memoria EN obsoleto):   0 (0.00%)
+  - TWR_INVALID (TWR con errori):      0 (0.00%)
+  - TWR_EN_RESIDUO (Residui inglesi):  0 (0.00%)
+  - EN (Fallback originale):           2 (0.04%)
+
+--- PENDENTI E BATCH ---
+Numero batch generati in 02_Da_Rifinire_Gem/Giacimenti_Batch: 1
+Stringhe in quarantena: 1
+Voci con avvisi euristici: 3047
+Righe non parsate: 0
+
+--- TOP 30 FILE CON STRINGHE PENDENTI ---
+File                                          | Totale   | Tradotte | %      | Pendenti
+-------------------------------------------------------------------------------------
+00_lmfmod_l_english.yml                       | 4728     | 4726     | 100.0% | 1       
+00_ansf_l_english.yml                         | 557      | 557      | 100.0% | 0       
+00_lmfmod_override_l_english.yml              | 21       | 21       | 100.0% | 0       
+================================================================================

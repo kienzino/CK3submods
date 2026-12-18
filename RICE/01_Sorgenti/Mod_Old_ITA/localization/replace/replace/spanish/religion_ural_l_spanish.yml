@@ -1,0 +1,1001 @@
+﻿l_spanish:
+#Generic Pagan/Common Pagan Localization
+councillor_court_chaplain_finnish_pagan_duchy:0 "Tietäjä"
+councillor_court_chaplain_finnish_pagan_duchy_possessive:0 "di Tietäjä"
+councillor_court_chaplain_sami_pagan_duchy:0 "Noaidi"
+councillor_court_chaplain_sami_pagan_duchy_possessive:0 "di Noaidi"
+### Finnic ###
+# Finn #
+finnish_pagan_desc:0 "I pagani Finnici credono che ci siano degli spiriti intorno a noi. Oggetti, luoghi e persone hanno i loro spiriti guardiani, noti come Haltijas."
+finnish_pagan:0 "Väenusko"# (a)
+finnish_pagan_priest_male:0 "Tietäjä"
+finnish_pagan_priest_male_plural:0 "Tietäjä"
+finnish_pagan_priest_female:0 "Tietäjätär"
+finnish_pagan_priest_female_plural:0 "Tietäjätär"
+finnish_pagan:1 "Väenusko" # (a)
+finnish_pagan_adj:1 "Väenusko" # (a)
+finnish_pagan_adherent:1 "Väenusko" # (a)
+finnish_pagan_adherent_plural:1 "Väenusko" # (i)
+finnish_pagan:0 "Väenusko" # (a)
+finnish_pagan_adj:0 "Väenusko" # (a)
+finnish_pagan_adherent:0 "Väenusko" # (a)
+finnish_pagan_adherent_plural:0 "Väenusko" # (i)
+finnish_pagan_old:0 "Vanha Väenusko" # (a) Antica Väenuska
+finnish_pagan_old_adj:0 "Vanha Väenusko" # (a) Antico Väenusko(a)
+finnish_pagan_old_adherent:0 "Vanha Väenusko" # (a) Antico Väenusko(a)
+finnish_pagan_old_adherent_plural:0 "Vanha Väenusko" # (i) Antichi Väenuski(e)
+# Council testi
+councillor_court_chaplain_finnish_pagan_county:0 "Tietäjä di Corte"
+councillor_court_chaplain_finnish_pagan_county_possessive:0 "del Tietäjä di Corte"
+councillor_court_chaplain_finnish_pagan_possessive:1 "del Tietäjä di Corte"
+councillor_court_chaplain_finnish_pagan_kingdom:1 "Tietäjä di Corte"
+councillor_court_chaplain_finnish_pagan_female:1 "Tietäjä di Corte"
+councillor_court_chaplain_finnish_pagan_kingdom_female_possessive:1 "della Tietäjä di Corte"
+finnish_priest_0: "Tietäjä"
+finnish_priest_plural:0 "Tietäjä"
+finnish_priest_female:0 "Tietäjätär"
+finnish_priest_plural_female:0 "Tietäjätär"
+finnish_pagan_high_god_name:0 "Ukko"
+finnish_pagan_high_god_name_possessive:0 "di Ukko"
+finnish_pagan_high_god_name_alternate:0 "Vecchio Uomo" # Anziano
+finnish_pagan_high_god_name_alternate_possessive:0 "del Vecchio Uomo" # dell’Anziano
+finnish_pagan_good_god_akras:0 "Äkräs"
+finnish_pagan_good_god_ilmarinen:0 "Ilmarinen"
+finnish_pagan_good_god_lempo:0 "Lempo"
+finnish_pagan_good_god_paivatar:0 "Päivätär"
+finnish_pagan_devil_name:0 "Paholainen"
+finnish_pagan_devil_name_possessive:0 "di Paholainen"
+finnish_pagan_evil_god_nuolennoutaja:0 "Nuolennoutaja"
+finnish_pagan_evil_god_painaja:0 "Painaja "
+finnish_pagan_evil_god_kielen_kantaja:0 "Kielen Kantaja"
+finnish_pagan_evil_god_ohimoiden_ottaja:0 "Ohimoiden Ottaja"
+finnish_pagan_evil_god_sydamen_syoja:0 "Sydämen Syöjä"
+finnish_pagan_death_deity_name:0 "Tuoni"
+finnish_pagan_death_deity_name_possessive:0 "di Tuoni"
+finnish_pagan_religious_symbol:0 "il Cigno" #
+finnish_pagan_religious_text:0 "le grandi epopee" #
+finnish_pagan_afterlife:0 "il Tuonela" #
+finnish_pagan_witgodname_vainamoinen:0 "Väinämöinen"
+finnish_pagan_creator_god_name:0 "$finnish_pagan_high_god_name$"
+finnish_pagan_creator_god_name_possessive:0 "di $finnish_pagan_high_god_name$"
+finnish_pagan_health_god_name:0 "Akka"
+finnish_pagan_health_god_name_possessive:0 "di Akka"
+finnish_pagan_fertility_god_name:0 "Lempo"
+finnish_pagan_fertility_god_name_possessive:0 "di Lempo"
+finnish_pagan_wealth_god_name:0 "Äkräs"
+finnish_pagan_wealth_god_name_possessive:0 "di Äkräs"
+finnish_pagan_household_god_name:0 "$finnish_pagan_health_god_name$"
+finnish_pagan_household_god_name_possessive:0 "di $finnish_pagan_health_god_name$"
+finnish_pagan_fate_god_name:0 "Raako"
+finnish_pagan_fate_god_name_possessive:0 "di Raako"
+finnish_pagan_knowledge_god_name:0 "Väinämöinen"
+finnish_pagan_knowledge_god_name_possessive:0 "di Väinämöinen"
+finnish_pagan_war_god_name:0 "Perkele"
+finnish_pagan_war_god_name_possessive:0 "di Perkele"
+finnish_pagan_trickster_god_name:0 "il Menninkäinen"
+finnish_pagan_trickster_god_name_possessive:0 "di Menninkäinen"
+finnish_pagan_night_god_name:0 "Kuu"
+finnish_pagan_night_god_name_possessive:0 "di Kuu"
+finnish_pagan_water_god_name:0 "Ahto"
+finnish_pagan_water_god_name_possessive:0 "di Ahto"
+holy_order_warriors_of_the_swan:0 "Guerrieri del Cigno"
+finnish_religious_symbol:0 "il Cigno" #
+holy_order_followers_of_keremet:0 "Guerrieri di Keremet" #
+holy_order_warriors_of_tyus:0 "Guerrieri di Tyushtya"
+## Misc ##
+form_kvenland_decision:0 "Regno di Kvenland"
+kvenland_holds_pohjanmaa:0 "Detieni il $d_pohjanmaa$"
+kvenland_holds_giemajohka:0 "Detieni il $d_giemajohka$"
+kvenland_holds_vuovdisamieana:0 "Detieni il $d_vuovdisamieana$"
+kvenland_holds_guoldat:0 "Detieni il $d_guoldat$"
+form_kvenland_decision_confirm:0 "Forma il Regno di Kvenland"
+form_kvenland_desc:0 "Forma il Regno di Kvenland"
+form_kvenland_tooltip:0 "Forma un potente regno Kvenico."
+kvenland_event.0001.t:0 "Regno di Kvenland"
+kvenland_event.0002.t:0 "Regno di Kvenland"
+kvenland_event.0001.a:0 "Un regno duraturo e potente!"
+kvenland_event.0001.desc:0 "Il mio sogno di creare un forte regno Kvenico si è finalmente avverato. Il Regno di $k_kvenland$ è stato stabilito, il che significa che possiamo tranquillamente diffondere la nostra influenza a nostro piacimento. Noi Kven abbiamo un futuro brillante davanti a noi."
+kvenland_event.0002.desc:0 "Il(La) mio(a) Signore(a), il(la) [founder.Custom('GetQueenKing')] [founder.GetFirstName], ha realizzato il suo sogno di formare un potente regno Kvenico. Potrebbe essere l’inizio di un futuro brillante per i Kven?"
+kvenland_event.0002.a:0 "Salutate il(la) [founder.GetTitleAsNameNoTooltip]!"
+kvenland_event.0002.b:0 "Che il(la) falso(a) [founder.Custom('GetQueenKing')] sia maledetto(a)."
+kvenland_event.0003.t:0 "Regno di Kvenland"
+kvenland_event.0003.desc:0 "[founder.GetName] ha realizzato il suo sogno di formare un regno Kvenico. Cosa significa questo per il futuro del Nord?"
+kvenland_event.0003.a:0 "Interessante..."
+any_county_in_region:0 "Qualsiasi contea della regione:"
+any_county_province:0 "Qualsiasi provincia:"
+int_vuovdi_decision:0 "Smantella il $d_perapoh$"
+int_vuovdi_decision_confirm:0 "Smantella il $d_perapoh$"
+int_vuovdi_tooltip:0 "Annulla le modifiche De Jure relative al Kven nel Regno di $k_sapmi$"
+int_vuovdi_desc:0 "Il $d_perapoh$ è un legittimo territorio del regno di $k_sapmi$! Annullerò tutte le modifiche De Jure che i conquistatori Kvenici hanno apportato al Regno di $k_sapmi$."
+you_have_sapmi:0 "Detieni il Regno di $k_sapmi$"
+d_anar:0 "Anár"
+d_perapoh:0 "Peräpohjola"
+holy_order_warriors_of_sacred_lands:0 "Guerrieri delle terre sacre"
+mercenary_company_izhorian_host:0 "Compagnia Izhoriana"
+mercenary_company_livonian_host:0 "Compagnia Livoniana"
+mercenary_company_osilian_host:0 "Guerrieri di Saaremaa"
+mercenary_company_ugaunian_host:0 "Compagnia Ugauniana"
+mercenary_company_votian_host:0 "Compagnia Votiana"
+d_kvenland:0 "Kvenland"
+k_kvenland:0 "Kvenland"
+name_list_livonian:0 "Livoniana" # (o)
+name_list_kven:0 "Kvenica" # (o)
+name_list_osilian:0 "Osiliana" # (o)
+name_list_ugaunian:0 "Ugauniana" # (o)
+name_list_votian:0 "Votica" # (o)
+#sami dyn
+dynn_oavan:0 "Oaván"
+dynn_anar:0 "Anár"
+dynn_aulu:0 "Åulo"
+dynn_ajkka:0 "Ajkka"
+#nenets dyn
+dynn_Tobyid:0 "Tobyid"
+dynn_Numid:0 "Numid"
+dynn_Manvid:0 "Manvid"
+dynn_Kakoid:0 "Kakoid"
+dynn_Alikid:0 "Alikid"
+dynn_Ngayid:0 "Ngayid"
+dynn_Samayid:0 "Samayid"
+dynn_Yaptid:0 "Yaptid"
+dynn_Sayalid:0 "Sayalid"
+dynn_Kolguyevid:0 "Kolguyevid"
+#udmurt dyn
+dynn_Od:0 "Od"
+dynn_Kyldys:0 "Kyldys"
+dynn_Inmar:0 "Inmar"
+dynn_Kuaz:0 "Kuaz"
+dynn_Vozho:0 "Vozho"
+dynn_Vatka:0 "Vatka"
+dynn_Kalmez:0 "Kalmez"
+dynn_Shudzia:0 "Shudzia"
+#old ugric#
+khanty_religious_symbol:0 "la Renna" #
+holy_order_faithful_of_torum:0 "Guerrieri di Num-Torum"
+khanty_pagan_high_god_name:0 "Num-Torum"
+khanty_pagan_high_god_name_possessive:0 "di Num-Torum"
+khanty_pagan_high_god_name_alternate:0 "Vecchio Uomo" # Anziano
+khanty_pagan_high_god_name_alternate_possessive:0 "del Vecchio Uomo" # dell’Anziano
+khanty_pagan_good_god_ekwa:0 "Kaltes-Ekwa"
+khanty_pagan_good_god_siwes:0 "Nŭm Sĭwes"
+khanty_pagan_good_god_susne: "Mir-Susne-Hum"
+khanty_pagan_devil_name:0 "Kuł"
+khanty_pagan_devil_name_possessive:0 "di Kuł"
+khanty_pagan_evil_god_kul:0 "Kuł"
+khanty_pagan_death_deity_name:0 "Xuĺ Ōter"
+khanty_pagan_death_deity_name_possessive:0 "di Xuĺ Ōter"
+khanty_pagan_religious_symbol:0 "la Renna" #
+khanty_pagan_religious_text:0 "le grandi epopee" #
+khanty_pagan_afterlife:0 "gli Inferi" # il Regno dei Morti
+khanty_pagan_witgodname_vainamoinen:0 "Num-Torum"
+khanty_pagan_creator_god_name:0 "$khanty_pagan_high_god_name$" #
+khanty_pagan_creator_god_name_possessive:0 "di $khanty_pagan_high_god_name$" #
+khanty_pagan_health_god_name:0 "Mir-Susne-Hum"
+khanty_pagan_health_god_name_possessive:0 "di Mir-Susne-Hum"
+khanty_pagan_fertility_god_name:0 "Kaltes-Ekwa"
+khanty_pagan_fertility_god_name_possessive:0 "di Kaltes-Ekwa"
+khanty_pagan_wealth_god_name:0 "Num-Torum"
+khanty_pagan_wealth_god_name_possessive:0 "di Num-Torum"
+khanty_pagan_household_god_name:0 "Xot łungx"
+khanty_pagan_household_god_name_possessive:0 "di Xot łungx"
+khanty_pagan_knowledge_god_name:0 "Num-Torum"
+khanty_pagan_knowledge_god_name_possessive:0 "di Num-Torum"
+khanty_pagan_fate_god_name:0 "Kaltes-Ekwa"
+khanty_pagan_fate_god_name_possessive:0 "di Kaltes-Ekwa"
+khanty_pagan_war_god_name:0 "gli Spiriti della Guerra"
+khanty_pagan_war_god_name_possessive:0 "degli Spiriti della Guerra"
+khanty_pagan_trickster_god_name:0 "Kuł"
+khanty_pagan_trickster_god_name_possessive:0 "di Kuł"
+khanty_pagan_night_god_name:0 "Etposzojka"
+khanty_pagan_night_god_name_possessive:0 "di Etposzojka"
+khanty_pagan_water_god_name:0 "Wit Xōn"
+khanty_pagan_water_god_name_possessive:0 "di Wit Xōn"
+khanty_pagan:0 "Ob-Ugrico" # (a)
+khanty_pagan_adj:0 "Ob-Ugrico" # # (a)
+khanty_pagan_adherent:0 "Ob-Ugrico" # (a)
+khanty_pagan_adherent_plural:0 "Ob-Ugrici" # (che)
+khanty_pagan_old:0 "Antica Ob-Ugrica" # (o)
+khanty_pagan_old_adj:0 "Antico Ob-Ugrico" # (a)
+khanty_pagan_old_adherent:0 "Antico Ob-Ugrico" # (a)
+khanty_pagan_old_adherent_plural:0 "Antichi Ob-Ugrici" # (che)
+## Sami ##
+sami_pagan_religious_symbol:0 "i Noaidi" #
+sami_religious_symbol:0 "i Noaidi" #
+holy_order_warriors_of_beaivvi:0 "Beaivvi bártnit"
+sami_pagan_desc:0 "I Noaidi sono gli sciamani dei pagani Animisti Sami. Il loro ruolo è quello di meditare tra gli esseri umani e il mondo degli spiriti."
+#sami_religion:0 "Noaidevuohta"
+sami_pagan:0 "Noaidevuohta"
+sami_pagan_adj:0 "Noaidevuohta" #
+sami_pagan_adherent:0 "Noaidevuohta"
+sami_pagan_adherent_plural:0 "Noaidevuohta"
+sami_pagan_old:0 "Antica Noaidevuohta" #
+sami_pagan_old_adj:0 "Antico Noaidevuohta" # (a)
+sami_pagan_old_adherent:0 "Antico Noaidevuohta" # (a)
+sami_pagan_old_adherent_plural:0 "Antichi Noaidevuohta" # (che)
+councillor_court_chaplain_sami_religion:0 "Noaidi di Corte"
+councillor_court_chaplain_sami_religion_possessive:0 "del Noaidi di Corte"
+realm_priest_sami:0 "Noaidi"
+realm_priest_f_sami:0 "Noaidi"
+sami_religion_desc:0 "I Noaidi sono gli sciamani dei pagani Animisti Sami. Il loro ruolo è quello di meditare tra gli esseri umani e il mondo degli spiriti."
+sami_religion:0 "Sami"
+sami_religion_adj:0 "Sami" # Samico(a) termine invariabile
+sami_religion_adherent:0 "Sami" # Samico(a)
+sami_religion_adherent_plural:0 "Sami" # Samici(che)
+sami_pagan_high_god_name:0 "Tiermes"
+sami_pagan_high_god_name_possessive:0 "di Tiermes"
+sami_pagan_high_god_name_alternate:0 "Radien"
+sami_pagan_high_god_name_alternate_possessive:0 "di Radien"
+sami_pagan_good_god_beaivi:0 "Beaivi"
+sami_pagan_good_god_rana:0 "Rana Niejta"
+sami_pagan_good_god_leib:0 "Leib-Olmai"
+sami_pagan_good_god_maderakka:0 "Maderakka"
+sami_pagan_devil_name:0 "Ruohtta"
+sami_pagan_devil_name_possessive:0 "di Ruohtta"
+sami_pagan_evil_god_ruohtta:0 "Ruohtta"
+sami_pagan_death_deity_name:0 "Ruohtta"
+sami_death_deity_name_possessive:0 "di Ruohtta"
+sami_pagan_religious_text:0 "le grandi epopee" #
+sami_good_pagan_afterlife:0 "il Jábmiidáibmu" #
+sami_bad_pagan_afterlife:0 "il Jábmiidáibmu" #
+sami_pagan_wealth_god_name:0 "Čáhkalakkis"
+sami_pagan_wealth_god_name_possessive:0 "di Čáhkalakkis"
+sami_witgodname_vainamoinen:0 "Tiermes"
+sami_pagan_creator_god_name:0 "di $sami_pagan_high_god_name$"
+sami_pagan_creator_god_name_possessive:0 "di $sami_pagan_high_god_name$"
+sami_pagan_health_god_name:0 "Beaivi"
+sami_pagan_health_god_name_possessive:0 "di Beaivi"
+sami_pagan_fertility_god_name:0 "Sarakka"
+sami_pagan_fertility_god_name_possessive:0 "di Sarakka"
+sami_pagan_household_god_name:0 "gli Spiriti"
+sami_pagan_household_god_name_possessive:0 "degli Spiriti"
+sami_pagan_fate_god_name:0 "Tiermes"
+sami_pagan_fate_god_name_possessive:0 "di Tiermes"
+sami_pagan_knowledge_god_name:0 "Tiermes"
+sami_pagan_knowledge_god_name_possessive:0 "di Tiermes"
+sami_pagan_war_god_name:0 "Tiermes"
+sami_pagan_war_god_name_possessive:0 "di Tiermes"
+sami_pagan_night_god_name:0 "Mano"
+sami_pagan_night_god_name_possessive:0 "di Mano"
+sami_pagan_water_god_name:0 "Guolleipmil"
+sami_pagan_water_god_name_possessive:0 "di Guolleipmil"
+mari_pagan_religious_symbol:0 "l’Albero" #
+komi_pagan_religious_symbol:0 "il Sole" #
+mordvin_pagan_religious_symbol:0 "il Shtatol" #
+## Mordvin ##
+# Credits to Макс for names
+erzya_pagan:0 "Pazon Koy"
+erzya_pagan_adj:0 "Pazon Koy" #
+erzya_pagan_adherent:0 "Pazon Koyista"
+erzya_pagan_adherent_plural:0 "Pazon Koyisti" # (e)
+erzya_pagan_old:0 "Antica Pazon Koy" # (o)
+erzya_pagan_old_adj:0 "Antico Pazon Koy" # (a)
+erzya_pagan_old_adherent:0 "Antico Pazon Koyista" # (a)
+erzya_pagan_old_adherent_plural:0 "Antichi Pazon Koyisti" # (che)
+erzya_pagan_desc:0 "Gli Erzyas sono uno dei due popoli Mordvini. I pagani Mordvini credono in varie divinità maggiori e minori, come il grande dio-eroe Tyushtya."
+moksha_pagan:0 "Shkayismo" # (a)
+moksha_pagan_adj:0 "Shkayista" #
+moksha_pagan_adherent:0 "Shkayista"
+moksha_pagan_adherent_plural:0 "Shkayisti" # (e)
+moksha_pagan_old:0 "Antica Shkayista" # (o)
+moksha_pagan_old_adj:0 "Antico Shkayista" # (a)
+moksha_pagan_old_adherent:0 "Antico Shkayista" # (a)
+moksha_pagan_old_adherent_plural:0 "Antichi Shkayisti" # (che), (e)
+moksha_pagan_desc:0 "I Moksha sono uno dei due popoli Mordvini. I pagani Mordvini credono in varie divinità maggiori e minori, come il grande dio-eroe Tyushtya."
+mordvin_religious_symbol:0 "il Mordvin" #
+mordvin_religion_desc:0 "I popoli Erzya e Moksha, che insieme costituiscono i Mordvini, sono dei popoli di lingua Ugro-Finnica che provengono dal bacino del fiume Volga. Le loro pratiche religiose sono simili a quelle di altri popoli Ugro-finnici, ma presentano anche aspetti peculiari."
+mordvin_religion:0 "Mordvina" # (o)
+mordvin_religion_adj:0 "Mordvino" # (a)
+mordvin_religion_adherent:0 "Mordvino" # (a)
+mordvin_religion_adherent_plural:0 "Mordvini" # (e)
+mordvin_pagan_high_god_name:0 "Viarde Skai"
+mordvin_pagan_high_god_name_possessive:0 "di Viarde Skai"
+mordvin_pagan_high_god_name_alternate:0 "Nishke-Paz"
+mordvin_pagan_high_god_name_alternate_possessive:0 "di Nishke-Paz"
+mordvin_pagan_good_god_chipaz:0 "Chipaz"
+mordvin_pagan_good_god_noroava:0 "Norovava"
+mordvin_pagan_good_god_kirdi:0 "Mastoron kirdi"
+mordvin_pagan_good_god_patiai:0 "Ange Patiai"
+mordvin_pagan_good_god_tyus:0 "Tyushtya"
+mordvin_pagan_devil_name:0 "Shäitan"
+mordvin_pagan_devil_name_possessive:0 "di Shäitan"
+mordvin_pagan_evil_god_shaitan:0 "Shäitan"
+mordvin_pagan_evil_god_inekui:0 "Inekui"
+mordvin_pagan_death_deity_name:0 "Mastoratia"
+mordvin_pagan_death_deity_name_possessive:0 "di Mastoratia"
+mordvin_pagan_religious_text:0 "le grandi epopee" #
+mordvin_pagan_afterlife:0 "gli Inferi" # il Regno dei Morti
+mordvin_pagan_creator_god_name:0 "$mordvin_pagan_high_god_name$"
+mordvin_pagan_creator_god_name_possessive:0 "di $mordvin_pagan_high_god_name$"
+mordvin_pagan_health_god_name:0 "Ban'ava"
+mordvin_pagan_health_god_name_possessive:0 "di Ban'ava"
+mordvin_pagan_fertility_god_name:0 "Ban'ava"
+mordvin_pagan_fertility_god_name_possessive:0 "di Ban'ava"
+mordvin_pagan_wealth_god_name:0 "Viarde Skai"
+mordvin_pagan_wealth_god_name_possessive:0 "di Viarde Skai"
+mordvin_pagan_household_god_name:0 "Kud-ava"
+mordvin_pagan_household_god_name_possessive:0 "di Kud-ava"
+mordvin_pagan_fate_god_name:0 "Viarde Skai"
+mordvin_pagan_fate_god_name_possessive:0 "di Viarde Skai"
+mordvin_pagan_knowledge_god_name:0 "Viarde Skai"
+mordvin_pagan_knowledge_god_name_possessive:0 "di Viarde Skai"
+mordvin_pagan_war_god_name:0 "Tyushtya"
+mordvin_pagan_war_god_name_possessive:0 "di Tyushtya"
+mordvin_pagan_trickster_god_name:0 "Shäitan"
+mordvin_pagan_trickster_god_name_possessive:0 "di Shäitan"
+mordvin_pagan_night_god_name:0 "Tyushtya"
+mordvin_pagan_night_god_name_possessive:0 "di Tyushtya"
+mordvin_pagan_water_god_name:0 "Ved'mastorpaz"
+mordvin_pagan_water_god_name_possessive:0 "di Ved'mastorpaz"
+mordvin_pagan_witgodname_vainamoinen:0 "Viarde Skai"
+mordvin_pagan_KnowledgeGodHerHis:0 "Viarde Skai"
+mordvin_pagan_KnowledgeGodSheHe:0 "Viarde Skai"
+mordvin_pagan_WitchGodHerHis:0 "Viarde Skai"
+mordvin_pagan_KnowledgeGodNamePossessive:0 "di Viarde Skai"
+mordvin_pagan_KnowledgeGodHerHim:0 "Viarde Skai"
+mordvin_pagan_WitchGodName:0 "Viarde Skai"
+mordvin_pagan_WitchGodMistressMaster:0 "Viarde Skai"
+mordvin_pagan_WitchGodSheHe:0 "Viarde Skai"
+mordvin_pagan_WitchGodMotherFather:0 "Viarde Skai"
+mordvin_pagan_WitchGodHerHim:0 "Viarde Skai"
+mordvin_pagan_KnowledgeGodName:0 "Viarde Skai"
+# Credits to Макс for most of the Erzya and Moksha names
+# Per Макс, translierations don't reflect palatalization of some word to 1) be consistent with Paradox and 2) it looks nicer this way
+erzya_pagan_high_god_name:0 "Ineshkipaz"
+erzya_pagan_high_god_name_possessive:0 "di Ineshkipaz"
+erzya_pagan_high_god_name_alternate:0 "Nishkepaz"
+erzya_pagan_high_god_name_alternate_possessive:0 "di Nishkepaz"
+erzya_pagan_devil_name:0 "Idemevs"
+erzya_pagan_devil_name_possessive:0 "di Idemevs"
+erzya_pagan_death_deity_name:0 "Mastorpaz"
+erzya_pagan_death_deity_name_possessive:0 "di Mastorpaz"
+erzya_pagan_religious_symbol:0 "il Shtatol" #
+erzya_pagan_religious_text:0 "le grandi epopee" #
+erzya_pagan_afterlife:0 "gli Inferi" # il Regno dei Morti
+erzya_pagan_good_god_purginepaz:0 "Purginepaz" # Thunder god
+erzya_pagan_good_god_yondolpaz:0 "Yondolpaz" # Lightning god
+erzya_pagan_good_god_varmava:0 "Varmava" # Wind spirit
+erzya_pagan_good_god_viryava:0 "Viryava" # Foreset spirit
+erzya_pagan_creator_god_name:0 "$erzya_pagan_high_god_name$"
+erzya_pagan_creator_god_name_possessive:0 "di $erzya_pagan_high_god_name$" #
+erzya_pagan_health_god_name:0 "Mastorava" # Technically earth goddess
+erzya_pagan_health_god_name_possessive:0 "di Mastorava"
+erzya_pagan_fertility_god_name:0 "Vedyava" # Water deity, but considered goddess of fertility as well
+erzya_pagan_fertility_god_name_possessive:0 "di Vedyava"
+erzya_pagan_wealth_god_name:0 "Paksyava" # Technically goddess of the fields
+erzya_pagan_wealth_god_name_possessive:0 "Paksyava"
+erzya_pagan_household_god_name:0 "Yurtava"
+erzya_pagan_household_god_name_possessive:0 "di Yurtava"
+erzya_pagan_fate_god_name:0 "$erzya_pagan_high_god_name$"
+erzya_pagan_fate_god_name_possessive:0 "di $erzya_pagan_high_god_name$"
+erzya_pagan_knowledge_god_name:0 "Tyushtya"
+erzya_pagan_knowledge_god_name_possessive:0 "di Tyushtya"
+erzya_pagan_war_god_name:0 "Tyushtya"
+erzya_pagan_war_god_name_possessive:0 "di Tyushtya"
+erzya_pagan_trickster_god_name:0 "Idemevs"
+erzya_pagan_trickster_god_name_possessive:0 "di Idemevs"
+erzya_pagan_night_god_name:0 "Tyushtya"
+erzya_pagan_night_god_name_possessive:0 "di Tyushtya"
+erzya_pagan_water_god_name:0 "Vedyava"
+erzya_pagan_water_god_name_possessive:0 "di Vedyava"
+erzya_pagan_WitchGodName:0 "Nishkepaz"
+erzya_pagan_house_of_worship:0 "il Keremet" # Sacred Grove
+erzya_pagan_house_of_worship_2:0 "nel Keremet" # Optional translation alt , $erzya_pagan_house_of_worship$
+erzya_pagan_house_of_worship_3:0 "del Keremet" # Optional translation alt, $erzya_pagan_house_of_worship$
+erzya_pagan_house_of_worship_plural:0 "il Keremet" # Sacred Grove
+erzya_priest_male:0 "Ozatya" # "Praying Father"
+erzya_priest_male_plural:0 "Ozatya"
+erzya_priest_female:0 "Ozyiy"
+erzya_priest_female_plural:0 "Ozyiy"
+erzya_priest_neuter:0 "Ozyiy" # Gender neutral form of Ozatya
+erzya_priest_neuter_plural:0 "Ozyiy"
+moksha_pagan_high_god_name:0 "Shkay"
+moksha_pagan_high_god_name_possessive:0 "di Shkay"
+moksha_pagan_high_god_name_alternate:0 "Viarde Skai"
+moksha_pagan_high_god_name_alternate_possessive:0 "di Viarde Skai"
+moksha_pagan_devil_name:0 "Idemyavoz"
+moksha_pagan_devil_name_possessive:0 "di Idemyavoz"
+moksha_pagan_death_deity_name:0 "Mastorava"
+moksha_pagan_death_deity_name_possessive:0 "di Mastorava"
+moksha_pagan_religious_symbol:0 "il Shtatol" #
+moksha_pagan_religious_text:0 "le grandi epopee" #
+moksha_pagan_afterlife:0 "gli Inferi" # il Regno dei Morti
+moksha_pagan_good_god_atyamshkay:0 "Atyamshkay" # Thunder god
+moksha_pagan_good_god_varmava:0 "Varmava" # Wind god
+moksha_pagan_good_god_viryava:0 "Viryava" # Forest god
+moksha_pagan_creator_god_name:0 "$moksha_pagan_high_god_name$"
+moksha_pagan_creator_god_name_possessive:0 "di $moksha_pagan_high_god_name$"
+moksha_pagan_health_god_name:0 "Modava" # Technically earth goddess
+moksha_pagan_health_god_name_possessive:0 "di Modava"
+moksha_pagan_fertility_god_name:0 "Vedyava" # Water deity, but considered goddess of fertility as well
+moksha_pagan_fertility_god_name_possessive:0 "di Vedyava"
+moksha_pagan_wealth_god_name:0 "Vazava" # Technically goddess of cattle
+moksha_pagan_wealth_god_name_possessive:0 "Vazava"
+moksha_pagan_household_god_name:0 "Yurkhtava"
+moksha_pagan_household_god_name_possessive:0 "di Yurkhtava"
+moksha_pagan_fate_god_name:0 "$moksha_pagan_high_god_name$"
+moksha_pagan_fate_god_name_possessive:0 "di $moksha_pagan_high_god_name$"
+moksha_pagan_knowledge_god_name:0 "Tyushtya"
+moksha_pagan_knowledge_god_name_possessive:0 "di Tyushtya"
+moksha_pagan_war_god_name:0 "Tyushtya"
+moksha_pagan_war_god_name_possessive:0 "di Tyushtya"
+moksha_pagan_trickster_god_name:0 "Idemyavoz"
+moksha_pagan_trickster_god_name_possessive:0 "di Idemyavoz"
+moksha_pagan_night_god_name:0 "Kovava" # Moon goddess
+moksha_pagan_night_god_name_possessive:0 "di Kovava"
+moksha_pagan_water_god_name:0 "Vedyava"
+moksha_pagan_water_god_name_possessive:0 "di Vedyava"
+moksha_pagan_WitchGodName:0 "$moksha_pagan_high_god_name$"
+moksha_pagan_house_of_worship:0 "il Repeshtye" # Sacred Grove
+moksha_pagan_house_of_worship_2:0 "nel Repeshtye" # Optional translation alt, $moksha_pagan_house_of_worship$
+moksha_pagan_house_of_worship_3:0 "del Repeshtye" # Optional translation alt, $moksha_pagan_house_of_worship$
+moksha_pagan_house_of_worship_plural:0 "i Repeshtye" # il, Sacred Grove
+moksha_priest_male:0 "Inyatya" # Sacerdote # Sacerdotessa
+moksha_priest_male_plural:0 "Inyatya"
+moksha_priest_female:0 "Inyatya"
+moksha_priest_female_plural:0 "Inyatya"
+moksha_priest_neuter:0 "Inyatya"
+moksha_priest_neuter_plural:0 "Inyatya"
+# Other Erzya deities mentioned by Макс that couldn't be pidgeonholed somewhere:
+# Wind spirit - Varmava
+# Forest spirit - Viryava
+## Komi ##
+komi_pagan:0 "Važeskömo" # (a)
+komi_pagan_adj:0 "Važesköm" # (a) Nome proprio religioso, aggiungere -o lo italianizza ma altera il termine
+komi_pagan_adherent:0 "Važeskömo" # (a)
+komi_pagan_adherent_plural:0 "Važeskömi" # (e)
+komi_pagan_old:0 "Antica Važesköma" # (o)
+komi_pagan_old_adj:0 "Antico Važesköm" # (a), (a) Nome proprio religioso, aggiungere -o lo italianizza ma altera il termin
+komi_pagan_old_adherent:0 "Antico Važeskömo" # (a), (a)
+komi_pagan_old_adherent_plural:0 "Antichi Važeskömi"# (che)
+komi_pagan_desc:0 "I Komi credono in vari spiriti, sia maligni che benevoli. Il loro Dio creatore supremo è En, che assume la forma di un cigno."
+permic_religion_desc:0 "I popoli Permici credono in vari spiriti, sia maligni che gentili. Il loro Dio creatore supremo è En, che assume la forma di un cigno."
+permic_religion:0 "Permica" # (o)
+permic_religion_adj:0 "Permico" # (a)
+permic_religion_adherent:0 "Permiano" # (a)
+permic_religion_adherent_plural:0 "Permiani" # (e)
+komi_religious_symbol:0 "il Sole" #
+komi_pagan_high_god_name:0 "En"
+komi_pagan_high_god_name_possessive:0 "di En"
+komi_pagan_high_god_name_alternate:0 "En"
+komi_pagan_high_god_name_alternate_possessive:0 "di En"
+komi_pagan_good_god_zarni:0 "Zarni an"
+komi_pagan_good_god_kuaz:0 "En"
+komi_pagan_good_god_kyldys:0 "En"
+komi_pagan_devil_name:0 "Kul"
+komi_pagan_devil_name_possessive:0 "di Kul"
+komi_pagan_evil_god_omol:0 "Omöl"
+komi_pagan_death_deity_name:0 "Omöl"
+komi_pagan_death_deity_name_possessive:0 "di Omöl"
+komi_pagan_religious_text:0 "le grandi epopee" #
+komi_pagan_afterlife:0 "gli Inferi" # il Regno dei Morti
+komi_pagan_witgodname_vainamoinen:0 "En"
+komi_pagan_creator_god_name:0 "$komi_pagan_high_god_name$"
+komi_pagan_creator_god_name_possessive:0 "di $komi_pagan_high_god_name$"
+komi_pagan_health_god_name:0 "Zarni Ań"
+komi_pagan_health_god_name_possessive:0 "di Zarni Ań"
+komi_pagan_fertility_god_name:0 "Zarni Ań"
+komi_pagan_fertility_god_name_possessive:0 "di Zarni Ań"
+komi_pagan_wealth_god_name:0 "En"
+komi_pagan_wealth_god_name_possessive:0 "di En"
+komi_pagan_household_god_name:0 "En"
+komi_pagan_household_god_name_possessive:0 "di En"
+komi_pagan_fate_god_name:0 "En"
+komi_pagan_fate_god_name_possessive:0 "di En"
+komi_pagan_knowledge_god_name:0 "En"
+komi_pagan_knowledge_god_name_possessive:0 "di En"
+komi_pagan_war_god_name:0 "En"
+komi_pagan_war_god_name_possessive:0 "di En"
+komi_pagan_trickster_god_name:0 "Omöl"
+komi_pagan_trickster_god_name_possessive:0 "di Omöl"
+komi_pagan_night_god_name:0 "Voipel"
+komi_pagan_night_god_name_possessive:0 "di Voipel"
+komi_pagan_water_god_name:0 "Omöl"
+komi_pagan_water_god_name_possessive:0 "di Omöl"
+## Mari ##
+mari_religious_symbol:0 "il Mari" #
+mari_pagan_desc:0 "La venerazione della natura è ciò che definisce la fede dei nativi Mari."
+mari_pagan:0 "Čimarij Jüla"
+mari_pagan_adj:0 "Čimarij Jüla" #
+mari_pagan_adherent:0 "Čimarij Jüla"
+mari_pagan_adherent_plural:0 "Čimarij Jüla"
+mari_pagan_old:0 "Antica Čimarij Jüla" # (o)
+mari_pagan_old_adj:0 "Antico Čimarij Jüla" # (a)
+mari_pagan_old_adherent:0 "Antico Čimarij Jüla" # (a)
+mari_pagan_old_adherent_plural:0 "Antichi Čimarij Jüla" # (che)
+mari_religion_desc:0 "La venerazione della natura è ciò che definisce la fede dei nativi Mari."
+mari_religion:0 "Mari"
+mari_religion_adj:0 "Mari" #
+mari_religion_adherent:0 "Marico" # (a)
+mari_religion_adherent_plural:0 "Marici" # (che),
+mari_priest_alternate_plural:0 "Kuguza"
+mari_priest_alternate:0 "Kuguza"
+mari_priest:0 "Kart"
+mari_priest_plural:0 "Kart"
+mari_pagan_high_god_name:0 "Kugu Jumo"
+mari_pagan_high_god_name_possessive:0 "di Kugu Jumo"
+mari_pagan_high_god_name_alternate:0 "Il Grande Dio Bianco"
+mari_pagan_high_god_name_alternate_possessive:0 "del Grande Dio Bianco"
+mari_pagan_good_god_tolze:0 "Tõlze"
+mari_pagan_good_god_codora:0 "Čodõra-kuva"
+mari_pagan_good_god_kudorco:0 "Küdõrčö"
+mari_pagan_good_god_kece:0 "Keče"
+mari_pagan_devil_name:0 "Targõltõš"
+mari_pagan_devil_name_possessive:0 "di Targõltõš"
+mari_pagan_evil_god_targoltos:0 "Targõltõš"
+mari_pagan_death_deity_name:0 "Kijamat"
+mari_pagan_death_deity_name_possessive:0 "di Kijamat"
+mari_pagan_religious_text:0 "le grandi epopee" #
+mari_pagan_afterlife:0 "gli Inferi" # il Regno dei Morti
+mari_pagan_creator_god_name:0 "$mari_pagan_high_god_name$"
+mari_pagan_creator_god_name_possessive:0 "di $mari_pagan_high_god_name$"
+mari_pagan_health_god_name:0 "Mlande-Ava"
+mari_pagan_health_god_name_possessive:0 "di Mlande-Ava"
+mari_pagan_fertility_god_name:0 "Tõlze"
+mari_pagan_fertility_god_name_possessive:0 "di Tõlze"
+mari_pagan_fate_god_name:0 "Pürõžö"
+mari_pagan_fate_god_name_possessive:0 "di Pürõžö"
+mari_pagan_knowledge_god_name:0 "Kugu Jumo"
+mari_pagan_knowledge_god_name_possessive:0 "di Kugu Jumo"
+mari_pagan_trickster_god_name:0 "Targõltõš"
+mari_pagan_trickster_god_name_possessive:0 "di Targõltõš"
+mari_pagan_war_god_name:0 "Kugu Jumo"
+mari_pagan_war_god_name_possessive:0 "di Kugu Jumo"
+mari_pagan_night_god_name:0 "Tõlze"
+mari_pagan_night_god_name_possessive:0 "di Tõlze"
+#sebeok mari#
+mari_pagan_water_god_name:0 "Büt-Ava"
+mari_pagan_water_god_name_possessive:0 "di Büt-Ava"
+mari_pagan_household_god_name:0 "Pört Kuguza"
+mari_pagan_household_god_name_possessive:0 "di Pört Kuguza"
+mari_pagan_wealth_god_name:0 "Keča-Ava"
+mari_pagan_wealth_god_name_possessive:0 "di Keča-Ava"
+mari_pagan_good_god_mlande:0 "Mlande-Ava"
+mari_pagan_good_god_socan:0 "Šočan-Ava"
+mari_pagan_evil_god_muza:0 "Muža"
+#
+councillor_court_chaplain_mari_religion:0 "Kart"
+## Holy Site ##
+holy_site_enare_name:0 "Äijihsuálui"
+holy_site_enare_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_enare_name$)#!"
+holy_site_enarefi_name:0 "Ukonkivi"
+holy_site_enarefi_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_enarefi_name$)#!"
+holy_site_sjeltie_name:0 "Sjeltie"
+holy_site_sjeltie_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_sjeltie_name$)#!"
+holy_site_choklema_name:0 "Choklema"
+holy_site_choklema_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_choklema_name$)#!"
+holy_site_uiska_name:0 "Uiska"
+holy_site_uiska_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_uiska_name$)#!"
+holy_site_yoshkar-ola_name:0 "Yoshkar-Ola"
+holy_site_yoshkar-ola_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_yoshkar-ola_name$)#!"
+holy_site_tambov_name:0 "Tambov"
+holy_site_tambov_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_tambov_name$)#!"
+holy_site_koda_name:0 "Koda"
+holy_site_koda_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_koda_name$)#!"
+holy_site_tara_name:0 "Tara"
+holy_site_tara_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_tara_name$)#!"
+glazov:0 "Glazov"
+holy_site_glazov_name:0 "Glazov"
+holy_site_glazov_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_glazov_name$)#!"
+## Samoyedic / Nenets ##
+samoyedic_group:0 "Samoiedico" #
+nenets:0 "Nenet"
+samoyedic_religion:0 "Samoiedica"
+samoyedic_religion_desc:0 "La fede dei Nenet è Animista e Sciamanica. Il loro Dio supremo è il grande Num, sovrano di uno dei tre mondi."
+samoyedic_religion_adj:0 "Samoiedico" # (a)
+samoyedic_religion_adherent:0 "Samoiedico" # (a)
+samoyedic_religion_adherent_plural:0 "Samoiedici" # (che)
+nenets_pagan:0 "Numismo"
+nenets_pagan_adj:0 "Numista" #
+nenets_pagan_adherent:0 "Numista"
+nenets_pagan_adherent_plural:0 "Numisti" # (e)
+nenets_pagan_old:0 "Antica Numista" # (o)
+nenets_pagan_old_adj:0 "Antico Numista" # (a)
+nenets_pagan_old_adherent:0 "Antico Numista" # (a)
+nenets_pagan_old_adherent_plural:0 "Antichi Numisti" # (che)
+nenets_pagan_desc:0 "La fede dei Nenet è Animista e Sciamanica. Il loro Dio supremo è il grande Num, sovrano di uno dei tre mondi."
+nenets_pagan_high_god_name:0 "Num"
+nenets_pagan_high_god_name_possessive:0 "di Num"
+nenets_pagan_high_god_name_alternate:0 "Num"
+nenets_pagan_high_god_name_alternate_possessive:0 "di Num"
+nenets_pagan_good_god_tolze:0 "Num"
+nenets_pagan_good_god_codora:0 "Num"
+nenets_pagan_good_god_kudorco:0 "Num"
+nenets_pagan_good_god_kece:0 "Num"
+nenets_pagan_devil_name:0 "Nga"
+nenets_pagan_devil_name_possessive:0 "di Nga"
+nenets_pagan_evil_god_targoltos:0 "Nga"
+nenets_pagan_death_deity_name:0 "Nga"
+nenets_pagan_death_deity_name_possessive:0 "di Nga"
+nenets_pagan_religious_symbol:0 "la Renna" #
+nenets_pagan_religious_text:0 "le grandi epopee" #
+nenets_pagan_afterlife:0 "gli Inferi" # Il Regno dei Morti
+nenets_pagan_creator_god_name:0 "$nenets_pagan_high_god_name$"
+nenets_pagan_creator_god_name_possessive:0 "di $nenets_pagan_high_god_name$"
+nenets_pagan_health_god_name:0 "Num"
+nenets_pagan_health_god_name_possessive:0 "di Num"
+nenets_pagan_fertility_god_name:0 "Num"
+nenets_pagan_fertility_god_name_possessive:0 "di Num"
+nenets_pagan_household_god_name:0 "$nenets_pagan_health_god_name$"
+nenets_pagan_household_god_name_possessive:0 "di $nenets_pagan_health_god_name$"
+nenets_pagan_fate_god_name:0 "Num"
+nenets_pagan_fate_god_name_possessive:0 "di Num"
+nenets_pagan_wealth_god_name:0 "Num"
+nenets_pagan_wealth_god_name_possessive:0 "di Num"
+nenets_pagan_knowledge_god_name:0 "Num"
+nenets_pagan_knowledge_god_name_possessive:0 "di Num"
+nenets_pagan_trickster_god_name:0 "Nga"
+nenets_pagan_trickster_god_name_possessive:0 "di Nga"
+nenets_pagan_war_god_name:0 "Num"
+nenets_pagan_war_god_name_possessive:0 "di Num"
+nenets_pagan_night_god_name:0 "Nga"
+nenets_pagan_night_god_name_possessive:0 "di Nga"
+nenets_pagan_water_god_name:0 "Num"
+nenets_pagan_water_god_name_possessive:0 "di Num"
+## Udmurt ##
+udmurt_religion:0 "Udmurt"
+udmurt_religion_desc:0 "Inmar, il Dio dei cieli, è una delle principali divinità Udmurte."
+udmurt_religion_adj:0 "Udmurt" # L'etnonimo è spesso invariabile
+udmurt_religion_adherent:0 "Udmurto" # (a)
+udmurt_religion_adherent_plural:0 "Udmurti" # (e)
+udmurt_pagan:0 "Inmarismo"
+udmurt_pagan_adj:0 "Inmarista" #
+udmurt_pagan_adherent:0 "Inmarista"
+udmurt_pagan_adherent_plural:0 "Inmaristi" # (e)
+udmurt_pagan_old:0 "Antica Inmarista" # (o)
+udmurt_pagan_old_adj:0 "Antico Inmarista" # (a)
+udmurt_pagan_old_adherent:0 "Antico Inmarista" # (a)
+udmurt_pagan_old_adherent_plural:0 "Antichi Inmaristi" # (e), (e)
+udmurt_pagan_desc:0 "Inmar, il Dio dei cieli, è una delle principali divinità Udmurte."
+udmurt_pagan_good_god_kildisin:0 "Kildisin"
+udmurt_pagan_good_god_kuaz:0 "Kuaz"
+udmurt_pagan_good_god_kyldys:0 "Kyldys"
+udmurt_pagan_good_god_kvasja:0 "Kvasja"
+udmurt_pagan_high_god_name:0 "Inmar"
+udmurt_pagan_high_god_name_possessive:0 "di Inmar"
+udmurt_pagan_high_god_name_alternate:0 "Kõldõsin-Inmar"
+udmurt_pagan_high_god_name_alternate_possessive:0 "di Kõldõsin-Inmar"
+udmurt_pagan_devil_name:0 "Sajtan"
+udmurt_pagan_devil_name_possessive:0 "di Sajtan"
+udmurt_pagan_evil_god_sajtan:0 "Sajtan"
+udmurt_pagan_death_deity_name:0 "Sajtan"
+udmurt_pagan_death_deity_name_possessive:0 "di Sajtan"
+udmurt_pagan_religious_symbol:0 "l’Udmurt" #
+udmurt_pagan_religious_text:0 "le grandi epopee" #
+udmurt_pagan_afterlife:0 "gli Inferi" # Il Regno dei Morti
+udmurt_pagan_creator_god_name:0 "$udmurt_pagan_high_god_name$"
+udmurt_pagan_creator_god_name_possessive:0 "di $udmurt_pagan_high_god_name$"
+udmurt_pagan_health_god_name:0 "Kyldys"
+udmurt_pagan_health_god_name_possessive:0 "di Kyldys"
+udmurt_pagan_fertility_god_name:0 "Kyldys"
+udmurt_pagan_fertility_god_name_possessive:0 "di Kyldys"
+udmurt_pagan_household_god_name:0 "Gidquamuret"
+udmurt_pagan_household_god_name_possessive:0 "di Gidquamuret"
+udmurt_pagan_fate_god_name:0 "Kuaz"
+udmurt_pagan_fate_god_name_possessive:0 "di Kuaz"
+udmurt_pagan_wealth_god_name:0 "Kyldys"
+udmurt_pagan_wealth_god_name_possessive:0 "di Kyldys"
+udmurt_pagan_knowledge_god_name:0 "Inmar"
+udmurt_pagan_knowledge_god_name_possessive:0 "di Inmar"
+udmurt_pagan_trickster_god_name:0 "Sajtan"
+udmurt_pagan_trickster_god_name_possessive:0 "di Sajtan"
+udmurt_pagan_war_god_name:0 "Inmar"
+udmurt_pagan_war_god_name_possessive:0 "di Inmar"
+udmurt_pagan_night_god_name:0 "Inmar"
+udmurt_pagan_night_god_name_possessive:0 "di Inmar"
+udmurt_pagan_water_god_name:0 "Vumurt"
+udmurt_pagan_water_god_name_possessive:0 "di Vumurt"
+# BALT OVERHAUL VIROLAISET
+estonian_pagan:0 "Maausk"
+estonian_pagan_adj:0 "Maausulino" # (a) Nome proprio Estone; mantenere originale è possibile Maausuline
+estonian_pagan_adherent:0 "Maausulino" # (a)
+estonian_pagan_adherent_plural:0 "Maausulini" # (e)
+estonian_pagan_desc:0 "Il Maausk è una fede nativa delle tribù Estoni."
+estonian_pagan_old:0 "Vana Maausk" #
+estonian_pagan_old_adj:0 "Vana Maausulino" # (a) Antico Maausuline
+estonian_pagan_old_adherent:0 "Vana Maausulino" # (a)
+estonian_pagan_old_adherent_plural:0 "Vana Maausulini" # (e)
+estonian_divine_realm:0 "il Linnutee" #
+estonian_house_of_worship:0 "l’Hiis" #
+estonian_house_of_worship_plural:0 "le Hiisi" #
+estonian_negative_afterlife:0 "il Manala" # il
+estonian_positive_afterlife:0 "l’Hiiela" #
+estonian_bishop_male:0 "Võlur"
+estonian_bishop_male_plural:0 "Võlurid"
+estonian_bishop_female:0 "Võlur"
+estonian_bishop_female_plural:0 "Võlurid"
+estonian_bishop_neuter:0 "Võlur"
+estonian_bishop_neuter_plural:0 "Võlurid"
+estonian_devotee_female:0 "Hoidja"
+estonian_devotee_female_plural:0 "Hoidjad"
+estonian_devotee_male:0 "Hoidja"
+estonian_devotee_male_plural:0 "Hoidjad"
+estonian_devotee_neuter:0 "Hoidja"
+estonian_devotee_neuter_plural:0 "Hoidjad"
+estonian_priest_alternate_plural:0 "Arbujad"
+estonian_priest_female:0 "Võid"
+estonian_priest_female_plural:0 "Nõiad"
+estonian_priest_male:0 "Nõid"
+estonian_priest_male_plural:0 "Nõiad"
+estonian_priest_neuter:0 "Nõid"
+estonian_priest_neuter_plural:0 "Nõiad"
+estonian_religious_head_title:0 "Vanem"
+estonian_religious_head_title_name:0 "Vanadus"
+estonian_religious_symbol:0 "l’Ohvrikivi" #
+estonian_religious_text:0 "il Rahvaluule" # folklore
+estonian_creator_god_name:0 "$estonian_good_god_Maajumal$"
+estonian_creator_god_name_possessive:0 "di $estonian_good_god_Maajumal$"
+estonian_death_deity_name:0 "$estonian_evil_god_Mana$"
+estonian_death_deity_name_possessive:0 "di $estonian_evil_god_Mana$"
+estonian_devil_name:0 "$estonian_evil_god_Kurat$"
+estonian_devil_name_possessive:0 "di $estonian_evil_god_Kurat$"
+estonian_fate_god_name:0 "$estonian_good_god_Aio$"
+estonian_fate_god_name_possessive:0 "di $estonian_good_god_Aio$"
+estonian_fertility_god_name:0 "$estonian_good_god_Tonn$"
+estonian_fertility_god_name_possessive:0 "di $estonian_good_god_Tonn$"
+estonian_health_god_name:0 "$estonian_good_god_Metsavana$"
+estonian_health_god_name_possessive:0 "di $estonian_good_god_Metsavana$"
+estonian_high_god_name:0 "Uku"
+estonian_high_god_name_possessive:0 "di Uku"
+estonian_high_god_name_alternate:0 "Taevataat"
+estonian_high_god_name_alternate_possessive:0 "di Taevataat"
+estonian_household_god_name:0 "$estonian_good_god_Majahaldjas$"
+estonian_household_god_name_possessive:0 "di $estonian_good_god_Majahaldjas$"
+estonian_knowledge_god_name:0 "$estonian_good_god_Vanemuine$"
+estonian_knowledge_god_name_possessive:0 "di $estonian_good_god_Vanemuine$"
+estonian_night_god_name:0 "$estonian_high_god_name$"
+estonian_night_god_name_possessive:0 "di $estonian_high_god_name$"
+estonian_trickster_god_name:0 "$estonian_evil_god_Luupainaja$"
+estonian_trickster_god_name_possessive:0 "di $estonian_evil_god_Luupainaja$"
+estonian_war_god_name:0 "$estonian_good_god_Taara$"
+estonian_war_god_name_possessive:0 "di $estonian_good_god_Taara$"
+estonian_water_god_name:0 "$estonian_good_god_Ahto$"
+estonian_water_god_name_possessive:0 "di $estonian_good_god_Ahto$"
+estonian_wealth_god_name:0 "$estonian_high_god_name$"
+estonian_wealth_god_name_possessive:0 "di $estonian_high_god_name$"
+estonian_witch_god_name:0 "$estonian_good_god_Rougutaja$"
+estonian_good_god_Ahto:0 "Ahto" # god of sea
+estonian_good_god_Aio:0 "Äio" # god of dreams
+estonian_good_god_Jumal:0 "Jumal" # god
+estonian_good_god_Jutta:0 "Jutta" # goddess of birds, daughter of Uku
+estonian_good_god_Kou:0 "Kõu" # god of thunder, son of Uku
+estonian_good_god_Lemming:0 "Lemming" # god of hunting
+estonian_good_god_Linda:0 "Linda" # goddess of birds, daughter of Uku
+estonian_good_god_Maaema:0 "Maaema" # mother of earth
+estonian_good_god_Maaisa:0 "Maaisa" # father of earth
+estonian_good_god_Maajumal:0 "Maajumal" # god of earth
+estonian_good_god_Majahaldjas:0 "Majahaldjas" # fairy of house
+estonian_good_god_Metsavana:0 "Metsavana" # god of forest
+estonian_good_god_Peko:0 "Peko" # god of fertility, Seto
+estonian_good_god_Pikker:0 "Pikker" # god of lighting, son of Uku
+estonian_good_god_Rougutaja:0 "Rõugutaja" # goddess of women and children
+estonian_good_god_Tonn:0 "Tõnn" # god of fertility
+estonian_good_god_Taara:0 "Taara" # god like Thor
+estonian_good_god_Vanemuine:0 "Vanemuine" # god of song
+estonian_evil_god_Ilmatutar:0 "Ilmatütar" # goddess of weather
+estonian_evil_god_Kurat:0 "Kurat" # devil
+estonian_evil_god_Luupainaja:0 "Luupainaja" # god of nightmare
+estonian_evil_god_Mana:0 "Mana" # god of underworld
+estonian_evil_god_Paharet:0 "Paharet" # devil helper
+estonian_evil_god_Purgu_Vanaeit:0 "Põrgu Vanaeit" # goddess of underworld
+estonian_evil_god_Sarvik:0 "Sarvik" # god of underworld
+estonian_evil_god_Ussikuningas:0 "Ussikuningas" # god of snakes
+estonian_evil_god_Vana_Tuhi:0 "Vana Tühi" # god of underworld
+osilian_pagan:0 "Taarausk"
+osilian_pagan_adj:0 "Taarausulino" # (a) Nome proprio Estone; mantenere originale è possibile Taarausuline
+osilian_pagan_adherent:0 "Taarausulino" # (a)
+osilian_pagan_adherent_plural:0 "Taarausulini" # (e)
+osilian_pagan_desc:0 "Taarausk è una fede nativa degli Osiliani." # (e)
+osilian_pagan_old:0 "Vana Taarausulina" #
+osilian_pagan_old_adj:0 "Vana Taarausulino" # (a) Nome proprio Estone; mantenere originale è possibile Taarausuline
+osilian_pagan_old_adherent:0 "Vana Taarausulino" # (a)
+osilian_pagan_old_adherent_plural:0 "Vana Taarausulini" # (e)
+osilian_divine_realm:0 "Ebaveremägi" # l’
+osilian_house_of_worship:0 "l’Hiis" # 
+osilian_house_of_worship_plural:0 "le Hiisi" #
+osilian_negative_afterlife:0 "il Manala" #
+osilian_positive_afterlife:0 "il Hiiela" #
+osilian_bishop_male:0 "Võlur"
+osilian_bishop_male_plural:0 "Võlurid"
+osilian_bishop_female:0 "Võlur"
+osilian_bishop_female_plural:0 "Võlurid"
+osilian_bishop_neuter:0 "Võlur"
+osilian_bishop_neuter_plural:0 "Võlurid"
+osilian_devotee_female:0 "Hoidja"
+osilian_devotee_female_plural:0 "Hoidjad"
+osilian_devotee_male:0 "Hoidja"
+osilian_devotee_male_plural:0 "Hoidjad"
+osilian_devotee_neuter:0 "Hoidja"
+osilian_devotee_neuter_plural:0 "Hoidjad"
+osilian_priest_alternate_plural:0 "Arbujad"
+osilian_priest_female:0 "Nõid"
+osilian_priest_female_plural:0 "Nõiad"
+osilian_priest_male:0 "Nõid"
+osilian_priest_male_plural:0 "Nõiad"
+osilian_priest_neuter:0 "Nõid"
+osilian_priest_neuter_plural:0 "Nõiad"
+osilian_religious_head_title:0 "Vanem"
+osilian_religious_head_title_name:0 "Vanadus"
+osilian_religious_symbol:0 "l’Urituli" # sacred fire
+osilian_religious_text:0 "il Rahvaluule" # folklore
+osilian_creator_god_name:0 "$osilian_high_god_name$"
+osilian_creator_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_death_deity_name:0 "$osilian_high_god_name$"
+osilian_death_deity_name_possessive:0 "di $osilian_high_god_name$"
+osilian_devil_name:0 "Kurat"
+osilian_devil_name_possessive:0 "di Kurat"
+osilian_fate_god_name:0 "$osilian_high_god_name$"
+osilian_fate_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_fertility_god_name:0 "$osilian_high_god_name$"
+osilian_fertility_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_health_god_name:0 "$osilian_high_god_name$"
+osilian_health_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_high_god_name:0 "Taara"
+osilian_high_god_name_possessive:0 "di Taara"
+osilian_high_god_name_alternate:0 "Taarapita"
+osilian_high_god_name_alternate_possessive:0 "di Taarapita"
+osilian_household_god_name:0 "$osilian_high_god_name$"
+osilian_household_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_knowledge_god_name:0 "$osilian_high_god_name$"
+osilian_knowledge_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_night_god_name:0 "$osilian_high_god_name$"
+osilian_night_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_trickster_god_name:0 "$osilian_high_god_name$"
+osilian_trickster_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_war_god_name:0 "$osilian_high_god_name$"
+osilian_war_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_water_god_name:0 "$osilian_high_god_name$"
+osilian_water_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_wealth_god_name:0 "$osilian_high_god_name$"
+osilian_wealth_god_name_possessive:0 "di $osilian_high_god_name$"
+osilian_witch_god_name:0 "$osilian_devil_name$"
+#Holy Sites: Estonian
+holy_site_harja_name:0 "Härjä" # Toompea
+holy_site_harja_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_harja_name$)#!"
+holy_site_kuremae_name:0 "Kuremäe"
+holy_site_kuremae_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_kuremae_name$)#!"
+holy_site_puhajarv_name:0 "Pühajärv"
+holy_site_puhajarv_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_puhajarv_name$)#!"
+#Holy Sites: Osilian
+holy_site_ebavere_name:0 "Ebaveremägi" # Birthplace of Taara
+holy_site_ebavere_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_ebavere_name$)#!"
+holy_site_kaali_name:0 "Kaali"
+holy_site_kaali_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_kaali_name$)#!"
+holy_site_taaralinn_name:0 "Taaralinn"
+holy_site_taaralinn_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_taaralinn_name$)#!"
+holy_site_turaida_name:0 "Turaida"
+holy_site_turaida_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_turaida_name$)#!"
+# Nenets courtier
+nenets_courtier.0001:0 "Cortigiano Nenet" # (a)
+nenets_courtier.0001.title:0 "Arriva un vagabondo Nenet" # (una), (a)
+nenets_courtier.0001.desc:0 "Un viaggiatore dalla terra dei Nenet arriva alla tua corte, in cerca di un posto dove alloggiare." # (una), (trice)
+nenets_courtier.0001.a:0 "Benvenuto nella nostra Corte!" # (a)
+nenets_courtier.0001.b:0 "Abbracciate [ROOT.Char.GetFaith.HighGodName], e potrete restare."
+nenets_courtier.0001.c:0 "I vostri servizi non sono necessari."
+nenets_stay:0 "Lascia che il vagabondo rimanga nella tua Corte" # (la), (a)
+#bjarmian
+bjarmian_pagan:1 "Jómalinusko" # (a)
+bjarmian_pagan_adj:1 "Jómalinusko" # (a)
+bjarmian_pagan_adherent:1 "Jómalinusko" # (a)
+bjarmian_pagan_adherent_plural:1 "Jómalinuski" # e)
+bjarmian_pagan_old:0 "Vanha Jómalinuska" #
+bjarmian_pagan_old_adj:0 "Vanha Jómalinusko" # (a) Antico Jómalinusko
+bjarmian_pagan_old_adherent:0 "Vanha Jómalinusko" # (a)
+bjarmian_pagan_old_adherent_plural:0 "Vanha Jómalinuski" # (e)
+bjarmian_priest_0: "Tietäjä"
+bjarmian_priest_plural:0 "Tietäjäs"
+bjarmian_priest_female:0 "Tietäjätär"
+bjarmian_priest_plural_female:0 "Tietäjätär"
+bjarmian_pagan_high_god_name:0 "Jómali"
+bjarmian_pagan_high_god_name_possessive:0 "di Jómali"
+bjarmian_pagan_high_god_name_alternate:0 "Jómali"
+bjarmian_pagan_high_god_name_alternate_possessive:0 "di Jómali"
+bjarmian_pagan_good_god_ukko:0 "Ukko"
+bjarmian_pagan_good_god_ilmarinen:0 "Ilmarinen"
+bjarmian_pagan_good_god_lempo:0 "Lempo"
+bjarmian_pagan_good_god_paivatar:0 "Päivätär"
+bjarmian_pagan_devil_name:0 "Paholainen"
+bjarmian_pagan_devil_name_possessive:0 "di Paholainen"
+bjarmian_pagan_evil_god_nuolennoutaja:0 "Nuolennoutaja"
+bjarmian_pagan_evil_god_painaja:0 "Painaja "
+bjarmian_pagan_evil_god_kielen_kantaja:0 "Kielen Kantaja"
+bjarmian_pagan_evil_god_ohimoiden_ottaja:0 "Ohimoiden Ottaja"
+bjarmian_pagan_evil_god_sydamen_syoja:0 "Sydämen Syöjä"
+bjarmian_pagan_death_deity_name:0 "Tuoni"
+bjarmian_pagan_death_deity_name_possessive:0 "di Tuoni"
+bjarmian_pagan_religious_symbol:0 "il Jómali" #
+bjarmian_pagan_religious_text:0 "le grandi epopee" #
+bjarmian_pagan_afterlife:0 "il Tuonela" #
+bjarmian_pagan_witgodname_vainamoinen:0 "Jómali"
+bjarmian_pagan_creator_god_name:0 "$bjarmian_pagan_high_god_name$"
+bjarmian_pagan_creator_god_name_possessive:0 "di $bjarmian_pagan_high_god_name$"
+bjarmian_pagan_health_god_name:0 "Jómali"
+bjarmian_pagan_health_god_name_possessive:0 "di Jómali"
+bjarmian_pagan_fertility_god_name:0 "Jómali"
+bjarmian_pagan_fertility_god_name_possessive:0 "di Jómali"
+bjarmian_pagan_wealth_god_name:0 "Jómali"
+bjarmian_pagan_wealth_god_name_possessive:0 "di Jómali"
+bjarmian_pagan_household_god_name:0 "$bjarmian_pagan_health_god_name$"
+bjarmian_pagan_household_god_name_possessive:0 "di $bjarmian_pagan_health_god_name$"
+bjarmian_pagan_fate_god_name:0 "Jómali"
+bjarmian_pagan_fate_god_name_possessive:0 "di Jómali"
+bjarmian_pagan_knowledge_god_name:0 "Jómali"
+bjarmian_pagan_knowledge_god_name_possessive:0 "di Jómali"
+bjarmian_pagan_war_god_name:0 "Jómali"
+bjarmian_pagan_war_god_name_possessive:0 "di Jómali"
+bjarmian_pagan_trickster_god_name:0 "il Menninkäinen"
+bjarmian_pagan_trickster_god_name_possessive:0 "del Menninkäinen"
+bjarmian_pagan_night_god_name:0 "Jómali"
+bjarmian_pagan_night_god_name_possessive:0 "di Jómali"
+bjarmian_pagan_water_god_name:0 "Jómali"
+bjarmian_pagan_water_god_name_possessive:0 "di Jómali"
+bjarmian_pagan_desc:0 "Jómali è il Dio supremo dei pagani Bjarmiani."
+holy_site_bjarmiasite_name:0 "Kholmogory"
+holy_site_bjarmiasite_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_bjarmiasite_name$)#!"
+holy_site_pudozh_name:0 "Pudozh"
+holy_site_pudozh_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_pudozh_name$)#!"
+holy_site_volga_name:0 "Volga"
+holy_site_volga_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_volga_name$)#!"
+holy_site_kainuu_name:0 "Kainuu"
+holy_site_kainuu_effect_name:0 "Dal [holy_site|E] #weak ($holy_site_kainuu_name$)#!"
+holy_order_children_of_fertilitygod:0 "Figli di [FAITH.FertilityGodName]"
+holy_order_chosen_of_highgod:0 "Prescelti di [FAITH.HighGodName]" #
+holy_order_defenders_of_knowledgegod:0 "Difensori di [FAITH.KnowledgeGodName]"
+holy_order_deviants_of_trickstergod:0 "Devianti di [FAITH.TricksterGodName]"
+holy_order_elders_of_creatorgod:0 "Anziani di [FAITH.CreatorGodName]"
+holy_order_faithful_of_fategod:0 "Fedeli di [FAITH.FateGodName]" # 
+holy_order_keepers_of_healthgod:0 "Custodi di [FAITH.HealthGodName]"
+holy_order_lords_of_nightgod:0 "Signori di [FAITH.NightGodName]"
+holy_order_masters_of_watergod:0 "Padroni di [FAITH.WaterGodName]"
+holy_order_protectors_of_householdgod:0 "Protettori di [FAITH.HouseholdGodName]"
+holy_order_raiders_of_wealthgod:0 "Razziatori di [FAITH.WealthGodName]"
+holy_order_servants_of_deathdeity:0 "Servitori di [FAITH.DeathDeityName]"
+holy_order_warriors_of_wargod:0 "Guerrieri di [FAITH.WarGodName]"
+#Finnic
+estonian_holy_order_children_of_fertilitygod:0 "Non Più Praticante di [FAITH.FertilityGodName]" # [FAITH.FertilityGodName] non praticante
+estonian_holy_order_chosen_of_highgod:0 "Valitud di [FAITH.HighGodName]"
+estonian_holy_order_defenders_of_knowledgegod:0 "Kaitsjad di [FAITH.KnowledgeGodName]"
+estonian_holy_order_deviants_of_trickstergod:0 "Hälvikud di [FAITH.TricksterGodName]"
+estonian_holy_order_elders_of_creatorgod:0 "Vanemad di [FAITH.CreatorGodName]"
+estonian_holy_order_faithful_of_fategod:0 "Usklikud di [FAITH.FateGodName]"
+estonian_holy_order_guardians_of_divinerealm:0 "Valvurid di [FAITH.DivineRealm]"
+estonian_holy_order_keepers_of_healthgod:0 "Hoidjad di [FAITH.HealthGodName]"
+estonian_holy_order_lords_of_nightgod:0 "Isandad di [FAITH.NightGodName]"
+estonian_holy_order_masters_of_watergod:0 "Meistrid di [FAITH.WaterGodName]"
+estonian_holy_order_protectors_of_householdgod:0 "Kaitsmed di [FAITH.HouseholdGodName]"
+estonian_holy_order_raiders_of_wealthgod:0 "Marodöörid di [FAITH.WealthGodName]"
+estonian_holy_order_servants_of_deathdeity:0 "Sulased di [FAITH.DeathDeityName]"
+estonian_holy_order_warriors_of_wargod:0 "Sõdalased di [FAITH.WarGodName]"
+holy_order_kalevanpojat:0 "Kalevanpojat"
+holy_order_gr81:0 "Servitori del Grande"
+holy_order_tietajat:0 "Guardia Jómalista"
+holy_order_kyldys:0 "Figli di Kyldys"
+holy_order_kildisin:0 "Servitori di Kildisin"
+holy_order_goldwoman:0 "Servitori di the Golden Lady"
+holy_order_tolze:0 "Figli di Tõlze"
+holy_order_paz:0 "Servitori di Shkabavaz"
+holy_order_mano:0 "Servitori di Mano"
+mercenary_company_nenets_host:0 "Compagnia Nenet"
+language_nenets:0 "Nenet"
+language_nenets_name:0 "Nenet"
+heritage_samoyedic:0 "Samoiedica" # (o)
+heritage_samoyedic_name:0 "Samoiedico" # (a)
+heritage_samoyedic_collective_noun:0 "Samoiedici" # (che)
+heritage_sami:0 "Samica" # o)
+heritage_sami_name:0 "Samico" # (a)
+heritage_sami_collective_noun:0 "Samici" # (che)
+########################################
+#### BFO FIN
+########################################
+# izhorian:0 "Izhoriano" # (a)
+# izhorian_collective_noun:0 "Izhoriani" # (e)
+# livonian:0 "Livoniano" # (a)
+# livonian_collective_noun:0 "Livoniani" # (e)
+# kven:0 "Kvenico" # (a)
+# kven_collective_noun:0 "Kvenici" # (che)
+# osilian:0 "Osiliano" # (a)
+# osilian_collective_noun:0 "Osiliani" # (e)
+# tavastian:0 "Tavastiano" # (a)
+# tavastian_collective_noun:0 "Tavastiani" # (e)
+# ugaunian:0 "Ugauniano" # (a)
+# ugaunian_collective_noun:0 "Ugauniani" # (e)
+# votian:0 "Votiano" # (a)
+# votian_collective_noun:0 "Votiani" # (e)

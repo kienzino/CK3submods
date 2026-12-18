@@ -1,0 +1,657 @@
+﻿# ============================================================================
+# FortifiedBuilding (type = character): speculare ai 7 rami di 00_regional_custom_localization.txt
+# accampamento -> l’/dell’/... ; kasbah/durga -> la/della/... ; castello/forte/complesso/kástron -> il/del/...
+# ============================================================================
+ITA_il_FortifiedBuilding = {
+	type = character
+	text = {
+		trigger = { government_has_flag = government_is_landless_adventurer }
+		localization_key = ITA_il_Title_l
+	}
+	text = {
+		trigger = {
+			culture = {
+				OR = {
+					has_cultural_pillar = language_arabic
+					has_cultural_pillar = heritage_indo_aryan
+				}
+			}
+		}
+		localization_key = ITA_il_Title_la
+	}
+	text = {
+		localization_key = ITA_il_Title_il
+		fallback = yes
+	}
+}
+
+ITA_del_FortifiedBuilding = {
+	type = character
+	text = {
+		trigger = { government_has_flag = government_is_landless_adventurer }
+		localization_key = ITA_del_Title_dell
+	}
+	text = {
+		trigger = {
+			culture = {
+				OR = {
+					has_cultural_pillar = language_arabic
+					has_cultural_pillar = heritage_indo_aryan
+				}
+			}
+		}
+		localization_key = ITA_del_Title_della
+	}
+	text = {
+		localization_key = ITA_del_Title_del
+		fallback = yes
+	}
+}
+
+ITA_al_FortifiedBuilding = {
+	type = character
+	text = {
+		trigger = { government_has_flag = government_is_landless_adventurer }
+		localization_key = ITA_al_Title_all
+	}
+	text = {
+		trigger = {
+			culture = {
+				OR = {
+					has_cultural_pillar = language_arabic
+					has_cultural_pillar = heritage_indo_aryan
+				}
+			}
+		}
+		localization_key = ITA_al_Title_alla
+	}
+	text = {
+		localization_key = ITA_al_Title_al
+		fallback = yes
+	}
+}
+
+ITA_dal_FortifiedBuilding = {
+	type = character
+	text = {
+		trigger = { government_has_flag = government_is_landless_adventurer }
+		localization_key = ITA_dal_Title_dall
+	}
+	text = {
+		trigger = {
+			culture = {
+				OR = {
+					has_cultural_pillar = language_arabic
+					has_cultural_pillar = heritage_indo_aryan
+				}
+			}
+		}
+		localization_key = ITA_dal_Title_dalla
+	}
+	text = {
+		localization_key = ITA_dal_Title_dal
+		fallback = yes
+	}
+}
+
+
+ITA_nel_FortifiedBuilding = {
+	type = character
+	text = {
+		trigger = { government_has_flag = government_is_landless_adventurer }
+		localization_key = ITA_nel_Title_nell
+	}
+	text = {
+		trigger = {
+			culture = {
+				OR = {
+					has_cultural_pillar = language_arabic
+					has_cultural_pillar = heritage_indo_aryan
+				}
+			}
+		}
+		localization_key = ITA_nel_Title_nella
+	}
+	text = {
+		localization_key = ITA_nel_Title_nel
+		fallback = yes
+	}
+}
+
+ITA_sul_FortifiedBuilding = {
+	type = character
+	text = {
+		trigger = { government_has_flag = government_is_landless_adventurer }
+		localization_key = ITA_sul_Title_sull
+	}
+	text = {
+		trigger = {
+			culture = {
+				OR = {
+					has_cultural_pillar = language_arabic
+					has_cultural_pillar = heritage_indo_aryan
+				}
+			}
+		}
+		localization_key = ITA_sul_Title_sulla
+	}
+	text = {
+		localization_key = ITA_sul_Title_sul
+		fallback = yes
+	}
+}
+
+# ============================================================================
+# polite_gender_ref (type = character): speculare a zz_00_lmfmod_custom_loc.txt
+# male >= 22 (uomo) -> l’/dell’/... ; female -> la/della/... ; male < 22 -> il/del/...
+# ============================================================================
+ITA_il_PoliteRef = {
+	type = character
+	text = {
+		trigger = {
+			is_male = yes
+			age >= 22
+		}
+		localization_key = ITA_il_Title_l
+	}
+	text = {
+		trigger = { is_female = yes }
+		localization_key = ITA_il_Title_la
+	}
+	text = {
+		localization_key = ITA_il_Title_il
+		fallback = yes
+	}
+}
+
+ITA_del_PoliteRef = {
+	type = character
+	text = {
+		trigger = {
+			is_male = yes
+			age >= 22
+		}
+		localization_key = ITA_del_Title_dell
+	}
+	text = {
+		trigger = { is_female = yes }
+		localization_key = ITA_del_Title_della
+	}
+	text = {
+		localization_key = ITA_del_Title_del
+		fallback = yes
+	}
+}
+
+ITA_al_PoliteRef = {
+	type = character
+	text = {
+		trigger = {
+			is_male = yes
+			age >= 22
+		}
+		localization_key = ITA_al_Title_all
+	}
+	text = {
+		trigger = { is_female = yes }
+		localization_key = ITA_al_Title_alla
+	}
+	text = {
+		localization_key = ITA_al_Title_al
+		fallback = yes
+	}
+}
+
+ITA_dal_PoliteRef = {
+	type = character
+	text = {
+		trigger = {
+			is_male = yes
+			age >= 22
+		}
+		localization_key = ITA_dal_Title_dall
+	}
+	text = {
+		trigger = { is_female = yes }
+		localization_key = ITA_dal_Title_dalla
+	}
+	text = {
+		localization_key = ITA_dal_Title_dal
+		fallback = yes
+	}
+}
+
+# ============================================================================
+# GetYourConsortType (type = character): 2 direzioni di scope usate da LMF
+# 1) ITA_LoverConsort_*: chiamato come ROOT.Char.Custom2(..., SCOPE.sC('lover')) -> consorte = scope:second
+# 2) ITA_Consort_*: chiamato come other_lover.Custom2(..., ROOT.Char) -> consorte = root (ordine vanilla)
+# ============================================================================
+ITA_LoverConsort_MioMia = {
+	type = character
+	text = {
+		trigger = { scope:second = { is_female = yes is_spouse_of = root } }
+		localization_key = ITA_Consort_MioMia_wife
+	}
+	text = {
+		trigger = { scope:second = { is_female = no is_spouse_of = root } }
+		localization_key = ITA_Consort_MioMia_husband
+	}
+	text = {
+		trigger = { scope:second = { is_female = yes betrothed ?= root } }
+		localization_key = ITA_Consort_MioMia_betrothed_f
+	}
+	text = {
+		trigger = { scope:second = { is_female = no betrothed ?= root } }
+		localization_key = ITA_Consort_MioMia_betrothed_m
+	}
+	text = {
+		trigger = { scope:second = { is_female = yes concubinist ?= root } }
+		localization_key = ITA_Consort_MioMia_concubinist_f
+	}
+	text = {
+		trigger = { scope:second = { is_female = no concubinist ?= root } }
+		localization_key = ITA_Consort_MioMia_concubinist_m
+	}
+	text = {
+		trigger = { scope:second = { is_concubine_of = root is_female = yes } }
+		localization_key = ITA_Consort_MioMia_concubine_f
+	}
+	text = {
+		trigger = { scope:second = { is_concubine_of = root is_female = no } }
+		localization_key = ITA_Consort_MioMia_concubine_m
+	}
+	text = {
+		trigger = { has_relation_soulmate = scope:second }
+		localization_key = ITA_Consort_MioMia_soulmate
+	}
+	text = {
+		trigger = {
+			has_relation_lover = scope:second
+			scope:second = { is_female = yes }
+		}
+		localization_key = ITA_Consort_MioMia_lover_f
+	}
+	text = {
+		trigger = { has_relation_lover = scope:second }
+		localization_key = ITA_Consort_MioMia_lover_m
+	}
+	text = {
+		localization_key = ITA_Consort_MioMia_good_friend
+		fallback = yes
+	}
+}
+
+ITA_LoverConsort_del_MioMia = {
+	type = character
+	text = {
+		trigger = { scope:second = { is_female = yes is_spouse_of = root } }
+		localization_key = ITA_Consort_del_MioMia_wife
+	}
+	text = {
+		trigger = { scope:second = { is_female = no is_spouse_of = root } }
+		localization_key = ITA_Consort_del_MioMia_husband
+	}
+	text = {
+		trigger = { scope:second = { is_female = yes betrothed ?= root } }
+		localization_key = ITA_Consort_del_MioMia_betrothed_f
+	}
+	text = {
+		trigger = { scope:second = { is_female = no betrothed ?= root } }
+		localization_key = ITA_Consort_del_MioMia_betrothed_m
+	}
+	text = {
+		trigger = { scope:second = { is_female = yes concubinist ?= root } }
+		localization_key = ITA_Consort_del_MioMia_concubinist_f
+	}
+	text = {
+		trigger = { scope:second = { is_female = no concubinist ?= root } }
+		localization_key = ITA_Consort_del_MioMia_concubinist_m
+	}
+	text = {
+		trigger = { scope:second = { is_concubine_of = root is_female = yes } }
+		localization_key = ITA_Consort_del_MioMia_concubine_f
+	}
+	text = {
+		trigger = { scope:second = { is_concubine_of = root is_female = no } }
+		localization_key = ITA_Consort_del_MioMia_concubine_m
+	}
+	text = {
+		trigger = { has_relation_soulmate = scope:second }
+		localization_key = ITA_Consort_del_MioMia_soulmate
+	}
+	text = {
+		trigger = {
+			has_relation_lover = scope:second
+			scope:second = { is_female = yes }
+		}
+		localization_key = ITA_Consort_del_MioMia_lover_f
+	}
+	text = {
+		trigger = { has_relation_lover = scope:second }
+		localization_key = ITA_Consort_del_MioMia_lover_m
+	}
+	text = {
+		localization_key = ITA_Consort_del_MioMia_good_friend
+		fallback = yes
+	}
+}
+
+ITA_LoverConsort_ambizioso = {
+	type = character
+	text = {
+		trigger = { scope:second = { is_female = yes is_spouse_of = root } }
+		localization_key = ITA_Consort_ambiziosa
+	}
+	text = {
+		trigger = { scope:second = { is_female = no is_spouse_of = root } }
+		localization_key = ITA_Consort_ambizioso
+	}
+	text = {
+		trigger = { scope:second = { is_female = yes betrothed ?= root } }
+		localization_key = ITA_Consort_ambiziosa
+	}
+	text = {
+		trigger = { scope:second = { is_female = no betrothed ?= root } }
+		localization_key = ITA_Consort_ambizioso
+	}
+	text = {
+		trigger = { scope:second = { is_female = yes concubinist ?= root } }
+		localization_key = ITA_Consort_ambiziosa
+	}
+	text = {
+		trigger = { scope:second = { is_female = no concubinist ?= root } }
+		localization_key = ITA_Consort_ambizioso
+	}
+	text = {
+		trigger = { scope:second = { is_concubine_of = root is_female = yes } }
+		localization_key = ITA_Consort_ambiziosa
+	}
+	text = {
+		trigger = { scope:second = { is_concubine_of = root is_female = no } }
+		localization_key = ITA_Consort_ambizioso
+	}
+	text = {
+		trigger = { has_relation_soulmate = scope:second }
+		localization_key = ITA_Consort_ambiziosa
+	}
+	text = {
+		trigger = {
+			has_relation_lover = scope:second
+			scope:second = { is_female = yes }
+		}
+		localization_key = ITA_Consort_ambiziosa
+	}
+	text = {
+		trigger = { has_relation_lover = scope:second }
+		localization_key = ITA_Consort_ambizioso
+	}
+	text = {
+		localization_key = ITA_Consort_ambizioso
+		fallback = yes
+	}
+}
+
+ITA_LoverConsort_lontano = {
+	type = character
+	text = {
+		trigger = { scope:second = { is_female = yes is_spouse_of = root } }
+		localization_key = ITA_Consort_lontana
+	}
+	text = {
+		trigger = { scope:second = { is_female = no is_spouse_of = root } }
+		localization_key = ITA_Consort_lontano
+	}
+	text = {
+		trigger = { scope:second = { is_female = yes betrothed ?= root } }
+		localization_key = ITA_Consort_lontana
+	}
+	text = {
+		trigger = { scope:second = { is_female = no betrothed ?= root } }
+		localization_key = ITA_Consort_lontano
+	}
+	text = {
+		trigger = { scope:second = { is_female = yes concubinist ?= root } }
+		localization_key = ITA_Consort_lontana
+	}
+	text = {
+		trigger = { scope:second = { is_female = no concubinist ?= root } }
+		localization_key = ITA_Consort_lontano
+	}
+	text = {
+		trigger = { scope:second = { is_concubine_of = root is_female = yes } }
+		localization_key = ITA_Consort_lontana
+	}
+	text = {
+		trigger = { scope:second = { is_concubine_of = root is_female = no } }
+		localization_key = ITA_Consort_lontano
+	}
+	text = {
+		trigger = { has_relation_soulmate = scope:second }
+		localization_key = ITA_Consort_lontana
+	}
+	text = {
+		trigger = {
+			has_relation_lover = scope:second
+			scope:second = { is_female = yes }
+		}
+		localization_key = ITA_Consort_lontana
+	}
+	text = {
+		trigger = { has_relation_lover = scope:second }
+		localization_key = ITA_Consort_lontano
+	}
+	text = {
+		localization_key = ITA_Consort_lontano
+		fallback = yes
+	}
+}
+
+ITA_Consort_MioMia = {
+	type = character
+	text = {
+		trigger = { is_female = yes is_spouse_of = scope:second }
+		localization_key = ITA_Consort_MioMia_wife
+	}
+	text = {
+		trigger = { is_female = no is_spouse_of = scope:second }
+		localization_key = ITA_Consort_MioMia_husband
+	}
+	text = {
+		trigger = { is_female = yes betrothed ?= scope:second }
+		localization_key = ITA_Consort_MioMia_betrothed_f
+	}
+	text = {
+		trigger = { is_female = no betrothed ?= scope:second }
+		localization_key = ITA_Consort_MioMia_betrothed_m
+	}
+	text = {
+		trigger = { is_female = yes concubinist ?= scope:second }
+		localization_key = ITA_Consort_MioMia_concubinist_f
+	}
+	text = {
+		trigger = { is_female = no concubinist ?= scope:second }
+		localization_key = ITA_Consort_MioMia_concubinist_m
+	}
+	text = {
+		trigger = { is_concubine_of = scope:second is_female = yes }
+		localization_key = ITA_Consort_MioMia_concubine_f
+	}
+	text = {
+		trigger = { is_concubine_of = scope:second is_female = no }
+		localization_key = ITA_Consort_MioMia_concubine_m
+	}
+	text = {
+		trigger = { has_relation_soulmate = scope:second }
+		localization_key = ITA_Consort_MioMia_soulmate
+	}
+	text = {
+		trigger = { has_relation_lover = scope:second is_female = yes }
+		localization_key = ITA_Consort_MioMia_lover_f
+	}
+	text = {
+		trigger = { has_relation_lover = scope:second }
+		localization_key = ITA_Consort_MioMia_lover_m
+	}
+	text = {
+		localization_key = ITA_Consort_MioMia_good_friend
+		fallback = yes
+	}
+}
+
+ITA_Consort_del_TuoTua = {
+	type = character
+	text = {
+		trigger = { is_female = yes is_spouse_of = scope:second }
+		localization_key = ITA_Consort_del_TuoTua_wife
+	}
+	text = {
+		trigger = { is_female = no is_spouse_of = scope:second }
+		localization_key = ITA_Consort_del_TuoTua_husband
+	}
+	text = {
+		trigger = { is_female = yes betrothed ?= scope:second }
+		localization_key = ITA_Consort_del_TuoTua_betrothed_f
+	}
+	text = {
+		trigger = { is_female = no betrothed ?= scope:second }
+		localization_key = ITA_Consort_del_TuoTua_betrothed_m
+	}
+	text = {
+		trigger = { is_female = yes concubinist ?= scope:second }
+		localization_key = ITA_Consort_del_TuoTua_concubinist_f
+	}
+	text = {
+		trigger = { is_female = no concubinist ?= scope:second }
+		localization_key = ITA_Consort_del_TuoTua_concubinist_m
+	}
+	text = {
+		trigger = { is_concubine_of = scope:second is_female = yes }
+		localization_key = ITA_Consort_del_TuoTua_concubine_f
+	}
+	text = {
+		trigger = { is_concubine_of = scope:second is_female = no }
+		localization_key = ITA_Consort_del_TuoTua_concubine_m
+	}
+	text = {
+		trigger = { has_relation_soulmate = scope:second }
+		localization_key = ITA_Consort_del_TuoTua_soulmate
+	}
+	text = {
+		trigger = { has_relation_lover = scope:second is_female = yes }
+		localization_key = ITA_Consort_del_TuoTua_lover_f
+	}
+	text = {
+		trigger = { has_relation_lover = scope:second }
+		localization_key = ITA_Consort_del_TuoTua_lover_m
+	}
+	text = {
+		localization_key = ITA_Consort_del_TuoTua_good_friend
+		fallback = yes
+	}
+}
+
+# ============================================================================
+# LMF_RelationToMeShort / LMF_RelationToMe (parent + suffix):
+# Riusa i 243/251 suffissi _ITA_* della traduzione base ITA (+ 8 chiavi LMF in yml)
+# ============================================================================
+ITA_LMF_RelationToMeShort_MioMia = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_MioMia
+}
+
+ITA_LMF_RelationToMeShort_TuoTua = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_TuoTua
+}
+
+ITA_LMF_RelationToMeShort_SuoSua = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_SuoSua
+}
+
+ITA_LMF_RelationToMeShort_VostroVostra = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_VostroVostra
+}
+
+ITA_LMF_RelationToMeShort_del_MioMia = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_del_MioMia
+}
+
+ITA_LMF_RelationToMeShort_del_TuoTua = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_del_TuoTua
+}
+
+ITA_LMF_RelationToMeShort_del_SuoSua = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_del_SuoSua
+}
+
+ITA_LMF_RelationToMeShort_al_MioMia = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_al_MioMia
+}
+
+ITA_LMF_RelationToMeShort_al_SuoSua = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_al_SuoSua
+}
+
+ITA_LMF_RelationToMeShort_al_VostroVostra = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_al_VostroVostra
+}
+
+ITA_LMF_RelationToMeShort_dal_MioMia = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_dal_MioMia
+}
+
+ITA_LMF_RelationToMeShort_dal_SuoSua = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_dal_SuoSua
+}
+
+ITA_LMF_RelationToMeShort_sul_MioMia = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_sul_MioMia
+}
+
+ITA_LMF_RelationToMeShort_il = {
+	log_loc_errors = no
+	parent = LMF_RelationToMeShort
+	suffix = _ITA_il
+}
+
+ITA_LMF_RelationToMe_MioMia = {
+	log_loc_errors = no
+	parent = LMF_RelationToMe
+	suffix = _ITA_MioMia
+}
+
+ITA_LMF_RelationToMe_VostroVostra = {
+	log_loc_errors = no
+	parent = LMF_RelationToMe
+	suffix = _ITA_VostroVostra
+}
+
+ITA_LMF_RelationToMe_il = {
+	log_loc_errors = no
+	parent = LMF_RelationToMe
+	suffix = _ITA_il
+}

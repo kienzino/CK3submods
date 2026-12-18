@@ -1,0 +1,424 @@
+{
+  "game_concept_pca_liege_of_liege": {
+    "value": "Signore del signore",
+    "prev_value": null,
+    "en": "Liege's Liege",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "947b111aa329",
+    "source": "argon",
+    "warnings": []
+  },
+  "game_concept_pca_liege_of_liege_desc": {
+    "value": "Questo è il [liege|E] del tuo [liege|E]. Non è il tuo [top_liege|E].",
+    "prev_value": null,
+    "en": "This is the [liege|E] of your [liege|E]. They are not your [top_liege|E].",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "f4222e5131ba",
+    "source": "argon",
+    "warnings": []
+  },
+  "game_concept_pca_liege_under_top_liege": {
+    "value": "Signore del signore del signore",
+    "prev_value": null,
+    "en": "Liege's Liege's Liege",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "5e02440e2856",
+    "source": "argon",
+    "warnings": []
+  },
+  "game_concept_pca_liege_under_top_liege_desc": {
+    "value": "Questo è il [liege|E] del tuo [pca_liege_of_liege|E]. È un [Concept('direct_vassal', 'vassallo diretto')|E] del tuo [top_liege|E].",
+    "prev_value": null,
+    "en": "This is the [liege|E] of your [pca_liege_of_liege|E]. They are a [direct_vassal|E] of your [top_liege|E].",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "032636e2c700",
+    "source": "argon",
+    "warnings": []
+  },
+  "PCA_I_CANNOT_DECLARE_WAR_WITHOUT_USING_HOOK_ON_LIEGE_OF_LIEGE": {
+    "value": "Non posso dichiarare questa guerra senza usare un [hook|E] sul mio [pca_liege_of_liege|E] a causa della sua [crown_authority|E]",
+    "prev_value": null,
+    "en": "I cannot declare this war without using a [hook|E] on my [pca_liege_of_liege|E] due to [GetPlayer.GetLiege.GetLiege.GetHerHis] [crown_authority|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "5ce05e1b60d2",
+    "source": "argon",
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare",
+      "Avviso UI [UI_BREVE]: visibili 54 -> 75 car. (+21, soglia ~65)"
+    ]
+  },
+  "PCA_I_CANNOT_DECLARE_WAR_WITHOUT_USING_HOOK_ON_LIEGE_UNDER_TOP_LIEGE": {
+    "value": "Non posso dichiarare questa guerra senza usare un [hook|E] sul mio [pca_liege_under_top_liege|E] a causa della sua [crown_authority|E]",
+    "prev_value": null,
+    "en": "I cannot declare this war without using a [hook|E] on my [pca_liege_under_top_liege|E] due to [GetPlayer.GetLiege.GetLiege.GetLiege.GetHerHis] [crown_authority|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "e13c8f7108d7",
+    "source": "argon",
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare",
+      "Avviso UI [UI_BREVE]: visibili 54 -> 75 car. (+21, soglia ~65)"
+    ]
+  },
+  "PCA_WAR_LIEGE_OF_LIEGE_HOOK": {
+    "value": "Usa un [hook|E] sul [pca_liege_of_liege|E]",
+    "prev_value": null,
+    "en": "Use a [hook|E] on [pca_liege_of_liege|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "937f326569ef",
+    "source": "argon",
+    "warnings": []
+  },
+  "PCA_WAR_LIEGE_UNDER_TOP_LIEGE_HOOK": {
+    "value": "Usa un [hook|E] sul [pca_liege_under_top_liege|E]",
+    "prev_value": null,
+    "en": "Use a [hook|E] on [pca_liege_under_top_liege|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "da86d56b03ba",
+    "source": "argon",
+    "warnings": []
+  },
+  "PCA_WAR_TOP_LIEGE_HOOK": {
+    "value": "Usa un [hook|E] sul [top_liege|E]",
+    "prev_value": null,
+    "en": "Use a [hook|E] on [top_liege|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "b9df5776d731",
+    "source": "argon",
+    "warnings": []
+  },
+  "game_rule_category_pca_pervasiveness": {
+    "value": "Pervasività delle leggi",
+    "prev_value": null,
+    "en": "Law Pervasiveness",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "8f1055230c5d",
+    "source": "argon",
+    "warnings": []
+  },
+  "pca_admin_all_vassal_wars_banned": {
+    "value": "Le [laws|E] del tuo [top_liege|E] ti impediscono di dichiarare [war|E]",
+    "prev_value": null,
+    "en": "The [laws|E] of your [top_liege|E] prevents you from declaring [war|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "416dc9dfa201",
+    "source": "argon",
+    "warnings": []
+  },
+  "pca_any_vassal_war_effect": {
+    "value": "\\n$EFFECT_LIST_BULLET$ I [vassals|E] non possono dichiarare alcuna [war|E] a meno che non usino un [hook|E] sul proprio [liege|E]",
+    "prev_value": null,
+    "en": "\\n$EFFECT_LIST_BULLET$[vassals|E] cannot wage any [war|E] unless they use a [hook|E] on their [liege|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "cb0f0ec5c2e5",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 42 -> 67 car. (+25, soglia ~52)"
+    ]
+  },
+  "pca_declare_war_hook_on_top_liege": {
+    "value": "Non posso dichiarare questa guerra senza usare un [hook|E] sul mio [top_liege|E] a causa della sua [crown_authority|E]",
+    "prev_value": null,
+    "en": "I cannot declare this war without using a [hook|E] on my [top_liege|E] due to [GetPlayer.GetTopLiege.GetHerHis] [crown_authority|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "45333d3fd2fc",
+    "source": "argon",
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare",
+      "Avviso UI [UI_BREVE]: visibili 54 -> 75 car. (+21, soglia ~65)"
+    ]
+  },
+  "pca_interal_vassal_war_effect": {
+    "value": "\\n$EFFECT_LIST_BULLET$ I [vassals|E] non possono dichiarare [war|E] ad altri vassalli a meno che non usino un [hook|E] sul proprio [liege|E]",
+    "prev_value": null,
+    "en": "\\n$EFFECT_LIST_BULLET$[vassals|E] cannot wage [war|E] against other Vassals unless they use a [hook|E] on their [liege|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "45f76eafc994",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 60 -> 78 car. (+18, soglia ~72)"
+    ]
+  },
+  "rule_pca_vassal_hook_requirement": {
+    "value": "Requisito di gancio per guerra dei vassalli",
+    "prev_value": null,
+    "en": "Vassal War Hook Requirement",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "b076a6ceb1cf",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 27 -> 43 car. (+16, soglia ~37)"
+    ]
+  },
+  "rule_pca_vassal_war_law_government": {
+    "value": "Governo e leggi di guerra dei vassalli",
+    "prev_value": null,
+    "en": "Vassal War Law Government",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "01f9aa1e6d59",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 25 -> 38 car. (+13, soglia ~35)"
+    ]
+  },
+  "setting_default_pca_vassal_hook_requirement_desc": {
+    "value": "Se le [laws|E] del reame gli impediscono di dichiarare [war|E], un [vassal|E] necessita soltanto di un [hook|E] utilizzabile sul proprio [liege|E] diretto per dichiarare guerra, ma richiede [strong_hooks|E] sui rispettivi signori superiori.",
+    "prev_value": null,
+    "en": "If prevented by the realm's [laws|E] from declaring [war|E], a [vassal|E] only needs a usable [hook|E] on their direct [liege|E] to declare war, but needs [strong_hooks|E] on the relevant higher lieges to declare war.",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "233e292490b6",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_default_pca_vassal_war_law_government_desc": {
+    "value": "Nei reami con governo [mandala|E], [tribal|E] o [wanua|E], i [vassals|E] non hanno mai bisogno di un [hook|E] sul proprio [liege|E] per dichiarare [war|E], come nell’esperienza base di CK3.",
+    "prev_value": null,
+    "en": "In [mandala|E], [tribal|E], or [wanua|E] realms, [vassals|E] never need a [hook|E] on their [liege|E] to declare [war|E], as per the vanilla CK3 experience.",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "c85d0950f7ab",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [NARRATIVA]: visibili 87 -> 120 car. (+33, soglia ~112)"
+    ]
+  },
+  "setting_pca_lax_vassal_war_law": {
+    "value": "Permissiva",
+    "prev_value": null,
+    "en": "Lax",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "45ce90f4c027",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_pca_lax_vassal_war_law_desc": {
+    "value": "I [vassals|E] necessitano di un [hook|E] per dichiarare una [war|E] se l’[crown_authority|E] del loro [liege|E] diretto lo impedisce, come nell’esperienza base di CK3.",
+    "prev_value": null,
+    "en": "[vassals|E] need a [hook|E] to declare a [war|E] if their direct [liege_possessive|E] [crown_authority|E] prevents it, as per the vanilla CK3 experience.",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "932f086436c6",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [NARRATIVA]: visibili 83 -> 109 car. (+26, soglia ~108)"
+    ]
+  },
+  "setting_pca_medium_vassal_war_law_desc": {
+    "value": "I [vassals|E] necessitano di un [hook|E] per dichiarare una [war|E] interna se l’[crown_authority|E] del [liege|E] del bersaglio impedisce le guerre interne. I vassalli necessitano di un gancio per dichiarare guerre esterne se l’Autorità della Corona del loro signore o di un signore superiore le impedisce.",
+    "prev_value": null,
+    "en": "[vassals|E] need a [hook|E] to declare internal [war|E] if their target's [liege_possessive|E] [crown_authority|E] prevents internal wars. Vassals need a hook to declare external wars if their liege or above's crown authority prevents external wars.",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "059af9f2b746",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [NARRATIVA]: visibili 179 -> 249 car. (+70, soglia ~224)"
+    ]
+  },
+  "setting_pca_strict_vassal_war_law": {
+    "value": "Severa",
+    "prev_value": null,
+    "en": "Strict",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "47ed8fde8f8f",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_pca_strict_vassal_war_law_desc": {
+    "value": "I [vassals|E] necessitano di un [hook|E] per dichiarare [war|E] se l’[crown_authority|E] del loro [liege|E] o di un signore superiore lo impedisce.",
+    "prev_value": null,
+    "en": "[vassals|E] need a [hook|E] to declare [war|E] if their [liege|E] or above's [crown_authority|E] prevents it.",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "b66f753b8001",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 50 -> 89 car. (+39, soglia ~60)"
+    ]
+  },
+  "setting_pca_vassal_hook_requirement_strong_desc": {
+    "value": "Se le [laws|E] del reame gli impediscono di dichiarare [war|E], un [vassal|E] necessita di [strong_hooks|E] sui rispettivi [lieges|E] per dichiarare guerra.",
+    "prev_value": null,
+    "en": "If prevented by the realm's [laws|E] from declaring [war|E], a [vassal|E] needs [strong_hooks|E] on the relavant [lieges|E] to declare war.",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "5e3929a0e7b1",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_pca_vassal_hook_requirement_usable": {
+    "value": "Qualsiasi gancio utilizzabile",
+    "prev_value": null,
+    "en": "Any Usable Hook",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "bc35a0a483d5",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 15 -> 29 car. (+14, soglia ~25)"
+    ]
+  },
+  "setting_pca_vassal_hook_requirement_usable_desc": {
+    "value": "Se le [laws|E] del reame gli impediscono di dichiarare [war|E], un [vassal|E] necessita soltanto di [hooks|E] utilizzabili sui rispettivi [lieges|E] per dichiarare guerra.",
+    "prev_value": null,
+    "en": "If prevented by the realm's [laws|E] from declaring [war|E], a [vassal|E] only needs usable [hooks|E] on the relavant [lieges|E] to declare war.",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "60188f3bc102",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [NARRATIVA]: visibili 96 -> 123 car. (+27, soglia ~121)"
+    ]
+  },
+  "setting_pca_vassal_war_law_government_mandala_desc": {
+    "value": "I [vassals|E] sottoposti a un [liege|E] con il [mandala_decree_reverence|E] necessitano di un [hook|E] per dichiarare [wars|E] interne, mentre i vassalli sottoposti a un signore con il [mandala_decree_prosperity|E] necessitano di un gancio per dichiarare guerre sia interne sia esterne.",
+    "prev_value": null,
+    "en": "[vassals|E] under a [liege|E] with the [mandala_decree_reverence|E] need a [hook|E] to declare internal [wars|E]. While vassals under a liege with the [mandala_decree_prosperity|E] need a hook to declare internal and external wars.",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "946affd307f5",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [NARRATIVA]: visibili 133 -> 187 car. (+54, soglia ~166)"
+    ]
+  },
+  "setting_pca_vassal_war_law_government_mandala_tribal": {
+    "value": "Mandala, Tribale e Wanua",
+    "prev_value": null,
+    "en": "Mandala, Tribal, & Wanua",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "dfd639f3ed29",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_pca_vassal_war_law_government_mandala_tribal_desc": {
+    "value": "Nei reami con governo [mandala|E], [tribal|E] o [wanua|E], i [vassals|E] necessitano di un [hook|E] sul proprio [liege|E] per dichiarare [war|E] se il loro signore dispone della relativa [law|E].",
+    "prev_value": null,
+    "en": "In [mandala|E], [tribal|E], or [wanua|E] realms, [vassals|E] need a [hook|E] on their [liege|E] to declare [war|E] if their leige has the relavant [law|E].",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "b8000079af29",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [NARRATIVA]: visibili 78 -> 118 car. (+40, soglia ~103)"
+    ]
+  },
+  "setting_pca_vassal_war_law_government_tribal": {
+    "value": "Tribale e Wanua",
+    "prev_value": null,
+    "en": "Tribal & Wanua",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "d83c0504b221",
+    "source": "argon",
+    "warnings": []
+  },
+  "setting_pca_vassal_war_law_government_tribal_desc": {
+    "value": "I [vassals|E] sottoposti a un [liege|E] con [high_tribal_authority|E] necessitano di un [hook|E] per dichiarare [wars|E] interne, mentre i vassalli sottoposti a un signore con [absolute_tribal_authority|E] necessitano di un gancio per dichiarare guerre sia interne sia esterne.",
+    "prev_value": null,
+    "en": "[vassals|E] under a [liege|E] with [high_tribal_authority|E] need a [hook|E] to declare internal [wars|E]. While vassals under a liege with [absolute_tribal_authority|E] need a hook need a hook to declare internal and external wars.",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "3118f4661b51",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [NARRATIVA]: visibili 137 -> 181 car. (+44, soglia ~171)"
+    ]
+  },
+  "DECLARE_WAR_ADDITIONAL_WARNING_STRONG_HOOK_LIEGE": {
+    "value": "Userà il [hook|E] che hai sul tuo [liege|E]",
+    "prev_value": null,
+    "en": "Will use the [hook|E] you have on your [liege|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "b04f84d04e2f",
+    "source": "argon",
+    "warnings": []
+  },
+  "I_CANNOT_DECLARE_WAR_WITHOUT_USING_HOOK_ON_LIEGE": {
+    "value": "Non posso dichiarare questa guerra senza usare un [hook|E] sul mio [liege|E] a causa della sua [crown_authority|E]",
+    "prev_value": null,
+    "en": "I cannot declare this war without using a [hook|E] on my [liege|E] due to [GetPlayer.GetLiege.GetHerHis] [crown_authority|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "776ed29538a9",
+    "source": "argon",
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare",
+      "Avviso UI [UI_BREVE]: visibili 54 -> 75 car. (+21, soglia ~65)"
+    ]
+  },
+  "WAR_LIEGE_HOOK": {
+    "value": "Usa un [hook|E] sul [liege|E]",
+    "prev_value": null,
+    "en": "Use a [hook|E] on [liege|E]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "a64bd22cd340",
+    "source": "argon",
+    "warnings": []
+  },
+  "mandala_decree_prosperity_effects": {
+    "value": "$EFFECT_LIST_BULLET$$mandala_decree_flag_more_prone_to_accept_exact_tribute$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_gain_devotion_when_winning_defensive_wars$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_lose_devotion_when_losing_wars$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_can_use_piety_to_reassert_tributary$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_tributaries_less_likely_to_break_free$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_subjects_appear_more_economical$[SelectLocalization( IsInGame, 'pca_mandala_any_vassal_war_effect_check', 'pca_no_effect' )]\\n\\n$mandala_rule_effects$\\n\\n#WEAK Un reame prospero è un reame forte.#!",
+    "prev_value": null,
+    "en": "$EFFECT_LIST_BULLET$$mandala_decree_flag_more_prone_to_accept_exact_tribute$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_gain_devotion_when_winning_defensive_wars$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_lose_devotion_when_losing_wars$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_can_use_piety_to_reassert_tributary$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_tributaries_less_likely_to_break_free$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_subjects_appear_more_economical$[SelectLocalization( IsInGame, 'pca_mandala_any_vassal_war_effect_check', 'pca_no_effect' )]\\n\\n$mandala_rule_effects$\\n\\n#WEAK A prosperous realm is a strong realm.#!",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "66991762c6c0",
+    "source": "argon",
+    "warnings": []
+  },
+  "mandala_decree_reverence_effects": {
+    "value": "$EFFECT_LIST_BULLET$$mandala_decree_flag_cheaper_pilgrimages$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_piety_from_converting_subjects$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_vassals_more_inclined_to_convert$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_easier_to_mandalize_vassals$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_can_mandalize_tributaries$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_tributaries_more_likely_to_contribute$[SelectLocalization( IsInGame, 'pca_mandala_interal_vassal_war_effect_check', 'pca_no_effect' )]\\n\\n$mandala_rule_effects$\\n\\n#WEAK Volgiamo lo sguardo ai cieli.#!",
+    "prev_value": null,
+    "en": "$EFFECT_LIST_BULLET$$mandala_decree_flag_cheaper_pilgrimages$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_piety_from_converting_subjects$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_vassals_more_inclined_to_convert$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_easier_to_mandalize_vassals$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_can_mandalize_tributaries$\\n$EFFECT_LIST_BULLET$$mandala_decree_flag_tributaries_more_likely_to_contribute$[SelectLocalization( IsInGame, 'pca_mandala_interal_vassal_war_effect_check', 'pca_no_effect' )]\\n\\n$mandala_rule_effects$\\n\\n#WEAK Let us look to the heavens.#!",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "8430ecd2d6d5",
+    "source": "argon",
+    "warnings": []
+  },
+  "tribal_authority_2_effects": {
+    "value": "$EFFECT_LIST_BULLET$ È possibile revocare i [titles|E]\\n$EFFECT_LIST_BULLET$ È possibile ritrattare i [vassals|E][SelectLocalization( IsInGame, 'pca_tribal_interal_vassal_war_effect_check', 'pca_no_effect' )]",
+    "prev_value": null,
+    "en": "$EFFECT_LIST_BULLET$[titles|E] can be revoked\\n$EFFECT_LIST_BULLET$[vassals|E] can be retracted[SelectLocalization( IsInGame, 'pca_tribal_interal_vassal_war_effect_check', 'pca_no_effect' )]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "a5d5f17e42de",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 31 -> 47 car. (+16, soglia ~41)"
+    ]
+  },
+  "tribal_authority_3_effects": {
+    "value": "$EFFECT_LIST_BULLET$ I governanti [independent|E] di tipo [tribal|E] possono insediarsi, diventando [feudal|E] o [clan|E][SelectLocalization( IsInGame, 'pca_tribal_any_vassal_war_effect_check', 'pca_no_effect' )]",
+    "prev_value": null,
+    "en": "$EFFECT_LIST_BULLET$[independent|E] [tribal|E] rulers may settle, becoming [feudal|E] or [clan|E][SelectLocalization( IsInGame, 'pca_tribal_any_vassal_war_effect_check', 'pca_no_effect' )]",
+    "file": "gemini-code-1795638315844.yml",
+    "ts": "2026-11-25T21:25:39",
+    "en_hash": "3c1d6880cb63",
+    "source": "argon",
+    "warnings": [
+      "Avviso UI [UI_BREVE]: visibili 30 -> 53 car. (+23, soglia ~40)"
+    ]
+  }
+}

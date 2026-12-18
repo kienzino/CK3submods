@@ -1,0 +1,10 @@
+﻿l_spanish:
+# ==============================================================================
+# AUTOFIX SUGGERIMENTI S01/S07/S08/S12 (1 chiavi) — verifica veloce prima->dopo
+# ==============================================================================
+# [FILE]: viet_old_events_l_spanish.yml
+# [FIX AUTOMATICO]: S08:apostrofo_tipografico
+# [EN]: "[courtier.GetTitledFirstName] has been complaining about some sort of pain in [courtier.GetHerHis] ear recently. Nothing else seems out of the ordinary, but it's something that has made [courtier.GetHerHim] rather wary.\n\nMy physician [physician.GetTitledFirstName] has been unable to figure out what's the issue with [courtier.GetFirstNameNoTooltip]. despite carefully examining [courtier.GetHerHis] physical state, particularly that of [courtier.GetHerHis] ears."
+# [PRIMA]: "Di recente [courtier.Custom('ITA_il_Char_Pi')][courtier.GetTitledFirstName] si è lamentat[Select_CString(courtier.IsFemale, 'a', 'o')] di un qualche dolore all'orecchio. Non sembra esserci nient'altro fuori dall'ordinario, ma è un disturbo che l'ha res[Select_CString(courtier.IsFemale, 'a', 'o')] piuttosto inquiet[Select_CString(courtier.IsFemale, 'a', 'o')].\n\nIl mio medico, [physician.GetTitledFirstName], non è riuscito a capire quale sia il problema di [courtier.GetFirstNameNoTooltip], nonostante abbia esaminato con cura le sue condizioni di salute e in particolare le sue orecchie."
+ VIETold.1102.desc:0 "Di recente [courtier.Custom('ITA_il_Char_Pi')][courtier.GetTitledFirstName] si è lamentat[Select_CString(courtier.IsFemale, 'a', 'o')] di un qualche dolore all’orecchio. Non sembra esserci nient’altro fuori dall’ordinario, ma è un disturbo che l’ha res[Select_CString(courtier.IsFemale, 'a', 'o')] piuttosto inquiet[Select_CString(courtier.IsFemale, 'a', 'o')].\n\nIl mio medico, [physician.GetTitledFirstName], non è riuscito a capire quale sia il problema di [courtier.GetFirstNameNoTooltip], nonostante abbia esaminato con cura le sue condizioni di salute e in particolare le sue orecchie."
+

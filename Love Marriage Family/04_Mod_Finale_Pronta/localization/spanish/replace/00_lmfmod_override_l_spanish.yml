@@ -1,0 +1,31 @@
+﻿l_spanish:
+ MARRIAGE_DESPERATION:0 "[secondary_recipient.Custom('ITA_il_Char_U_Pi')|U][secondary_recipient.GetShortUINameNoTooltip|U] [Select_CString(secondary_recipient.IsLocalPlayer, 'smani di sposarti', 'smania di sposarsi')]: $VALUE|+=0$"
+ 
+ scheme_interaction_tt_courtship_approved:1 "Tenta di corteggiare [recipient.Custom('ITA_te_ShortUINameNoTooltip')] secondo le regole dell’amor cortese. In caso di successo, potresti ottenere [prestige|E] e migliorare la sua [opinion|E] nei tuoi confronti, ma non diventerete [soulmates|E] a meno che non siate già sposati, tu non sia [recipient.LocalPlayerString('il tuo ', 'l’')][lover|E][recipient.LocalPlayerString('', ' ')][Select_CString(recipient.IsLocalPlayer, '', recipient.Custom('ITA_di_te_ShortUINameNoTooltip'))], oppure tu non proponga il [marriage|E] o prometta una fuga d’amore (se una delle due opzioni è possibile)."
+ 
+ can_be_granted_titles_interaction_tt:0 "[Select_CString(recipient.IsFemale, 'Le ', 'Gli ')][recipient.GetWomenMen] devono avere un genere dominante, paritario o clericale nella tua [faith|E], [actor.GetFaith.GetName], oppure essere sia [Select_CString(recipient.IsFemale, 'la tua ', 'il tuo ')][primary_heir|E] sia in possesso del [trait|E] [GetTrait('education_heir_training_1').GetName( GetNullCharacter )]"
+ 
+ court_ongoing.public_regular_rejection.0503.desc:0 "La reazione di [target.GetFirstNameNoTooltip] non è quella che speravo. \"Poni fine a questo assurdo spettacolo pubblico, [ROOT.Char.Custom2('RelationToMeAddress', target)], e non metterti ulteriormente in imbarazzo. Non ho alcun interesse per le tue attenzioni, né mai ne avrò!\""
+ court_ongoing.written_regular_rejection.0503.desc:0 "\n\nLa risposta di [target.GetFirstNameNoTooltip] è rapida e inequivocabile. \"Ho ricevuto il tuo biglietto, [ROOT.Char.Custom2('RelationToMeAddress', target)], sempre che sia davvero tuo e non una beffa crudele ordita da qualche malintenzionato. Se invece è opera tua, esigo che tu ponga subito fine a questa folle impresa. Non provo alcun interesse romantico nei tuoi confronti, né mai ne proverò.\""
+ 
+ court_ongoing.1000.t:1 "$court_event_title$ La danza imbarazzante"
+ court_ongoing.1000.desc:0 "Mentre partecipo a un ricevimento a [location.GetNameNoTooltip] nel tentativo di avvicinarmi a [target.GetFirstNameNoTooltip], i musicisti intonano un’aria allegra e si aprono le danze. Il mio sguardo cerca l’oggetto delle mie attenzioni, ma è troppo tardi... sta già ballando con [social_bore.Custom('ITA_il_Char_Pi')][social_bore.GetTitledFirstNameNoTooltip]. Non per scelta, a quanto pare: non solo non prova grande simpatia per [social_bore.Custom('ITA_il_Char_Pi')][social_bore.GetTitledFirstNameNoTooltip], ma [social_bore.Custom('ITA_il_PoliteRef')][social_bore.Custom('polite_gender_ref')] danza in modo terribile e [target.GetFirstNameNoTooltip] è troppo cortese per sottrarsi, benché ne abbia chiaramente un bisogno disperato.\n\n[target.GetFirstNameNoTooltip|U] mi guarda dall’altro lato della sala da ballo, supplicandomi con gli occhi di correre in suo soccorso."
+ court_ongoing.1000.a:0 "Cerca di subentrare con garbo."
+ court_ongoing.1000.a.success:0 "Riesci a subentrare e a danzare con [target.GetFirstNameNoTooltip]"
+ court_ongoing.1000.a.failure:0 "[social_bore.Custom('ITA_il_Char_Pi')|U][social_bore.GetTitledFirstNameNoTooltip] rifiuta e rende la situazione ancor più imbarazzante"
+ court_ongoing.1000.b:0 "Temo che [target.GetFirstNameNoTooltip] dovrà cavarsela da sol[Select_CString(target.IsFemale, 'a', 'o')]."
+ 
+ court_ongoing.1120.desc:0 "Partecipo a un ricevimento a [target_location.GetNameNoTooltip] per trascorrere del tempo con [target.Custom('ITA_il_Char_Pi')][target.GetTitledFirstName]. Al solo pensiero di sfiorare le sue mani il cuore mi balza in petto! Al mio arrivo, però, [Select_CString(target.IsFemale, 'la', 'lo')] trovo intrappolat[Select_CString(target.IsFemale, 'a', 'o')] in una conversazione con [unpleasant_guest.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)].\n\n[Select_CString(unpleasant_guest.IsFemale, 'La ', 'L’')][unpleasant_guest.GetWomanMan] [unpleasant_guest.Custom('InsultAdjective')] continua a blaterare senza sosta, del tutto incurante del disagio di [target.GetFirstNameNoTooltip]."
+ court_ongoing.1121.start.desc:0 "Quando ho inviato gli inviti per un ricevimento, non vedevo l’ora di godermi una serata in buona compagnia tra svaghi leggeri. Invece, mi tocca subire una conversazione estenuante con [unpleasant_guest.Custom2('MyCharacterIntroductionNoComma', ROOT.Char)]...\n\n"
+ 
+ court_outcome.0003.a.tt:0 "Giacerò con [owner.Custom('ITA_te_ShortUIName')] e [owner.LocalPlayerString('potresti', 'potrebbe')] diventare la mia Anima Gemella"
+ court_outcome.1003.b:0 "Ci scambiamo un bacio, dolce come il miele."
+ 
+ court_outcome.1105.a:0 "Mi ha chiesto la mano e ho accettato!"
+ 
+ ChildhoodPersonalityTrait_charming:0 "[GetTrait('charming').GetNameNoTooltip( ROOT.Char )]"
+ ChildhoodPersonalityTrait_rowdy:0 "[GetTrait('rowdy').GetNameNoTooltip( ROOT.Char )]"
+ ChildhoodPersonalityTrait_bossy:0 "[GetTrait('bossy').GetNameNoTooltip( ROOT.Char )]"
+ ChildhoodPersonalityTrait_curious:0 "[GetTrait('curious').GetNameNoTooltip( ROOT.Char )]"
+ ChildhoodPersonalityTrait_pensive:0 "[GetTrait('pensive').GetNameNoTooltip( ROOT.Char )]"
+ 

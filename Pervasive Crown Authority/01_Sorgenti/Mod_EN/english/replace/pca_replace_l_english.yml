@@ -1,0 +1,10 @@
+﻿l_english:
+ WAR_LIEGE_HOOK: "Use a [hook|E] on [liege|E]"
+ I_CANNOT_DECLARE_WAR_WITHOUT_USING_HOOK_ON_LIEGE: "I cannot declare this war without using a [hook|E] on my [liege|E] due to [GetPlayer.GetLiege.GetHerHis] [crown_authority|E]"
+ DECLARE_WAR_ADDITIONAL_WARNING_STRONG_HOOK_LIEGE: "Will use the [hook|E] you have on your [liege|E]"
+ 
+ mandala_decree_prosperity_effects: "$EFFECT_LIST_BULLET$$mandala_decree_flag_more_prone_to_accept_exact_tribute$\n$EFFECT_LIST_BULLET$$mandala_decree_flag_gain_devotion_when_winning_defensive_wars$\n$EFFECT_LIST_BULLET$$mandala_decree_flag_lose_devotion_when_losing_wars$\n$EFFECT_LIST_BULLET$$mandala_decree_flag_can_use_piety_to_reassert_tributary$\n$EFFECT_LIST_BULLET$$mandala_decree_flag_tributaries_less_likely_to_break_free$\n$EFFECT_LIST_BULLET$$mandala_decree_flag_subjects_appear_more_economical$[SelectLocalization( IsInGame, 'pca_mandala_any_vassal_war_effect_check', 'pca_no_effect' )]\n\n$mandala_rule_effects$\n\n#WEAK A prosperous realm is a strong realm.#!"
+ mandala_decree_reverence_effects: "$EFFECT_LIST_BULLET$$mandala_decree_flag_cheaper_pilgrimages$\n$EFFECT_LIST_BULLET$$mandala_decree_flag_piety_from_converting_subjects$\n$EFFECT_LIST_BULLET$$mandala_decree_flag_vassals_more_inclined_to_convert$\n$EFFECT_LIST_BULLET$$mandala_decree_flag_easier_to_mandalize_vassals$\n$EFFECT_LIST_BULLET$$mandala_decree_flag_can_mandalize_tributaries$\n$EFFECT_LIST_BULLET$$mandala_decree_flag_tributaries_more_likely_to_contribute$[SelectLocalization( IsInGame, 'pca_mandala_interal_vassal_war_effect_check', 'pca_no_effect' )]\n\n$mandala_rule_effects$\n\n#WEAK Let us look to the heavens.#!"
+ 
+ tribal_authority_2_effects: "$EFFECT_LIST_BULLET$[titles|E] can be revoked\n$EFFECT_LIST_BULLET$[vassals|E] can be retracted[SelectLocalization( IsInGame, 'pca_tribal_interal_vassal_war_effect_check', 'pca_no_effect' )]"
+ tribal_authority_3_effects: "$EFFECT_LIST_BULLET$[independent|E] [tribal|E] rulers may settle, becoming [feudal|E] or [clan|E][SelectLocalization( IsInGame, 'pca_tribal_any_vassal_war_effect_check', 'pca_no_effect' )]"

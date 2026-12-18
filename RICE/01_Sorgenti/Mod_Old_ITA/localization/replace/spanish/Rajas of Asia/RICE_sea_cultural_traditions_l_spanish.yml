@@ -1,0 +1,13 @@
+﻿l_spanish:
+tradition_angkorian_architecture_name:0 "Architettura Angkoriana"
+tradition_angkorian_architecture_desc:1 "Questa cultura ritiene che la costruzione di templi sia la via più diretta verso il divino. Ci si aspetta che i governanti ferventi costruiscano molti e grandi templi."
+bokator:0 "Nayar"
+bokator_flavor:0 "#F I Nayar sono una casta di guerrieri addestrati non solo alle arti marziali, ma anche a ingannare e distrarre i nemici.#!"
+tradition_warrior_caste_name:1 "Casta dei guerrieri"
+tradition_warrior_caste_desc:1 "Il nostro popolo ha sviluppato uno stile di combattimento unico, ispirato alle divinità Induiste e alle bestie della natura. Il Labokatoa è estremamente versatile e le sue tecniche sono una risorsa gradita ai nostri soldati."
+culture_parameter_unlock_maa_khmer:0 "Puoi reclutare i [GetMaA('bokator').GetName] come [men_at_arms|E]"
+luojuzi:0 "Luojuzi"
+luojuzi_flavor:0 "#F I Luojuzi sono dotati di scudi e picche. I migliori tra i migliori, sono feroci e impavidi in battaglia e non osano mai ritirarsi.#!"
+tradition_tiger_sons_name:1 "Figli della tigre"
+tradition_tiger_sons_desc:1 "Coloro che sono disposti a prendere la spada e a combattere per la loro cultura, a prescindere dalle probabilità, sono degni di ammirazione."
+culture_parameter_unlock_maa_luojuzi:0 "Puoi reclutare i [GetMaA('luojuzi').GetName] come [men_at_arms|E]"

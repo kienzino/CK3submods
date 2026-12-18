@@ -1,0 +1,5 @@
+.pipeline_cache/
+*.pkl
+__pycache__/
+*.log
+*.bak

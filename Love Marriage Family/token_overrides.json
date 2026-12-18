@@ -1,0 +1,59 @@
+{
+  "title:ITA_Title_Articles": {
+    "base_custom": "TITLE_PREFIX",
+    "arg_count": 1,
+    "ops": {
+      "fb_il": "ITA_il_FortifiedBuilding",
+      "fb_del": "ITA_del_FortifiedBuilding",
+      "fb_al": "ITA_al_FortifiedBuilding",
+      "fb_dal": "ITA_dal_FortifiedBuilding",
+      "fb_nel": "ITA_nel_FortifiedBuilding",
+      "fb_sul": "ITA_sul_FortifiedBuilding",
+      "pr_il": "ITA_il_PoliteRef",
+      "pr_del": "ITA_del_PoliteRef",
+      "pr_al": "ITA_al_PoliteRef",
+      "pr_dal": "ITA_dal_PoliteRef"
+    }
+  },
+  "custom:GetYourConsortType": {
+    "base_custom": "GetYourConsortType",
+    "arg_count": 2,
+    "ops": {
+      "lover_MioMia": "ITA_LoverConsort_MioMia",
+      "lover_del_MioMia": "ITA_LoverConsort_del_MioMia",
+      "lover_ambizioso": "ITA_LoverConsort_ambizioso",
+      "lover_lontano": "ITA_LoverConsort_lontano",
+      "consort_MioMia": "ITA_Consort_MioMia",
+      "consort_del_TuoTua": "ITA_Consort_del_TuoTua"
+    }
+  },
+  "custom:LMF_RelationToMeShort": {
+    "base_custom": "LMF_RelationToMeShort",
+    "arg_count": 2,
+    "ops": {
+      "MioMia": "ITA_LMF_RelationToMeShort_MioMia",
+      "TuoTua": "ITA_LMF_RelationToMeShort_TuoTua",
+      "SuoSua": "ITA_LMF_RelationToMeShort_SuoSua",
+      "VostroVostra": "ITA_LMF_RelationToMeShort_VostroVostra",
+      "del_MioMia": "ITA_LMF_RelationToMeShort_del_MioMia",
+      "del_TuoTua": "ITA_LMF_RelationToMeShort_del_TuoTua",
+      "del_SuoSua": "ITA_LMF_RelationToMeShort_del_SuoSua",
+      "al_MioMia": "ITA_LMF_RelationToMeShort_al_MioMia",
+      "al_SuoSua": "ITA_LMF_RelationToMeShort_al_SuoSua",
+      "al_VostroVostra": "ITA_LMF_RelationToMeShort_al_VostroVostra",
+      "dal_MioMia": "ITA_LMF_RelationToMeShort_dal_MioMia",
+      "dal_SuoSua": "ITA_LMF_RelationToMeShort_dal_SuoSua",
+      "sul_MioMia": "ITA_LMF_RelationToMeShort_sul_MioMia",
+      "il": "ITA_LMF_RelationToMeShort_il"
+    }
+  },
+  "custom:LMF_RelationToMe": {
+    "base_custom": "LMF_RelationToMe",
+    "arg_count": 2,
+    "ops": {
+      "MioMia": "ITA_LMF_RelationToMe_MioMia",
+      "VostroVostra": "ITA_LMF_RelationToMe_VostroVostra",
+      "il": "ITA_LMF_RelationToMe_il"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "marc_hegion": {
+    "en": "Marc'hegion",
+    "it_corrupted": "Cavalieri Marc’hegion",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "B 2 su 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:33:02"
+  },
+  "khwarezm.0012.desc": {
+    "en": "We [ROOT.Char.GetCulture.GetCollectiveNoun] have traditionally built and maintained a distinct style of #italic kalas#! to protect ourselves, and facilitate growth and trade in our homelands. These sites are a hybrid of settlement, fortress, and agricultural farmland, and they are important in ensuring the continued prosperity of [ROOT.Char.GetPrimaryTitle.GetName].\\n\\nAnyways, I have given the order for various #italic kalas#! in my domains to be reinforced through various means. Some will receive repairs and other maintenance work. Others will be renovated or even expanded upon. Even less well-defended areas may see the construction of new #italica kala#! structures.",
+    "it_corrupted": "Noi [ROOT.Char.GetCulture.GetCollectiveNoun] abbiamo tradizionalmente costruito e mantenuto uno stile distinto di #italic kalas#! per proteggerci e facilitare la crescita e il commercio nelle nostre terre d’origine. Questi siti sono un ibrido di insediamento, fortezza e terreno agricolo e sono importanti per garantire la continua prosperità di [ROOT.Char.GetPrimaryTitle.GetName].\\n\\nIn ogni caso, ho dato l’ordine di rinforzare vari #italic kalas#! nei miei domini attraverso vari mezzi. Alcuni riceveranno riparazioni e altri lavori di manutenzione. Altri verranno rinnovati o addirittura ampliati. Anche le zone meno difese potranno vedere la costruzione di nuove strutture #italic kala#!.",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['italic', 'italic', 'italica'] IT=['italic', 'italic', 'italic']"
+    ],
+    "warnings": [
+      "Preposizione semplice 'di' davanti a funzione titolo articolata [ROOT.Char.GetPrimaryTitle.GetName] (genera costrutto sgrammaticato come 'di il Re')"
+    ],
+    "file": "B 2 su 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:33:02"
+  },
+  "hangzhou.0104.info": {
+    "en": "#emphasis Historical Context:#! Though [RICE_west_lake|E] in Hángzhōu has been a famous tourist site for centuries, it especially gained popularity during the Southern Sòng Dynasty, when Hángzhōu was the capital. As a symbol of the bustling city’s culture and leisurely activities, it invited criticism from some commentators like Lín Shēng, who famously wrote the following satirical poem about what he perceived was people’s indulgence in pleasures and a lack of desire to reconquer northern China and the old capital Biànzhōu (i.e. Kāifēng) from the Jurchen:\\n\\n#italicBeyond the hills, more hills rise, beyond the pavilions, more pavilions stand.\\nWhen will the songs and dances on West Lake finally end?\\nThe warm breeze intoxicates the travellers,\\nMaking them mistake Hangzhou for Bianzhou.#!\\n\\n",
+    "it_corrupted": "#emphasis Contesto storico:#! Sebbene il [RICE_west_lake|E] a Hángzhōu sia stato per secoli un celebre luogo di svago, guadagnò particolare popolarità durante la dinastia Sòng Meridionale, quando Hángzhōu divenne la capitale. Simbolo della cultura vivace e delle attività mondane della città, attirò le critiche di commentatori come Lín Shēng, che scrisse la famosa poesia satirica su quella che percepiva come l’indulgenza della popolazione nei piaceri e la mancanza di volontà di riconquistare dai Jurchen la Cina settentrionale e l’antica capitale Biànzhōu (ossia Kāifēng):\\n\\n#italic Oltre i colli sorgono altri colli, oltre i padiglioni si ergono altri padiglioni.\\nQuando mai avranno fine i canti e le danze sul Lago dell’Ovest?\\nLa brezza tiepida inebria i viandanti,\\nfacendo loro scambiare Hángzhōu per Biànzhōu.#!\\n\\n",
+    "errors": [
+      "Tag di stile diversi da EN: EN=['emphasis', 'italicBeyond'] IT=['emphasis', 'italic']"
+    ],
+    "warnings": [],
+    "file": "B 2 su 2.yml",
+    "attempts": 0,
+    "ts": "2026-11-15T20:33:02"
+  }
+}

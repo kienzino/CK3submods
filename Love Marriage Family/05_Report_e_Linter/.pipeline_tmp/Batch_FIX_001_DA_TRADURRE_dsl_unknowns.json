@@ -1,0 +1,16 @@
+{
+  "total_unique": 1,
+  "tokens": [
+    {
+      "token": "[CharDoDoes(CHARACTER)]",
+      "kind": "bracket",
+      "count": 1,
+      "reasons": {
+        "unresolved_bracket:CharDoDoes": 1
+      },
+      "examples": [
+        "NOT_NEED_ELOPEMENT_TO_MARRY"
+      ]
+    }
+  ]
+}

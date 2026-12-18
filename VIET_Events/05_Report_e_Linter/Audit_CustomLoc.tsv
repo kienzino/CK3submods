@@ -1,0 +1,201 @@
+code	severity	file	line	command	detail
+D04	BASSA	99_it_custom_RelationToMe.txt	13	ITA_RelationToMeShort_MioMia	184 chiavi mancanti (es. relation_you_ITA_MioMia, relation_motherwife_ITA_MioMia, relation_mother_concubine_ITA_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	13	ITA_RelationToMeShort_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	41	ITA_RelationToMeShort_SuoSua	184 chiavi mancanti (es. relation_you_ITA_SuoSua, relation_motherwife_ITA_SuoSua, relation_mother_concubine_ITA_SuoSua)
+D08	INFO	99_it_custom_RelationToMe.txt	41	ITA_RelationToMeShort_SuoSua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	27	ITA_RelationToMeShort_TuoTua	184 chiavi mancanti (es. relation_you_ITA_TuoTua, relation_motherwife_ITA_TuoTua, relation_mother_concubine_ITA_TuoTua)
+D08	INFO	99_it_custom_RelationToMe.txt	27	ITA_RelationToMeShort_TuoTua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	55	ITA_RelationToMeShort_VostroVostra	184 chiavi mancanti (es. relation_you_ITA_VostroVostra, relation_motherwife_ITA_VostroVostra, relation_mother_concubine_ITA_VostroVostra)
+D08	INFO	99_it_custom_RelationToMe.txt	55	ITA_RelationToMeShort_VostroVostra	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	202	ITA_RelationToMeShort_al	184 chiavi mancanti (es. relation_you_ITA_al, relation_motherwife_ITA_al, relation_mother_concubine_ITA_al)
+D08	INFO	99_it_custom_RelationToMe.txt	202	ITA_RelationToMeShort_al	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	153	ITA_RelationToMeShort_al_MioMia	184 chiavi mancanti (es. relation_you_ITA_al_MioMia, relation_motherwife_ITA_al_MioMia, relation_mother_concubine_ITA_al_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	153	ITA_RelationToMeShort_al_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	181	ITA_RelationToMeShort_al_SuoSua	184 chiavi mancanti (es. relation_you_ITA_al_SuoSua, relation_motherwife_ITA_al_SuoSua, relation_mother_concubine_ITA_al_SuoSua)
+D08	INFO	99_it_custom_RelationToMe.txt	181	ITA_RelationToMeShort_al_SuoSua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	167	ITA_RelationToMeShort_al_TuoTua	184 chiavi mancanti (es. relation_you_ITA_al_TuoTua, relation_motherwife_ITA_al_TuoTua, relation_mother_concubine_ITA_al_TuoTua)
+D08	INFO	99_it_custom_RelationToMe.txt	167	ITA_RelationToMeShort_al_TuoTua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	195	ITA_RelationToMeShort_al_VostroVostra	184 chiavi mancanti (es. relation_you_ITA_al_VostroVostra, relation_motherwife_ITA_al_VostroVostra, relation_mother_concubine_ITA_al_VostroVostra)
+D08	INFO	99_it_custom_RelationToMe.txt	195	ITA_RelationToMeShort_al_VostroVostra	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	251	ITA_RelationToMeShort_dal	184 chiavi mancanti (es. relation_you_ITA_dal, relation_motherwife_ITA_dal, relation_mother_concubine_ITA_dal)
+D08	INFO	99_it_custom_RelationToMe.txt	251	ITA_RelationToMeShort_dal	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	216	ITA_RelationToMeShort_dal_MioMia	184 chiavi mancanti (es. relation_you_ITA_dal_MioMia, relation_motherwife_ITA_dal_MioMia, relation_mother_concubine_ITA_dal_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	216	ITA_RelationToMeShort_dal_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	244	ITA_RelationToMeShort_dal_SuoSua	184 chiavi mancanti (es. relation_you_ITA_dal_SuoSua, relation_motherwife_ITA_dal_SuoSua, relation_mother_concubine_ITA_dal_SuoSua)
+D08	INFO	99_it_custom_RelationToMe.txt	244	ITA_RelationToMeShort_dal_SuoSua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	230	ITA_RelationToMeShort_dal_TuoTua	184 chiavi mancanti (es. relation_you_ITA_dal_TuoTua, relation_motherwife_ITA_dal_TuoTua, relation_mother_concubine_ITA_dal_TuoTua)
+D08	INFO	99_it_custom_RelationToMe.txt	230	ITA_RelationToMeShort_dal_TuoTua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	139	ITA_RelationToMeShort_del	184 chiavi mancanti (es. relation_you_ITA_del, relation_motherwife_ITA_del, relation_mother_concubine_ITA_del)
+D08	INFO	99_it_custom_RelationToMe.txt	139	ITA_RelationToMeShort_del	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	83	ITA_RelationToMeShort_del_MioMia	184 chiavi mancanti (es. relation_you_ITA_del_MioMia, relation_motherwife_ITA_del_MioMia, relation_mother_concubine_ITA_del_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	83	ITA_RelationToMeShort_del_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	111	ITA_RelationToMeShort_del_SuoSua	184 chiavi mancanti (es. relation_you_ITA_del_SuoSua, relation_motherwife_ITA_del_SuoSua, relation_mother_concubine_ITA_del_SuoSua)
+D08	INFO	99_it_custom_RelationToMe.txt	111	ITA_RelationToMeShort_del_SuoSua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	97	ITA_RelationToMeShort_del_TuoTua	184 chiavi mancanti (es. relation_you_ITA_del_TuoTua, relation_motherwife_ITA_del_TuoTua, relation_mother_concubine_ITA_del_TuoTua)
+D08	INFO	99_it_custom_RelationToMe.txt	97	ITA_RelationToMeShort_del_TuoTua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	125	ITA_RelationToMeShort_del_VostroVostra	184 chiavi mancanti (es. relation_you_ITA_del_VostroVostra, relation_motherwife_ITA_del_VostroVostra, relation_mother_concubine_ITA_del_VostroVostra)
+D08	INFO	99_it_custom_RelationToMe.txt	125	ITA_RelationToMeShort_del_VostroVostra	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	69	ITA_RelationToMeShort_il	184 chiavi mancanti (es. relation_you_ITA_il, relation_motherwife_ITA_il, relation_mother_concubine_ITA_il)
+D08	INFO	99_it_custom_RelationToMe.txt	69	ITA_RelationToMeShort_il	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	265	ITA_RelationToMeShort_nel_MioMia	184 chiavi mancanti (es. relation_you_ITA_nel_MioMia, relation_motherwife_ITA_nel_MioMia, relation_mother_concubine_ITA_nel_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	265	ITA_RelationToMeShort_nel_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	286	ITA_RelationToMeShort_sul_MioMia	184 chiavi mancanti (es. relation_you_ITA_sul_MioMia, relation_motherwife_ITA_sul_MioMia, relation_mother_concubine_ITA_sul_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	286	ITA_RelationToMeShort_sul_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	300	ITA_RelationToMeShort_sul_SuoSua	184 chiavi mancanti (es. relation_you_ITA_sul_SuoSua, relation_motherwife_ITA_sul_SuoSua, relation_mother_concubine_ITA_sul_SuoSua)
+D08	INFO	99_it_custom_RelationToMe.txt	300	ITA_RelationToMeShort_sul_SuoSua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	6	ITA_RelationToMe_MioMia	237 chiavi mancanti (es. relation_you_ITA_MioMia, relation_motherwife_ITA_MioMia, relation_mother_concubine_ITA_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	6	ITA_RelationToMe_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	34	ITA_RelationToMe_SuoSua	237 chiavi mancanti (es. relation_you_ITA_SuoSua, relation_motherwife_ITA_SuoSua, relation_mother_concubine_ITA_SuoSua)
+D08	INFO	99_it_custom_RelationToMe.txt	34	ITA_RelationToMe_SuoSua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	20	ITA_RelationToMe_TuoTua	237 chiavi mancanti (es. relation_you_ITA_TuoTua, relation_motherwife_ITA_TuoTua, relation_mother_concubine_ITA_TuoTua)
+D08	INFO	99_it_custom_RelationToMe.txt	20	ITA_RelationToMe_TuoTua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	48	ITA_RelationToMe_VostroVostra	237 chiavi mancanti (es. relation_you_ITA_VostroVostra, relation_motherwife_ITA_VostroVostra, relation_mother_concubine_ITA_VostroVostra)
+D08	INFO	99_it_custom_RelationToMe.txt	48	ITA_RelationToMe_VostroVostra	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	146	ITA_RelationToMe_al_MioMia	237 chiavi mancanti (es. relation_you_ITA_al_MioMia, relation_motherwife_ITA_al_MioMia, relation_mother_concubine_ITA_al_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	146	ITA_RelationToMe_al_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	174	ITA_RelationToMe_al_SuoSua	237 chiavi mancanti (es. relation_you_ITA_al_SuoSua, relation_motherwife_ITA_al_SuoSua, relation_mother_concubine_ITA_al_SuoSua)
+D08	INFO	99_it_custom_RelationToMe.txt	174	ITA_RelationToMe_al_SuoSua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	160	ITA_RelationToMe_al_TuoTua	237 chiavi mancanti (es. relation_you_ITA_al_TuoTua, relation_motherwife_ITA_al_TuoTua, relation_mother_concubine_ITA_al_TuoTua)
+D08	INFO	99_it_custom_RelationToMe.txt	160	ITA_RelationToMe_al_TuoTua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	188	ITA_RelationToMe_al_VostroVostra	237 chiavi mancanti (es. relation_you_ITA_al_VostroVostra, relation_motherwife_ITA_al_VostroVostra, relation_mother_concubine_ITA_al_VostroVostra)
+D08	INFO	99_it_custom_RelationToMe.txt	188	ITA_RelationToMe_al_VostroVostra	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	209	ITA_RelationToMe_dal_MioMia	237 chiavi mancanti (es. relation_you_ITA_dal_MioMia, relation_motherwife_ITA_dal_MioMia, relation_mother_concubine_ITA_dal_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	209	ITA_RelationToMe_dal_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	237	ITA_RelationToMe_dal_SuoSua	237 chiavi mancanti (es. relation_you_ITA_dal_SuoSua, relation_motherwife_ITA_dal_SuoSua, relation_mother_concubine_ITA_dal_SuoSua)
+D08	INFO	99_it_custom_RelationToMe.txt	237	ITA_RelationToMe_dal_SuoSua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	223	ITA_RelationToMe_dal_TuoTua	237 chiavi mancanti (es. relation_you_ITA_dal_TuoTua, relation_motherwife_ITA_dal_TuoTua, relation_mother_concubine_ITA_dal_TuoTua)
+D08	INFO	99_it_custom_RelationToMe.txt	223	ITA_RelationToMe_dal_TuoTua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	132	ITA_RelationToMe_del	237 chiavi mancanti (es. relation_you_ITA_del, relation_motherwife_ITA_del, relation_mother_concubine_ITA_del)
+D08	INFO	99_it_custom_RelationToMe.txt	132	ITA_RelationToMe_del	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	76	ITA_RelationToMe_del_MioMia	237 chiavi mancanti (es. relation_you_ITA_del_MioMia, relation_motherwife_ITA_del_MioMia, relation_mother_concubine_ITA_del_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	76	ITA_RelationToMe_del_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	104	ITA_RelationToMe_del_SuoSua	237 chiavi mancanti (es. relation_you_ITA_del_SuoSua, relation_motherwife_ITA_del_SuoSua, relation_mother_concubine_ITA_del_SuoSua)
+D08	INFO	99_it_custom_RelationToMe.txt	104	ITA_RelationToMe_del_SuoSua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	90	ITA_RelationToMe_del_TuoTua	237 chiavi mancanti (es. relation_you_ITA_del_TuoTua, relation_motherwife_ITA_del_TuoTua, relation_mother_concubine_ITA_del_TuoTua)
+D08	INFO	99_it_custom_RelationToMe.txt	90	ITA_RelationToMe_del_TuoTua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	118	ITA_RelationToMe_del_VostroVostra	237 chiavi mancanti (es. relation_you_ITA_del_VostroVostra, relation_motherwife_ITA_del_VostroVostra, relation_mother_concubine_ITA_del_VostroVostra)
+D08	INFO	99_it_custom_RelationToMe.txt	118	ITA_RelationToMe_del_VostroVostra	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	62	ITA_RelationToMe_il	237 chiavi mancanti (es. relation_you_ITA_il, relation_motherwife_ITA_il, relation_mother_concubine_ITA_il)
+D08	INFO	99_it_custom_RelationToMe.txt	62	ITA_RelationToMe_il	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	258	ITA_RelationToMe_nel_MioMia	237 chiavi mancanti (es. relation_you_ITA_nel_MioMia, relation_motherwife_ITA_nel_MioMia, relation_mother_concubine_ITA_nel_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	258	ITA_RelationToMe_nel_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	272	ITA_RelationToMe_nel_VostroVostra	237 chiavi mancanti (es. relation_you_ITA_nel_VostroVostra, relation_motherwife_ITA_nel_VostroVostra, relation_mother_concubine_ITA_nel_VostroVostra)
+D08	INFO	99_it_custom_RelationToMe.txt	272	ITA_RelationToMe_nel_VostroVostra	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	279	ITA_RelationToMe_sul_MioMia	237 chiavi mancanti (es. relation_you_ITA_sul_MioMia, relation_motherwife_ITA_sul_MioMia, relation_mother_concubine_ITA_sul_MioMia)
+D08	INFO	99_it_custom_RelationToMe.txt	279	ITA_RelationToMe_sul_MioMia	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_RelationToMe.txt	293	ITA_RelationToMe_sul_TuoTua	237 chiavi mancanti (es. relation_you_ITA_sul_TuoTua, relation_motherwife_ITA_sul_TuoTua, relation_mother_concubine_ITA_sul_TuoTua)
+D08	INFO	99_it_custom_RelationToMe.txt	293	ITA_RelationToMe_sul_TuoTua	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	158	ITA_a_te_ShortUIName	2 chiavi mancanti (es. ITA_pron_a_te, ITA_a_te_ShortUIName_altri)
+D08	INFO	99_it_custom_Te.txt	158	ITA_a_te_ShortUIName	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	172	ITA_a_te_ShortUINameNoTooltip	2 chiavi mancanti (es. ITA_pron_a_te, ITA_a_te_ShortUINameNoTooltip_altri)
+D08	INFO	99_it_custom_Te.txt	172	ITA_a_te_ShortUINameNoTooltip	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	186	ITA_a_te_UIName	2 chiavi mancanti (es. ITA_pron_a_te, ITA_a_te_UIName_altri)
+D08	INFO	99_it_custom_Te.txt	186	ITA_a_te_UIName	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	200	ITA_a_te_UINameNoTooltip	2 chiavi mancanti (es. ITA_pron_a_te, ITA_a_te_UINameNoTooltip_altri)
+D08	INFO	99_it_custom_Te.txt	200	ITA_a_te_UINameNoTooltip	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	761	ITA_al_Char	9 chiavi mancanti (es. ITA_all_apo, ITA_allo, ITA_al)
+D08	INFO	99_it_custom_SpecialCommand.txt	761	ITA_al_Char	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	626	ITA_al_Char_L	3 chiavi mancanti (es. ITA_al, ITA_alla, ITA_al_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	626	ITA_al_Char_L	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	733	ITA_al_Char_P	5 chiavi mancanti (es. ITA_all_apo, ITA_allo, ITA_al)
+D08	INFO	99_it_custom_SpecialCommand.txt	733	ITA_al_Char_P	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	702	ITA_al_Char_Pi	2 chiavi mancanti (es. ITA_al_Char_P, ITA_al_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	702	ITA_al_Char_Pi	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	686	ITA_al_Char_U_P	2 chiavi mancanti (es. ITA_al, ITA_al_Char_P)
+D08	INFO	99_it_custom_SpecialCommand.txt	686	ITA_al_Char_U_P	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	650	ITA_al_Char_U_Pi	3 chiavi mancanti (es. ITA_al, ITA_al_Char_P, ITA_al_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	650	ITA_al_Char_U_Pi	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	218	ITA_da_te_ShortUIName	2 chiavi mancanti (es. ITA_pron_da_te, ITA_da_te_ShortUIName_altri)
+D08	INFO	99_it_custom_Te.txt	218	ITA_da_te_ShortUIName	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	232	ITA_da_te_ShortUINameNoTooltip	2 chiavi mancanti (es. ITA_pron_da_te, ITA_da_te_ShortUINameNoTooltip_altri)
+D08	INFO	99_it_custom_Te.txt	232	ITA_da_te_ShortUINameNoTooltip	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	246	ITA_da_te_UIName	2 chiavi mancanti (es. ITA_pron_da_te, ITA_da_te_UIName_altri)
+D08	INFO	99_it_custom_Te.txt	246	ITA_da_te_UIName	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	260	ITA_da_te_UINameNoTooltip	2 chiavi mancanti (es. ITA_pron_da_te, ITA_da_te_UINameNoTooltip_altri)
+D08	INFO	99_it_custom_Te.txt	260	ITA_da_te_UINameNoTooltip	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	1180	ITA_dal_Char	9 chiavi mancanti (es. ITA_dall_apo, ITA_dallo, ITA_dal)
+D08	INFO	99_it_custom_SpecialCommand.txt	1180	ITA_dal_Char	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	1320	ITA_dal_Char_L	3 chiavi mancanti (es. ITA_dal, ITA_dalla, ITA_dal_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	1320	ITA_dal_Char_L	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	1427	ITA_dal_Char_P	5 chiavi mancanti (es. ITA_dall_apo, ITA_dallo, ITA_dal)
+D08	INFO	99_it_custom_SpecialCommand.txt	1427	ITA_dal_Char_P	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	1396	ITA_dal_Char_Pi	2 chiavi mancanti (es. ITA_dal_Char_P, ITA_dal_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	1396	ITA_dal_Char_Pi	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	1380	ITA_dal_Char_U_P	2 chiavi mancanti (es. ITA_dal, ITA_dal_Char_P)
+D08	INFO	99_it_custom_SpecialCommand.txt	1380	ITA_dal_Char_U_P	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	1344	ITA_dal_Char_U_Pi	3 chiavi mancanti (es. ITA_dal, ITA_dal_Char_P, ITA_dal_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	1344	ITA_dal_Char_U_Pi	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	486	ITA_del_Char	9 chiavi mancanti (es. ITA_dell_apo, ITA_dello, ITA_del)
+D08	INFO	99_it_custom_SpecialCommand.txt	486	ITA_del_Char	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	349	ITA_del_Char_L	3 chiavi mancanti (es. ITA_del, ITA_della, ITA_del_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	349	ITA_del_Char_L	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	456	ITA_del_Char_P	5 chiavi mancanti (es. ITA_dell_apo, ITA_dello, ITA_del)
+D08	INFO	99_it_custom_SpecialCommand.txt	456	ITA_del_Char_P	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	425	ITA_del_Char_Pi	2 chiavi mancanti (es. ITA_del_Char_P, ITA_del_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	425	ITA_del_Char_Pi	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	409	ITA_del_Char_U_P	2 chiavi mancanti (es. ITA_del, ITA_del_Char_P)
+D08	INFO	99_it_custom_SpecialCommand.txt	409	ITA_del_Char_U_P	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	373	ITA_del_Char_U_Pi	3 chiavi mancanti (es. ITA_del, ITA_del_Char_P, ITA_del_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	373	ITA_del_Char_U_Pi	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_CharacterIntroduction.txt	6	ITA_del_CharacterIntroductionSupportNoComma	10 chiavi mancanti (es. CharacterIntroductionSupportNoComma_titledfirstnameoftitle_ITA_del, CharacterIntroductionSupportNoComma_firstnamedynastyname_a_noblewoman_from_liege_title_ITA_del, CharacterIntroductionSupportNoComma_firstnamedynastyname_a_nobleman_from_liege_title_ITA_del)
+D08	INFO	99_it_custom_CharacterIntroduction.txt	6	ITA_del_CharacterIntroductionSupportNoComma	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_CharacterIntroduction.txt	48	ITA_del_HerHisCharacterIntroduction	2 chiavi mancanti (es. HerHisCharacterIntroductionNoComma_ITA_del, HerHisCharacterIntroductionNoCommaPlusComma_ITA_del)
+D08	INFO	99_it_custom_CharacterIntroduction.txt	48	ITA_del_HerHisCharacterIntroduction	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_CharacterIntroduction.txt	27	ITA_del_HerHisCharacterIntroductionNoComma	8 chiavi mancanti (es. HerHisCharacterIntroductionNoComma_herhis_counciltitle_firstname_ITA_del, HerHisCharacterIntroductionNoComma_herhis_relation_titledfirstname_ITA_del, HerHisCharacterIntroductionNoComma_the_relation_of_HerHisCharacterIntroductionNoComma_primaryspouse_ITA_del)
+D08	INFO	99_it_custom_CharacterIntroduction.txt	27	ITA_del_HerHisCharacterIntroductionNoComma	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_CharacterIntroduction.txt	34	ITA_del_MyCharacterIntroduction	2 chiavi mancanti (es. MyCharacterIntroductionNoComma_ITA_del, MyCharacterIntroductionNoCommaPlusComma_ITA_del)
+D08	INFO	99_it_custom_CharacterIntroduction.txt	34	ITA_del_MyCharacterIntroduction	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_CharacterIntroduction.txt	13	ITA_del_MyCharacterIntroductionNoComma	8 chiavi mancanti (es. MyCharacterIntroductionNoComma_my_counciltitle_firstname_ITA_del, MyCharacterIntroductionNoComma_my_relation_titledfirstname_ITA_del, MyCharacterIntroductionNoComma_the_relation_of_MyCharacterIntroductionNoComma_primaryspouse_ITA_del)
+D08	INFO	99_it_custom_CharacterIntroduction.txt	13	ITA_del_MyCharacterIntroductionNoComma	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_CharacterIntroduction.txt	41	ITA_del_YourCharacterIntroduction	2 chiavi mancanti (es. YourCharacterIntroductionNoComma_ITA_del, YourCharacterIntroductionNoCommaPlusComma_ITA_del)
+D08	INFO	99_it_custom_CharacterIntroduction.txt	41	ITA_del_YourCharacterIntroduction	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_CharacterIntroduction.txt	20	ITA_del_YourCharacterIntroductionNoComma	8 chiavi mancanti (es. YourCharacterIntroductionNoComma_your_counciltitle_firstname_ITA_del, YourCharacterIntroductionNoComma_your_relation_titledfirstname_ITA_del, YourCharacterIntroductionNoComma_the_relation_of_YourCharacterIntroductionNoComma_primaryspouse_ITA_del)
+D08	INFO	99_it_custom_CharacterIntroduction.txt	20	ITA_del_YourCharacterIntroductionNoComma	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	98	ITA_di_te_ShortUIName	2 chiavi mancanti (es. ITA_pron_di_te, ITA_di_te_ShortUIName_altri)
+D08	INFO	99_it_custom_Te.txt	98	ITA_di_te_ShortUIName	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	112	ITA_di_te_ShortUINameNoTooltip	2 chiavi mancanti (es. ITA_pron_di_te, ITA_di_te_ShortUINameNoTooltip_altri)
+D08	INFO	99_it_custom_Te.txt	112	ITA_di_te_ShortUINameNoTooltip	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	126	ITA_di_te_UIName	2 chiavi mancanti (es. ITA_pron_di_te, ITA_di_te_UIName_altri)
+D08	INFO	99_it_custom_Te.txt	126	ITA_di_te_UIName	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	140	ITA_di_te_UINameNoTooltip	2 chiavi mancanti (es. ITA_pron_di_te, ITA_di_te_UINameNoTooltip_altri)
+D08	INFO	99_it_custom_Te.txt	140	ITA_di_te_UINameNoTooltip	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	184	ITA_il_Char	9 chiavi mancanti (es. ITA_l_apo, ITA_lo, ITA_il)
+D08	INFO	99_it_custom_SpecialCommand.txt	184	ITA_il_Char	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	323	ITA_il_Char_L	3 chiavi mancanti (es. ITA_il, ITA_la, ITA_il_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	323	ITA_il_Char_L	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	156	ITA_il_Char_P	5 chiavi mancanti (es. ITA_l_apo, ITA_lo, ITA_il)
+D08	INFO	99_it_custom_SpecialCommand.txt	156	ITA_il_Char_P	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	125	ITA_il_Char_Pi	2 chiavi mancanti (es. ITA_il_Char_P, ITA_il_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	125	ITA_il_Char_Pi	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	109	ITA_il_Char_U_P	2 chiavi mancanti (es. ITA_empty, ITA_il_Char_P)
+D08	INFO	99_it_custom_SpecialCommand.txt	109	ITA_il_Char_U_P	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	73	ITA_il_Char_U_Pi	3 chiavi mancanti (es. ITA_empty, ITA_il_Char_P, ITA_il_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	73	ITA_il_Char_U_Pi	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	278	ITA_su_te_ShortUIName	2 chiavi mancanti (es. ITA_pron_su_te, ITA_su_te_ShortUIName_altri)
+D08	INFO	99_it_custom_Te.txt	278	ITA_su_te_ShortUIName	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	292	ITA_su_te_ShortUINameNoTooltip	2 chiavi mancanti (es. ITA_pron_su_te, ITA_su_te_ShortUINameNoTooltip_altri)
+D08	INFO	99_it_custom_Te.txt	292	ITA_su_te_ShortUINameNoTooltip	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	306	ITA_su_te_UIName	2 chiavi mancanti (es. ITA_pron_su_te, ITA_su_te_UIName_altri)
+D08	INFO	99_it_custom_Te.txt	306	ITA_su_te_UIName	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	320	ITA_su_te_UINameNoTooltip	2 chiavi mancanti (es. ITA_pron_su_te, ITA_su_te_UINameNoTooltip_altri)
+D08	INFO	99_it_custom_Te.txt	320	ITA_su_te_UINameNoTooltip	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	1037	ITA_sul_Char	9 chiavi mancanti (es. ITA_sull_apo, ITA_sullo, ITA_sul)
+D08	INFO	99_it_custom_SpecialCommand.txt	1037	ITA_sul_Char	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	902	ITA_sul_Char_L	3 chiavi mancanti (es. ITA_sul, ITA_sulla, ITA_sul_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	902	ITA_sul_Char_L	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	1009	ITA_sul_Char_P	5 chiavi mancanti (es. ITA_sull_apo, ITA_sullo, ITA_sul)
+D08	INFO	99_it_custom_SpecialCommand.txt	1009	ITA_sul_Char_P	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	978	ITA_sul_Char_Pi	2 chiavi mancanti (es. ITA_sul_Char_P, ITA_sul_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	978	ITA_sul_Char_Pi	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	962	ITA_sul_Char_U_P	2 chiavi mancanti (es. ITA_sul, ITA_sul_Char_P)
+D08	INFO	99_it_custom_SpecialCommand.txt	962	ITA_sul_Char_U_P	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_SpecialCommand.txt	926	ITA_sul_Char_U_Pi	3 chiavi mancanti (es. ITA_sul, ITA_sul_Char_P, ITA_sul_Char)
+D08	INFO	99_it_custom_SpecialCommand.txt	926	ITA_sul_Char_U_Pi	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	38	ITA_te_ShortUIName	2 chiavi mancanti (es. ITA_pron_te, ITA_te_ShortUIName_altri)
+D08	INFO	99_it_custom_Te.txt	38	ITA_te_ShortUIName	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	52	ITA_te_ShortUINameNoTooltip	2 chiavi mancanti (es. ITA_pron_te, ITA_te_ShortUINameNoTooltip_altri)
+D08	INFO	99_it_custom_Te.txt	52	ITA_te_ShortUINameNoTooltip	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	66	ITA_te_UIName	2 chiavi mancanti (es. ITA_pron_te, ITA_te_UIName_altri)
+D08	INFO	99_it_custom_Te.txt	66	ITA_te_UIName	Comando ITA mai richiamato nei testi compilati
+D04	BASSA	99_it_custom_Te.txt	80	ITA_te_UINameNoTooltip	2 chiavi mancanti (es. ITA_pron_te, ITA_te_UINameNoTooltip_altri)
+D08	INFO	99_it_custom_Te.txt	80	ITA_te_UINameNoTooltip	Comando ITA mai richiamato nei testi compilati

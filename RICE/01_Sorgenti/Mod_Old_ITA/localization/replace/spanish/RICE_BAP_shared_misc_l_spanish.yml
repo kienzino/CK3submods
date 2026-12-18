@@ -1,0 +1,5 @@
+﻿l_spanish:
+RICEmisc.0010.t:0 "Conversione"
+RICEmisc.0010.desc.host:0 "Perché mi sono convertito(a) alla fede [host.GetFaith.GetName], il(la) [activity_type.GetNameNoTooltip()] che avevo originariamente programmato non mi serve più a molto, perché l’evento stesso oppure il modo in cui sarebbe stato realizzato non aderisce ai nuovi insegnamenti che seguo. Ho quindi annullato questo evento."
+RICEmisc.0010.desc.not_host:0 "Perché [host.GetTitledFirstName] si è convertito(a) alla fede [host.GetFaith.GetName], il(la) [activity_type.GetNameNoTooltip()] che avevo originariamente programmato è stato cancellato, perché l’evento stesso oppure il modo in cui sarebbe stato realizzato non aderisce ai nuovi insegnamenti che segue.\n\nQuesto è a dir poco imbarazzante."
+RICEmisc.0010.a:0 "E così sia."

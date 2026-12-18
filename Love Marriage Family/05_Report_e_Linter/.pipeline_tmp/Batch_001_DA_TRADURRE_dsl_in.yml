@@ -1,0 +1,671 @@
+﻿l_spanish:
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# BATCH 001 - Progetto: Love Marriage Family - Categoria: DA_TRADURRE (98 stringhe)
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 20 car.; max consigliato: ~30 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: marriage = Matrimonio
+# [TIER]: T1
+ game_rule_category_lmf:0 "{X1} Love Marriage Family"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 16 car.; max consigliato: ~26 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: company = Compagnia
+# [TIER]: T0
+ lmf_heir.1661.t:0 "In Close Company"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: company = Compagnia
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(heir_liege.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(heir_liege.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1661.desc.start:0 "I've spent the last couple of weeks in the company of {C1}'s {N1:LMF_RelationToMeShort}, training {Q1:her/him} to be a proper ruler as {Q1:her/his} {N2:LMF_RelationToMeShort} requested, and lately I've noticed the {F1:lass/lad} behavior has been... different.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: interest = Interesse
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | RELAZIONE MOD POSSESSIVA [LMF_RelationToMePossessive]: restituisce già 'del/della ...'; NON mettere 'di' né 'mio/mia/suo/sua' davanti (usa es. 'il permesso [LMF_RelationToMePossessive]')
+# [TIER]: T2
+ lmf_heir.1661.desc.adult:0 "{C1} smiles often, taking any excuse at all to touch my hand or my shoulder, and when our eyes meet there is a lingering sense of keen interest. Letting this go any further would undoubtedly violate {C1:her/his} {W1:LMF_RelationToMePossessive} trust, but it's also very clear that the {F1:lass/lad} is in favor of doing just that.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1661.desc.child:0 "{C1} dotes on me, smiling and laughing at almost anything I say, and whenever we meet I notice {C1:her/his} cheeks are flushed. Naturally, the {F1:lass/lad} is still just a child, but anyone with a pair of eyes would notice that {C1:she/he} developed a crush.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: FINALE: mantieni '?'
+# [TIER]: T0
+ lmf_heir.1661.desc.end:0 "The choice is on me, then: do I end this here and now, before it goes too far?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 38 car.; max consigliato: ~48 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: FINALE: mantieni '?'
+# [TIER]: T2
+ lmf_heir.1661.a:0 "Why end it, if this is what the {F1:lass/lad} wants?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 57 car.; max consigliato: ~68 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_heir.1661.b:0 "A fun diversion, but the moment {Q1:her/his} visit is over we're done."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 38 car.; max consigliato: ~48 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | FINALE: mantieni '?'
+# [TIER]: T2
+ lmf_heir.1661.c:0 "I'm flattered. Maybe once {Q1:she/he} older...?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 49 car.; max consigliato: ~59 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1661.d:0 "Yes, let's shut this down before it goes further."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 2 chiavi identiche propagate all'ingestione (lmf_heir.1663.t, lmf_heir.1664.t)
+# [VINCOLO UI]: UI_BREVE (visibili: 18 car.; max consigliato: ~28 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1662.t:0 "An Heir's Training"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 52 car.; max consigliato: ~62 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: company = Compagnia
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1662.desc.start:0 "{C1}'s {N1:LMF_RelationToMeShort} spent the last several weeks in the company of {U1:CharMixed:direct_address_by_familiarity}, who "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 2 chiavi identiche propagate all'ingestione (lmf_heir.1663.desc.away, lmf_heir.1664.desc.away)
+# [VINCOLO UI]: UI_BREVE (visibili: 17 car.; max consigliato: ~27 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1662.desc.away:0 "Since I was away, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 2 chiavi identiche propagate all'ingestione (lmf_heir.1663.desc.busy, lmf_heir.1664.desc.busy)
+# [VINCOLO UI]: UI_BREVE (visibili: 17 car.; max consigliato: ~27 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1662.desc.busy:0 "Since I was busy, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: POSSESSIVO [your_councillor.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_heir.1662.desc.chancellor:0 "showed the {N1:polite_gender_ref} around the {N2:FortifiedBuilding} and explained the nuances involved in {Q1:her/his} position as my {N3:OfficeTitle}.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: barracks = Caserme
+# [ATTENZIONE]: PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | POSSESSIVO [your_councillor.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_heir.1662.desc.marshal:0 "brought the {N1:polite_gender_ref} down to the barracks and showed {Q1:her/him} how a {N2:OfficeTitle} managed {Q2:her/his} {F1:lady/lord} armies.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 2 chiavi identiche propagate all'ingestione (lmf_heir.1663.desc.notrain, lmf_heir.1664.desc.notrain)
+# [VINCOLO UI]: UI_BREVE (visibili: 13 car.; max consigliato: ~23 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1662.desc.notrain:0 "I'm told that "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_heir.1662.desc.poorly:0 "I'm told things didn't go well. {U1:CharMixed:direct_address_by_familiarity} and {C1} didn't particularly get along, and the {F1:lass/lad} was mostly bored. I'll have to remember to thank {U1:CharMixed:direct_address_by_familiarity} for making the effort, anyhow."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_heir.1662.desc.spymaster:0 "showed the {N1:polite_gender_ref} around the less-used portions of the {N2:FortifiedBuilding}, explaining the importance of a {N3:OfficeTitle} work.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_heir.1662.desc.steward:0 "showed the {N1:polite_gender_ref} what it took for a {N2:OfficeTitle} to run a {N3:FortifiedBuilding} and manage the lands around it.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: POSSESSIVO [heir_liege.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | RELAZIONE MOD POSSESSIVA [LMF_RelationToMePossessive]: restituisce già 'del/della ...'; NON mettere 'di' né 'mio/mia/suo/sua' davanti (usa es. 'il permesso [LMF_RelationToMePossessive]')
+# [TIER]: T2
+ lmf_heir.1662.desc.well:0 "It seems the training went well, and both {U1:CharMixed:direct_address_by_familiarity} and {C1} got along splendidly. {C2} should have no complaints about {C2:her/his} {W1:LMF_RelationToMePossessive} progress."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 1 chiavi identiche propagate all'ingestione (lmf_heir.1663.b)
+# [VINCOLO UI]: UI_BREVE (visibili: 24 car.; max consigliato: ~34 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1662.b:0 "Well that's unfortunate."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 52 car.; max consigliato: ~62 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: company = Compagnia
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1663.desc.start:0 "{C1}'s {N1:LMF_RelationToMeShort} spent the last several weeks in the company of {U1:CharMixed:direct_address_by_familiarity}, who "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: GetCourtPositionType('chronicler_court_position') = "Cronista di Corte" | interactions = Interazioni
+# [ATTENZIONE]: PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | FALSO AMICO 'library' = biblioteca (MAI "libreria")
+# [TIER]: T2
+ lmf_heir.1663.desc.chronicler:0 "showed {Q1:her/him} the bountiful historical records available in our library, and how those records are used by a {X1} to weave tales that affect diplomatic interactions today.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: GetCourtPositionType('master_of_horse_court_position') = "Maestro di Stalla" | supplies = Rifornimenti | stables = Scuderie
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_heir.1663.desc.horse:0 "showed {Q1:her/him} the {N1:FortifiedBuilding} stables, explaining the function of a {X1} in not only keeping the horses ready for battle but for their use in transporting necessary supplies.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: GetCourtPositionType('court_physician_court_position') = "Medico Personale" | education = Educazione
+# [ATTENZIONE]: PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_heir.1663.desc.physician:0 "familiarized {Q1:her/him} with the practices of a {X1}, along with an education in the use of herbs and the methods of modern disease prevention.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_heir.1663.desc.poorly:0 "Sadly, things didn't go particularly well. {C1} and {U1:CharMixed:direct_address_by_familiarity} didn't get along, and the {F1:lass/lad} more or less ignored much of what {U1:CharMixed:direct_address_by_familiarity} had to say as irrelevant, coming from one who was \"only\" a member of my court.\n\nGalling, if true."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: GetCourtPositionType('seneschal_court_position') = "Siniscalco" | domain = Dominio
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_heir.1663.desc.seneschal:0 "showed the {N1:polite_gender_ref} what it took for a {X1} to run a {N2:FortifiedBuilding} and manage not only the lands around it but the {F1:lady/lord} domain as well.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: GetCourtPositionType('food_taster_court_position') = "Assaggiatore" | intrigue = Intrigo | court = corte
+# [ATTENZIONE]: PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1663.desc.taster:0 "explained to {Q1:her/him} the function of a {X1} at a feast, as well as the various types of court intrigue which could threaten a young ruler's life if {Q1:she/he} not careful.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: purpose = Scopo
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: POSSESSIVO [heir_liege.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | RELAZIONE MOD POSSESSIVA [LMF_RelationToMePossessive]: restituisce già 'del/della ...'; NON mettere 'di' né 'mio/mia/suo/sua' davanti (usa es. 'il permesso [LMF_RelationToMePossessive]')
+# [TIER]: T2
+ lmf_heir.1663.desc.well:0 "It seems the time was well spent. {C1} and {U1:CharMixed:direct_address_by_familiarity} got along famously, and the {F1:lass/lad} appeared to absorb the information with a sense of respect and purpose. {C2} should have no complaints about {C2:her/his} {W1:LMF_RelationToMePossessive} progress."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: garrison = Guarnigione | company = Compagnia
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra] | FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PRONOME OGGETTO [your_courtier.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_courtier.IsFemale, 'la', 'lo')); usa [your_courtier.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | POSSESSIVO [heir_liege.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | RELAZIONE MOD POSSESSIVA [LMF_RelationToMePossessive]: restituisce già 'del/della ...'; NON mettere 'di' né 'mio/mia/suo/sua' davanti (usa es. 'il permesso [LMF_RelationToMePossessive]') | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1664.desc:0 "{C1}'s {N1:LMF_RelationToMeShort} spent the last several weeks in the company of {U1:CharMixed:direct_address_by_familiarity}, who brought the {F1:lass/lad} to the {N2:FortifiedBuilding} garrison and showed {C2:her/him} what my {N3:KnightCulturePluralNoTooltipLowercase} were capable of.\n\n{C2} was drilled mercilessly... but, by all accounts, did rather well. {U1:CharMixed:direct_address_by_familiarity} tells me {C2:she/he} complained little and got along not only with {Q1:her/him} but indeed with the other {N3:KnightCulturePluralNoTooltipLowercase} as well.\n\n{C1} should have no complaints about {C1:her/his} {W1:LMF_RelationToMePossessive} progress, it seems."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 17 car.; max consigliato: ~27 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ lmf_heir.1664.a:0 "Excellent work, {U1:CharMixed:direct_address_by_familiarity}!"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 19 car.; max consigliato: ~29 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1665.t:0 "An Unfortunate Duel"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: learning = Erudizione | garrison = Guarnigione | company = Compagnia
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra] | FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME OGGETTO [your_courtier.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_courtier.IsFemale, 'la', 'lo')); usa [your_courtier.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | FALSO AMICO 'actually' = in realtà (MAI "attualmente") | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1665.desc:0 "{C1}'s {N1:LMF_RelationToMeShort} spent the last several weeks in the company of {U1:CharMixed:direct_address_by_familiarity}, who brought the {F1:lass/lad} to the {N2:FortifiedBuilding} garrison and showed {C2:her/him} what my {N3:KnightCulturePluralNoTooltipLowercase} were capable of.\n\nSadly, it did not go well. Not only was the {F1:lass/lad} more concerned about proving {C2:herself/himself} than actually learning anything, the two of them did not get along. {U1:CharMixed:direct_address_by_familiarity} found {C2:her/his} manner insulting, and their arguments culiminated with {C2} challenging {Q1:her/him} to a duel.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_heir.1665.desc.adult:0 "Apparently, {U1:CharMixed:direct_address_by_familiarity} initially refused, as {C1} was my guest, but the {F1:lass/lad} forced the issue by drawing {C1:her/his} blade and attacking, at which point a duel was inevitable. "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_heir.1665.desc.child:0 "Apparently, {U1:CharMixed:direct_address_by_familiarity} initially refused to duel a child... but that insulted {C1} to the point where the {F1:lass/lad} drew {C1:her/his} blade and attacked, at which point a duel was inevitable. "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 59 car.; max consigliato: ~71 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVE: inverti con 'di ...' rimuovendo Possessive | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ lmf_heir.1665.heir.duel.desc:0 "{P1} was injured after challenging and losing a duel against {P2}'s {N1:KnightCultureNoTooltipLowercase}, {P3}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 15 car.; max consigliato: ~25 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ lmf_heir.1665.heir.duel.title:0 "{C1} Injured in Duel"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: severely injured = Gravemente Ferito
+# [ATTENZIONE]: POSSESSIVE: inverti con 'di ...' rimuovendo Possessive | GIOCATORE: se soggetto usa LocalPlayerString('2ª sg','3ª sg')
+# [TIER]: T3
+ lmf_heir.1665.heir.severe.duel.desc:0 "{P1} was severely injured after challenging and losing a duel against {P2}'s {N1:KnightCultureNoTooltipLowercase}, {P3}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 55 car.; max consigliato: ~66 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1665.desc.end:0 "No matter how it ended, the entire matter is a debacle."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 33 car.; max consigliato: ~43 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1665.a:0 "Let's hope that's the last of it."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 34 car.; max consigliato: ~44 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ lmf_heir.1665.a.courtier.severe.tt:0 "{C1} wins the duel and severely injures {C2}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 21 car.; max consigliato: ~31 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ lmf_heir.1665.a.courtier.win.tt:0 "{C1} wins the duel against {C2}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 34 car.; max consigliato: ~44 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ lmf_heir.1665.a.heir.severe.tt:0 "{C1} wins the duel and severely injures {C2}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 21 car.; max consigliato: ~31 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ lmf_heir.1665.a.heir.win.tt:0 "{C1} wins the duel against {C2}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 10 car.; max consigliato: ~20 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1666.t:0 "A Sly Heir"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte | secrets = Segreti
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(heir_liege.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(heir_liege.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1666.desc:0 "{C1}'s {N1:LMF_RelationToMeShort} spent the last several weeks being scarce. Not absent from the {N2:FortifiedBuilding}, but more... lurking.\n\nApparently, {C2} has approached some of the servants and had conversations which could best be characterized as 'probing'. {C2:she/he} also been poking around the {N2:FortifiedBuilding}, occasionally spotted in unexpected places but never in a way that could be deemed suspicious. If I didn't know better, I'd say the {N3:polite_gender_ref} was trying to dig up secrets on either myself or my court.\n\nDid {C2:she/he} find any? I've no idea, nor do I know whether {C2:she/he} intends to reveal anything {C2:she/he} found to {C2:her/his} {N4:LMF_RelationToMeShort}.\n\n{C2:she/he} quite clever... and more discreet than I imagined."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 23 car.; max consigliato: ~33 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T2
+ lmf_heir.1666.desc.away:0 "Since I was away from {N1:Toponym}, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 42 car.; max consigliato: ~52 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1666.desc.busy:0 "Since I was preoccupied with other things, "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 23 car.; max consigliato: ~33 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1666.desc.notrain:0 "I've been informed that "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 64 car.; max consigliato: ~77 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1666.desc.train:0 "I'd expected that {Q1:she/he} might have spent the time with me, but instead "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 20 car.; max consigliato: ~30 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: FINALE: mantieni '?'
+# [TIER]: T0
+ lmf_heir.1666.a:0 "Should I be worried?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 18 car.; max consigliato: ~28 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1667.t:0 "An Indiscreet Heir"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: forbidden = Proibito | secrets = Segreti
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1667.desc:0 "{C1}'s {N1:LMF_RelationToMeShort} spent the last several weeks being scarce. Not absent from the {N2:FortifiedBuilding}, but more... lurking.\n\nApparently, {C2} has approached some of the servants and had conversations which could best be characterized as 'probing', and {C2:she/he} also been poking around the {N2:FortifiedBuilding}. I know this because the {N3:polite_gender_ref} has been caught. Several times. It reached the point where {C2:she/he} had to be asked to keep out of certain parts of the {N2:FortifiedBuilding} and the servants forbidden from speaking to {C2:her/him}.\n\nIf {C2:she/he} was trying to dig up secrets, {C2:she/he} went about it far more clumsily than I would have expected from {C2:her/him}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 38 car.; max consigliato: ~48 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | FINALE: mantieni '?'
+# [TIER]: T2
+ lmf_heir.1667.a:0 "This is the thanks I get for hosting {Q1:her/him}?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | FALSO AMICO 'library' = biblioteca (MAI "libreria") | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1668.desc.start:0 "{C1}'s {N1:LMF_RelationToMeShort} spent most of the last few weeks hiding in the {N2:FortifiedBuilding} library.\n\nWell, perhaps 'hiding' is not the right word. The {N3:polite_gender_ref} hasn't interacted with anyone much, and anytime a servant went to check on {C2:her/him}, {C2}'s nose was almost always deep in some dusty tome.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | FALSO AMICO 'eventually' = infine / alla fine / col tempo (MAI "eventualmente") | FALSO AMICO 'library' = biblioteca (MAI "libreria") | FINALE: mantieni '?'
+# [TIER]: T2
+ lmf_heir.1668.desc.poorly:0 "I don't know why {Q1:she/he} didn't wait until {Q1:she/he} returned to {N1:Toponym}, if all {Q1:she/he} wished to do was read. {Q1:she/he} evidently didn't find much worth reading here, anyhow, and I understand that {Q1:she/he} eventually gave up and quit the library in frustration. Perhaps that's for the best, as there's a great deal else for {Q1:her/him} to do, yes?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: superior = Superiore
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | FINALE: mantieni '?'
+# [TIER]: T2
+ lmf_heir.1668.desc.well:0 "I can only assume that the books available here in {N1:Toponym} are far superior to the ones in {N2:Toponym}, as I hear {C1} was quite pleased by everything {C1:she/he} found. Apparently, {C1:she/he} learned a great deal... and that's all anyone can ask for, yes?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 40 car.; max consigliato: ~50 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_heir.1668.a:0 "I'm glad our texts were up to {Q1:her/his} standards."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 57 car.; max consigliato: ~68 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: learning = Erudizione
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | FALSO AMICO 'actually' = in realtà (MAI "attualmente") | FINALE: mantieni '?'
+# [TIER]: T2
+ lmf_heir.1668.b:0 "Perhaps {Q1:she/he}'ll focus on learning by actually doing, instead?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 16 car.; max consigliato: ~26 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1669.t:0 "The Popular Heir"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte | stewards = Amministratori
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti) | PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1669.desc:0 "I'm told {C1}'s {N1:LMF_RelationToMeShort} has become something of a popular figure around the {N2:FortifiedBuilding}.\n\nEach day, {C2} cheerfully greets the servants and then does {C2:her/his} best to get involved in the goings-on at court and even things I wouldn't normally expect one of noble blood to do. Work in the kitchens? Chat with the guardsmen? Run errands for my stewards? {C2:she/he} does it cheerfully while keeping {C2:herself/himself} from getting in the way.\n\nRather marvelous, really."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 59 car.; max consigliato: ~71 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1669.desc.avoid:0 "It appears that {Q1:she/he} finally warmed up to the people here, as "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1669.desc.dutiful:0 "It's a bit of a surprise, given how {Q1:she/he} seemed far more the quiet and reserved type, but "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 55 car.; max consigliato: ~66 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_heir.1669.desc.homesick:0 "It appears that {Q1:she/he} finally gotten over {Q1:her/his} homesickness, as "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1669.desc.impressive:0 "I suppose I shouldn't be surprised, given how impressive {Q1:she/he} was initially, but "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1669.desc.trouble:0 "It's a bit of a surprise, given how I assumed {Q1:she/he}'d be more trouble than anything else, but "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1669.desc.unpleasant:0 "It's a bit of a surprise, given how unpleasant {Q1:she/he} seemed at the outset, but "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 28 car.; max consigliato: ~38 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1669.a:0 "What a pleasant development."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 17 car.; max consigliato: ~27 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1670.t:0 "The Nuisance Heir"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte | members = Membri
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1670.desc:0 "I'm told {C1}'s {N1:LMF_RelationToMeShort} has become something of a nuisance around the {N2:FortifiedBuilding}.\n\nEvidently, {C2} tried to ingratiate {C2:herself/himself} with members of my court, but when that didn't pan out {C2:she/he} became sullen and prone to wandering. Some of the servants tried to put {C2:her/him} to work, but nothing was 'worthy' enough, and I've heard many complaints about how {C2:she/he} gets involved in things {C2:she/he} knows little about and is thus always in the way.\n\nMost of the servants have begun to avoid {C2:her/him} entirely. How tiresome."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1670.desc.avoid:0 "I suppose I shouldn't be surprised, given how antisocial {Q1:she/he} was initially, but "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 65 car.; max consigliato: ~78 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1670.desc.dutiful:0 "It's a bit of a surprise, given how dutiful {Q1:she/he} seemed initially, but "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 51 car.; max consigliato: ~61 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_heir.1670.desc.homesick:0 "It appears that {Q1:she/he} hasn't gotten over {Q1:her/his} homesickness, as "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 65 car.; max consigliato: ~78 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1670.desc.impressive:0 "It's a bit of a surprise, given how impressive {Q1:she/he} was initially, but "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1670.desc.trouble:0 "My initial expectation that {Q1:she/he}'d be little more than trouble has so far bourne out, as "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1670.desc.unpleasant:0 "I suppose I shouldn't be surprised, given how unpleasant {Q1:she/he} seemed at the outset, but "
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 16 car.; max consigliato: ~26 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1670.a:0 "Not a good sign."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 20 car.; max consigliato: ~30 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [GLOSSARIO]: industrious = Comunità Industriose
+# [TIER]: T0
+ lmf_heir.1671.t:0 "The Industrious Heir"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: realm = Reame | experience = Esperienza | projects = Progetti | project = Progetto
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1671.desc.start:0 "{C1}'s {N1:LMF_RelationToMeShort} volunteered a few weeks ago to help with a construction project just outside the {N2:FortifiedBuilding} grounds. To get experience, I suppose, on how such projects are run and the benefit they represent to the realm.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: overseer = Supervisore | project = Progetto
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | FALSO AMICO 'actually' = in realtà (MAI "attualmente")
+# [TIER]: T2
+ lmf_heir.1671.desc.poorly:0 "There was some question as to just how much help {C1} could actually be... and, as it turns out, these concerns were well-founded. The overseer confided to me afterwards that the {N1:polite_gender_ref} was, at best, an annoyance and often an outright hindrance. {C1:she/he} complained constantly about the labour, clearly considered {C1:herself/himself} above the crew of peasant workers, and tried numerous times to take over the project while clearly knowing nothing about it.\n\nNot an unexpected result, to be honest, but still disappointing."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: interest = Interesse | overseer = Supervisore | project = Progetto
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | FALSO AMICO 'actually' = in realtà (MAI "attualmente")
+# [TIER]: T2
+ lmf_heir.1671.desc.well:0 "As it turns out, things went better than anyone could have expected. {C1} didn't make any attempt to take over the project. Instead, {C1:she/he} learned from the overseer what {C1:she/he} could and actually pitched in with the workers. Everyone who came back to the {N1:FortifiedBuilding} afterwards remarked on how helpful the {N2:polite_gender_ref} was and how {C1:she/he} seemed truly interested in understanding what they were doing.\n\nA surprise result, honestly, but a pleasant one."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 20 car.; max consigliato: ~30 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | FINALE: mantieni '?'
+# [TIER]: T2
+ lmf_heir.1671.a:0 "Who knew {Q1:she/he} had it in {Q1:her/him}?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 35 car.; max consigliato: ~45 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui')
+# [TIER]: T2
+ lmf_heir.1671.b:0 "Perhaps {Q1:she/he} should have stayed in the {N1:FortifiedBuilding}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte | education = Educazione | company = Compagnia
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_courtier.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_courtier.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME SOGGETTO [your_heir.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1672.desc:0 "{C1}'s {N1:LMF_RelationToMeShort} spent much of the last few weeks in the company of my {N2:LMF_RelationToMeShort}. An effort that {U1:CharMixed:direct_address_by_familiarity} was making, I think, to help with {C2}'s training.\n\nAs it turns out, things could not have gone worse. While the pair got along initially, apparently they got into an argument... and this led to simmering resentment until, finally, {C2} blew up at {U1:CharMixed:direct_address_by_familiarity} in the middle of court. Things were said, {U1:CharMixed:direct_address_by_familiarity} was incredibly embarrassed, and neither is about to forgive the other.\n\nSo not only has the {N3:polite_gender_ref} hardly advanced the education {C2:she/he} came here for, {C2:she/he} earned {C2:herself/himself} a new enemy in a member of my court."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GEMELLE]: 1 chiavi identiche propagate all'ingestione (lmf_heir.1677.b)
+# [VINCOLO UI]: UI_BREVE (visibili: 12 car.; max consigliato: ~22 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [CONTESTO CUSTOM]: GetLassLad -> es. "ragazza" / "ragazzo" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_heir.1672.a:0 "Well done, {F1:lass/lad}."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 12 car.; max consigliato: ~22 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1673.t:0 "A New Friend"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte | friendship = Amicizia | education = Educazione | company = Compagnia
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_courtier.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_courtier.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1673.desc:0 "{C1}'s {N1:LMF_RelationToMeShort} spent much of the last few weeks in the company of my {N2:LMF_RelationToMeShort}. An effort that {U1:CharMixed:direct_address_by_familiarity} was making, I think, to help with {C2}'s training.\n\nWell, the two of them couldn't have gotten along better. Before long, {C2} and {U1:CharMixed:direct_address_by_familiarity} were basically inseparable. They went everywhere in the {N3:FortifiedBuilding} together, laughing and carrying on while my {N2:LMF_RelationToMeShort} showed {C2:her/him} the inner workings of {N4:Toponym} and probably gave {C2:her/him} a better education than I could have.\n\nThe two were still thick as thieves at court, which makes me think their friendship is not a short-lived one."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 13 car.; max consigliato: ~23 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: FINALE: mantieni '?'
+# [TIER]: T0
+ lmf_heir.1674.t:0 "A New Friend?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: company = Compagnia
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_heir.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_heir.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_courtier.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_courtier.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | POSSESSIVE: inverti con 'di ...' rimuovendo Possessive
+# [TIER]: T2
+ lmf_heir.1674.desc.start:0 "{C1}'s {N1:LMF_RelationToMeShort} spent much of the last few weeks in the company of my {N2:LMF_RelationToMeShort}. An effort that {U1:CharMixed:direct_address_by_familiarity} was making, I think, to help with {C2}'s training.\n\n"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_courtier.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_courtier.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_heir.1674.desc.adult:0 "Well, the two of them couldn't have gotten along better. Before long, {C1} and {U1:CharMixed:direct_address_by_familiarity} were basically inseparable. They went everywhere in the {N1:FortifiedBuilding} together, laughing and carrying on while my {N2:LMF_RelationToMeShort} showed {C1:her/him} the inner workings of {N3:Toponym}.\n\nThere were whispers at court that perhaps the two had become more than just friends? But surely that was simply gossip."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [GLOSSARIO]: court = corte
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [ATTENZIONE]: RELAZIONE MOD [LMF_RelationToMeShort]: non usare 'mio/il' fisso davanti, accorda al possessivo EN con Select_CString(your_courtier.IsFemale, 'mia/sua/tua', 'mio/suo/tuo'); dopo preposizione (da/a/con/di) se può uscire un ruolo non familiare ('signore/vassallo'), riformula es. 'da chi è Select_CString(your_courtier.IsFemale, 'sua', 'suo') [LMF_RelationToMeShort]' | PRONOME OGGETTO [your_heir.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_heir.IsFemale, 'la', 'lo')); usa [your_heir.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione
+# [TIER]: T2
+ lmf_heir.1674.desc.bothchild:0 "Well, the two of them couldn't have gotten along better. Before long, {C1} and {U1:CharMixed:direct_address_by_familiarity} were basically inseparable. They went everywhere in the {N1:FortifiedBuilding} together, laughing and carrying on while my {N2:LMF_RelationToMeShort} showed {C1:her/him} the inner workings of {N3:Toponym}.\n\nThere were whispers at court that perhaps the two had become more than just friends, but the two of them are just children. At best, it's a crush, and anything more is just idle gossip."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [ATTENZIONE]: PRONOME SOGGETTO [your_courtier.GetSheHe]: ometti se sottinteso; dopo preposizione usa Select_CString(scope.IsFemale, 'lei', 'lui') | PRONOME OGGETTO [your_courtier.GetHerHim]: come oggetto diretto preferisci clitico lo/la (Select_CString(your_courtier.IsFemale, 'la', 'lo')); usa [your_courtier.GetHerHim] o Select_CString('lei','lui') solo dopo preposizione | POSSESSIVO [your_heir.GetHerHis]: non usare GetHerHis come possessivo italiano (usa suo/sua/proprio o ometti)
+# [TIER]: T2
+ lmf_heir.1674.desc.child:0 "{U1:CharMixed:direct_address_by_familiarity} relayed to me afterwards that, while the training went well and {Q1:she/he} endeavoured to show {C1} the inner workings of {N1:Toponym}, {Q1:she/he} couldn't help but get the feeling that the {N2:polite_gender_ref} had developed something of a crush on {Q1:her/him}. {Q1:she/he} likes {C1} well enough and is flattered by {C1:her/his} attentions, but naturally {C1:she/he} is still just a child.\n\nIt's a natural enough thing, and I'm sure the {N2:polite_gender_ref} will get over it."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 34 car.; max consigliato: ~44 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [ATTENZIONE]: FINALE: mantieni '?'
+# [TIER]: T0
+ lmf_heir.1674.a:0 "I've nothing to worry about, do I?"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 15 car.; max consigliato: ~25 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_heir.1674.b:0 "Ah, young love."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 8 car.; max consigliato: ~18 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_spouse.1320.t:0 "An Empty {N1:FortifiedBuilding}"
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [CONTESTO CUSTOM]: FortifiedBuilding -> es. "accampamento" / "kasbah" / "durga" [⚠️ GENERE/INIZIALE VARIABILE: evita articolo/prep. articolata fissa, usa apposizione neutra]
+# [TIER]: T2
+ lmf_spouse.1320.desc:0 "I came upon my wife in the {N1:FortifiedBuilding} study this evening, and noticed that she was sorting through various letters. This isn't at all unusual, except that I also noticed that her eyes were wet and bleary, as if she'd been weeping.\n\n\"What's wrong, my love?\" I asked, suddenly concerned.\n\n\"It's nothing,\" she said. When she noticed my concern hadn't lessened, she sighed and showed me the letters. \"These are letters. From our children. I don't normally get them all at once, but they all arrived within the last few days.\"\n\n\"And that's... a bad thing?\"\n\nShe chuckled. \"It just reminded me that they're all grown up and gone. The {N1:FortifiedBuilding} was once so full, it seems like it was yesterday, but it's quieter now.\" Her eyes filled with tears once again. \"And there won't be any more children, not from me.\"\n\nShe wasn't truly unhappy, I knew that, but I hugged her anyhow and reminded her that we still had each other."
+
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [FILE]: 00_lmfmod_l_english.yml   [CAT]: DA_TRADURRE
+# [VINCOLO UI]: UI_BREVE (visibili: 25 car.; max consigliato: ~35 car.) — resta compatto per evitare troncamenti nei riquadri UI
+# [TIER]: T0
+ lmf_spouse.1320.a:0 "This is simply how it is."

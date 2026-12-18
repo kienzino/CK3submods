@@ -1,0 +1,32 @@
+﻿l_spanish:
+# ==============================================================================
+# BATCH MIV BANNERMEN RESIDUI 004 (7 chiavi)
+# ==============================================================================
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share nothing of $MIV_P_YOUR$ [culture|E] (#E $tradition_xenophilic_name$#!)"
+ interactive_bannermen_desc_combined_culture_heritage_culture_alien_xenophilic_other_culture:0 "Non condivide nulla della [culture|E] ($MIV_P_YOUR$) (#E $tradition_xenophilic_name$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share only $MIV_P_YOUR$ [heritage|E] (#E $tradition_cultural_primacy_name$#!)"
+ interactive_bannermen_desc_combined_culture_heritage_culture_heritage_cultural_primacy_other_culture:0 "Condivide soltanto il [Concept('heritage', 'patrimonio culturale')|E] ($MIV_P_YOUR$) (#E $tradition_cultural_primacy_name$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share only $MIV_P_YOUR$ [heritage|E] (#E $tradition_ep3_indomitable_azatani_name$#!)"
+ interactive_bannermen_desc_combined_culture_heritage_culture_heritage_ep3_indomitable_azatani_other_culture:0 "Condivide soltanto il [Concept('heritage', 'patrimonio culturale')|E] ($MIV_P_YOUR$) (#E $tradition_ep3_indomitable_azatani_name$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share only $MIV_P_YOUR$ [heritage|E] (#E $tradition_fp2_malleable_subjects_name$#!)"
+ interactive_bannermen_desc_combined_culture_heritage_culture_heritage_fp2_malleable_subjects_other_culture:0 "Condivide soltanto il [Concept('heritage', 'patrimonio culturale')|E] ($MIV_P_YOUR$) (#E $tradition_fp2_malleable_subjects_name$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share only $MIV_P_YOUR$ [heritage|E] (#E $tradition_fp3_fierce_independence_name$#!)"
+ interactive_bannermen_desc_combined_culture_heritage_culture_heritage_fp3_fierce_independence_other_culture:0 "Condivide soltanto il [Concept('heritage', 'patrimonio culturale')|E] ($MIV_P_YOUR$) (#E $tradition_fp3_fierce_independence_name$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share only $MIV_P_YOUR$ [heritage|E] (#E $tradition_isolationist_name$#!)"
+ interactive_bannermen_desc_combined_culture_heritage_culture_heritage_isolationist_other_culture:0 "Condivide soltanto il [Concept('heritage', 'patrimonio culturale')|E] ($MIV_P_YOUR$) (#E $tradition_isolationist_name$#!)"
+
+# [FILE]: localization/spanish/interactive_l_spanish.yml   [MOTIVO]: pattern $MIV_P_YOUR*$ residuo
+# [EN]: "They share only $MIV_P_YOUR$ [heritage|E] (#E $tradition_tgp_inward_perfection_name$#!)"
+ interactive_bannermen_desc_combined_culture_heritage_culture_heritage_tgp_inward_perfection_other_culture:0 "Condivide soltanto il [Concept('heritage', 'patrimonio culturale')|E] ($MIV_P_YOUR$) (#E $tradition_tgp_inward_perfection_name$#!)"
+

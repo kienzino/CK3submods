@@ -1,0 +1,149 @@
+{
+  "VIETmisc.0426.desc": {
+    "en": "My physician [physician.GetTitledFirstName] has become something of an enthusiast for goat milk, extolling its medical benefits over other forms of milk. [physician.GetSheHe|U] insists, “Drink it regularly and you’ll see immediate improvements to your constitution!”\\n\\n“But is it proper for some [ROOT.Char.GetTitleAsName] like myself?” I question. “Even the poor only drink goat’s milk when they have no other recourse.”\\n\\n“Health comes first, my [ROOT.Char.GetLadyLord],” [physician.GetFirstNameNoTooltip] explains, “and others’ petty opinions are a small price to pay for better health.”",
+    "it_corrupted": "[physician.Custom('ITA_il_Char_U_Pi')][physician.GetTitledFirstName], il mio medico, è divenut[Select_CString(physician.IsFemale, 'a una fervida sostenitrice', 'o un fervido sostenitore')] del latte di capra, decantandone i benefici curativi rispetto a ogni altro tipo di latte. Insiste: \\\"Bevetelo regolarmente e noterete subito un miglioramento nella vostra costituzione!\\\"\\n\\n\\\"Ma è davvero decoroso per un[Select_CString(ROOT.Char.IsFemale, 'a', '')] [ROOT.Char.GetTitleAsName] pari mio?\\\" domando. \\\"Persino i poveri bevono latte di capra soltanto quando non hanno altra scelta.\\\"\\n\\n\\\"La salute viene prima di tutto, mi[Select_CString(ROOT.Char.IsFemale, 'a', 'o')] [ROOT.Char.GetLadyLord],\\\" spiega [physician.GetFirstNameNoTooltip], \\\"e i meschini giudizi altrui sono un piccolo prezzo da pagare per godere di miglior salute.\\\"",
+    "errors": [
+      "Suffisso 'ITA_il_Char_U_Pi' incompatibile con [physician.GetTitledFirstName]: usa 'ITA_il_Char_Pi'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(physician.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795630105371.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T19:24:46"
+  },
+  "VIETold.0019.info": {
+    "en": "#emphasis Historical Context:#! In the old days, there was a common scam where a conman would put a cat in a bag and pretend it was a piglet; they would then trick their victim into buying it without checking what it really was. It is also the origin of the idiom 'to let the cat out of the bag,' as the buyer would discover the deception after opening the bag.",
+    "it_corrupted": "#emphasis Contesto storico:#! Nei mercati medievali e della prima età moderna, una truffa classica consisteva nel chiudere un gatto randagio dentro un sacco di tela spacciandolo per un maialino da latte, e venderlo poi agli acquirenti più sprovveduti che non controllavano la merce prima di pagare. Da questo raggiro derivano modi di dire diffusi in molte lingue europee, come l'inglese \\\"comprar gatto nel sacco\\\" (buy a pig in a poke) o \\\"far uscire il gatto dal sacco\\\" (let the cat out of the bag, ossia svelare l'inganno).",
+    "errors": [
+      "Traduzione ibrida con residui inglesi non tradotti"
+    ],
+    "warnings": [],
+    "file": "gemini-code-1795630105371.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T19:24:46"
+  },
+  "VIETmisc.6007.desc": {
+    "en": "I have a servant named [servant.GetFirstName] who sometimes has to perform various duties in my court room to assist in its daily business. The thing is, [servant.GetSheHe] is exceedingly attractive. How is it that a commoner can look this attractive, even without proper cosmetics and good clothes?\\n\\nActually, if I want to be more correct, I wouldn’t say [servant.GetSheHe] is just exceedingly attractive, [servant.GetSheHe] is also #italic distractingly#! attractive. [courtier.GetTitledFirstName] has told me recently [courtier.GetSheHe] believes [servant.GetFirstNamePossessive] good looks interfere with my courtiers and servants’ ability to perform their duties.\\n\\n“How can anyone do anything when that… that lowly [servant.GetFirstNameNoTooltip] is over there,” [courtier.GetSheHe] told me, “agitating and tempting us with [servant.GetHerHis] stunningly agreeable appearance?”",
+    "it_corrupted": "Ho un[Select_CString(servant.IsFemale, 'a serva', ' servo')] di nome [servant.GetFirstName] che talvolta deve svolgere varie mansioni nella sala del trono per assistere nelle faccende quotidiane. Il punto è che è straordinariamente attraente. Com'è possibile che un[Select_CString(servant.IsFemale, 'a plebea', ' plebeo')] abbia un aspetto tanto incantevole, persino senza cosmetici adeguati e abiti di pregio?\\n\\nInvero, a voler essere più precisi, non direi solo che è straordinariamente attraente, ma che la sua bellezza è una vera e propria #italic distrazione#!. [courtier.Custom('ITA_il_Char_U_Pi')][courtier.GetTitledFirstName] mi ha riferito di recente di ritenere che l'avvenenza di [servant.GetFirstName] interferisca con la capacità dei miei cortigiani e servitori di svolgere i propri doveri.\\n\\n\\\"Come può chiunque combinare qualcosa quando quell'umile [servant.GetFirstNameNoTooltip] si trova lì,\\\" mi ha detto, \\\"a turbarci e tentarci con il suo aspetto incredibilmente gradevole?\\\"",
+    "errors": [
+      "Suffisso 'ITA_il_Char_U_Pi' incompatibile con [courtier.GetTitledFirstName]: usa 'ITA_il_Char_Pi'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(servant.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(servant.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795630105371.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T19:24:46"
+  },
+  "VIETmisc.1054.desc": {
+    "en": "I jolt awake. I must have fallen asleep on my throne.\\n\\n“How did [child.GetSheHe] get in here?” I say, my hands shaking as I nervously turn to [courtier.GetTitledFirstName], who is nearby. \\\"Did you see that child?\\\"\\n\\n\\\"A child?” [courtier.GetSheHe] asks me. “No. Not at all. Who are you talking about?”\\n\\nI ask everyone else in my court. No one knows what I’m talking about.",
+    "it_corrupted": "Mi desto di soprassalto. Devo essermi addormentat[Select_CString(ROOT.Char.IsFemale, 'a', 'o')] sul trono.\\n\\n\\\"Come ha fatto a entrare qui dentro?\\\" chiedo con le mani tremanti, voltandomi nervosamente verso [courtier.Custom('ITA_il_Char_Pi')][courtier.GetTitledFirstName], che si trova lì accanto. \\\"Avete visto quel[Select_CString(child.IsFemale, 'la bambina', ' bambino')]?\\\"\\n\\n\\\"Un[Select_CString(child.IsFemale, 'a bambina', ' bambino')]?\\\" mi domanda. \\\"No, affatto. Di chi state parlando?\\\"\\n\\nChiedo a tutti gli altri presenti a corte. Nessuno ha la minima idea di cosa io stia dicendo.",
+    "errors": [
+      "Virgolette '\\\"' spaiate: parità diversa rispetto a EN (EN=3, IT=8)"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(child.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(child.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795630105371.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T19:24:46"
+  },
+  "VIETmisc.1059.desc": {
+    "en": "One day, [courtier.GetTitledFirstName] pulls me aside and says, “It's time we talk, my [ROOT.Char.GetLadyLord]. We don't know who this child is who you keep talking about. We don't see [child.GetHerHim]. There are… people who say you're going insane or seeing ghosts. I didn't want to believe them at first, but I decided to be the one to tell you now: we’ve been asking [ROOT.Char.Custom('DefaultPriestTitlePlural')] to pray for you, with the hopes that this will cast away whatever dark spell [ROOT.Char.GetFaith.DevilName] has cursed you with.\\\"\\n\\nI shake my head. “No, no, that won’t do anything. No. No. I hear [child.GetHerHis] song every day. It’s here. I hear [child.GetHerHim]!”",
+    "it_corrupted": "Un giorno, [courtier.Custom('ITA_il_Char_Pi')][courtier.GetTitledFirstName] mi prende da parte e mi dice: \\\"È tempo che parliamo, mi[Select_CString(ROOT.Char.IsFemale, 'a', 'o')] [ROOT.Char.GetLadyLord]. Noi non sappiamo chi sia questa creatura di cui continuate a parlare. Non vediamo [child.GetHerHim]. Vi sono... persone che sostengono che stiate perdendo il senno o che vediate gli spettri. Sulle prime non volevo credere alle loro parole, ma ho deciso di essere io a dirvelo quest'oggi: abbiamo chiesto ai [ROOT.Char.Custom('DefaultPriestTitlePlural')] di pregare per voi, nella speranza di spezzare qualunque oscuro maleficio con cui [ROOT.Char.GetFaith.DevilName] vi abbia maledett[Select_CString(ROOT.Char.IsFemale, 'a', 'o')].\\\"\\n\\nScuoto la testa. \\\"No, no, non servirà a nulla. No. No. Sento la sua canzone ogni giorno. È qui. Io sento [child.GetHerHim]!\\\"",
+    "errors": [
+      "Virgolette '\\\"' spaiate: parità diversa rispetto a EN (EN=1, IT=4)"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795630105371.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T19:24:46"
+  },
+  "VIETmisc.0097.desc": {
+    "en": "“It’s a ghost!” [scope_VIET_ghost_prankster.GetTitledFirstName] shouts, pointing behind us.\\n\\n“AAAHHHH!” [scope_VIET_ghost_prank_victim.GetTitledFirstName] screams.\\n\\n[scope_VIET_ghost_prankster.GetTitledFirstName] bursts out laughing. “You should've seen your face! How craven!\\\"\\n\\n“That wasn’t funny at all!”",
+    "it_corrupted": "\\\"Un fantasma!\\\" grida [scope_VIET_ghost_prankster.Custom('ITA_il_Char_Pi')][scope_VIET_ghost_prankster.GetTitledFirstName], indicando alle nostre spalle.\\n\\n\\\"AAAHHHH!\\\" urla [scope_VIET_ghost_prank_victim.Custom('ITA_il_Char_Pi')][scope_VIET_ghost_prank_victim.GetTitledFirstName].\\n\\n[scope_VIET_ghost_prankster.Custom('ITA_il_Char_U_Pi')][scope_VIET_ghost_prankster.GetTitledFirstName] scoppia a ridere a crepapelle. \\\"Avreste dovuto vedere la vostra faccia! Che vigliaccheria!\\\"\\n\\n\\\"Non è stato affatto divertente!\\\"",
+    "errors": [
+      "Suffisso 'ITA_il_Char_U_Pi' incompatibile con [scope_VIET_ghost_prankster.GetTitledFirstName]: usa 'ITA_il_Char_Pi'",
+      "Virgolette '\\\"' spaiate: parità diversa rispetto a EN (EN=1, IT=8)"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795630105371.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T19:24:46"
+  },
+  "VIETmisc.0130.desc": {
+    "en": "I am sitting at the local tavern, enjoying a good drink, when a woman comes up to me. It seems she does not recognize me, but given I find her oddly enthusiastic demeanor amusing, I don’t reveal myself for now.\\n\\n“Can I help you with something?” I ask her.\\n\\n“Yes! I'd like to talk about [ROOT.Char.GetFaith.HighGodName]!\\\" she says. When I gesture for her to continue, she says, \\\"[ROOT.Char.GetFaith.HighGodName] speaks to us all, but we never listen. Go to the local [ROOT.Char.GetFaith.HouseOfWorship]. Read the [ROOT.Char.GetFaith.ReligiousText]. Praise [ROOT.Char.GetFaith.HighGodName]!\\\"",
+    "it_corrupted": "Siedo nella taverna locale gustando una buona bevanda, quando una donna mi si avvicina. A quanto pare non mi riconosce ma, trovando divertente il suo fare stranamente entusiasta, decido per il momento di non rivelare la mia identità.\\n\\n\\\"Posso aiutarvi in qualche modo?\\\" le chiedo.\\n\\n\\\"Sì! Vorrei parlarvi [ROOT.Char.GetFaith.HighGodNamePossessive]!\\\" esclama. Quando le faccio cenno di proseguire, aggiunge: \\\"[ROOT.Char.GetFaith.HighGodName] parla a tutti noi, ma noi non ascoltiamo mai. Recatevi nel luogo di culto ([ROOT.Char.GetFaith.HouseOfWorship]) locale. Leggete il testo sacro ([ROOT.Char.GetFaith.ReligiousText]). Lodate [ROOT.Char.GetFaith.HighGodName]!\\\"",
+    "errors": [
+      "Virgolette '\\\"' spaiate: parità diversa rispetto a EN (EN=3, IT=6)"
+    ],
+    "warnings": [],
+    "file": "gemini-code-1795630105371.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T19:24:46"
+  },
+  "VIETmisc.0166.desc": {
+    "en": "Everyone’s noticed how [world_ender.GetTitledFirstName] has been in a rather cheerful mood all day, yet no one seems to know why. Curious, I privately ask [world_ender.GetHerHim] what is going on.\\n\\nWith a shrug and a smile, [world_ender.GetSheHe] tells me about a dream [world_ender.GetSheHe] had last night: “I had a vision tonight that the world was ending and the sky was falling and time was bending - I watched the heavens collide right before my eyes. What if the world dies with the sunrise?”\\n\\n“And yet you are so cheerful?” I say, confused.\\n\\n“It was a fun dream,\\\" [world_ender.GetSheHe] admits, \\\"as I decided to go with it and enjoyed many pleasures before the end happened!\\\"",
+    "it_corrupted": "Tutti hanno notato come [world_ender.Custom('ITA_il_Char_Pi')][world_ender.GetTitledFirstName] sia stat[Select_CString(world_ender.IsFemale, 'a', 'o')] di umore insolitamente allegro per tutta la giornata, senza che nessuno ne comprendesse il motivo. Incuriosit[Select_CString(ROOT.Char.IsFemale, 'a', 'o')], l[Select_CString(world_ender.IsFemale, 'a', 'o')] prendo da parte per chiedergli cosa stia succedendo.\\n\\nStringendo le spalle con un sorriso, mi racconta di un sogno fatto la scorsa notte: \\\"Stanotte ho avuto una visione in cui il mondo finiva, il cielo crollava e il tempo stesso si piegava: ho visto i cieli scontrarsi proprio davanti ai miei occhi. E se il mondo morisse al sorgere del sole?\\\"\\n\\n\\\"Eppure siete così di buon umore?\\\" chiedo, perpless[Select_CString(ROOT.Char.IsFemale, 'a', 'o')].\\n\\n\\\"È stato un sogno divertente,\\\" ammette, \\\"poiché ho deciso di assecondarlo godendomi mille piaceri prima che giungesse la fine!\\\"",
+    "errors": [
+      "Virgolette '\\\"' spaiate: parità diversa rispetto a EN (EN=3, IT=8)"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(world_ender.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(world_ender.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ROOT.Char.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795630105371.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T19:24:46"
+  },
+  "VIETold.2220.desc": {
+    "en": "A renowned scholar named [ontus_vanin.GetFullName], who lives nearby, is visiting me today. After chatting with [ontus_vanin.GetHerHim] for a while, it's clear that [ontus_vanin.GetSheHe] is quite a character!\\n\\nWhen I ask to talk about [ontus_vanin.GetHerselfHimself], [ontus_vanin.GetSheHe] tells me: \\\"I'm a retired scholar. Sleep late, read trashy books. I don't keep up with other scholars' affairs anymore. I spent 40 years studying many different topics and teaching at some schools. Good years, but I don't miss it. Now, I'm completely useless, and proud of it.\\\"",
+    "it_corrupted": "[ontus_vanin.Custom('ITA_il_Char_U_P')][ontus_vanin.GetFullName], celebre erudit[Select_CString(ontus_vanin.IsFemale, 'a', 'o')] che vive qui vicino, è venut[Select_CString(ontus_vanin.IsFemale, 'a', 'o')] a farmi visita quest'oggi. Dopo aver conversato con [Select_CString(ontus_vanin.IsFemale, 'lei', 'lui')] per un po', appare evidente che si tratta di un tipo davvero singolare!\\n\\nQuando chiedo a [Select_CString(ontus_vanin.IsFemale, 'lei', 'lui')] di parlarmi di sé, mi risponde: \\\"Sono un[Select_CString(ontus_vanin.IsFemale, '’erudita', ' erudito')] in pensione. Mi alzo tardi e leggo libri da quattro soldi. Non mi interesso più alle faccende degli altri studiosi. Ho trascorso 40 anni a studiare innumerevoli discipline e a insegnare in varie scuole. Bei tempi, ma non mi mancano affatto. Ora sono completamente inutile, e ne vado fier[Select_CString(ontus_vanin.IsFemale, 'a', 'o')].\\\"",
+    "errors": [
+      "Suffisso 'ITA_il_Char_U_P' incompatibile con [ontus_vanin.GetFullName]: usa 'ITA_il_Char_P'"
+    ],
+    "warnings": [
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ontus_vanin.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ontus_vanin.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ontus_vanin.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ontus_vanin.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ontus_vanin.IsFemale,'*','*')]",
+      "Funzione aggiuntiva (accordo genere/numero) in IT: [Select_CString(ontus_vanin.IsFemale,'*','*')]",
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795630105371.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T19:24:46"
+  },
+  "VIETmisc.7031.desc": {
+    "en": "The customs of the [ROOT.Char.GetCurrentLocation.GetCulture.GetCollectiveNoun] of [ROOT.Char.GetCurrentLocation.GetName] are quite something. Passing through this region, we have stopped by a couple taverns along the way.\\n\\nAt every stop, we’ve been fortunate to witness some of the local music and dances, and my entourage has found them quite charming, if not exciting.\\n\\n[traveler.GetTitledFirstName], for instance, has even tried learning some of the local dances, and seems to be pretty good at it!",
+    "it_corrupted": "Le usanze del popolo [ROOT.Char.GetCurrentLocation.GetCulture.GetCollectiveNoun] di [ROOT.Char.GetCurrentLocation.GetName] sono davvero singolari. Attraversando questa regione, abbiamo fatto sosta in un paio di taverne lungo il cammino.\\n\\nA ogni tappa abbiamo avuto la fortuna di assistere alle musiche e ai balli del posto, che il mio seguito ha trovato assai incantevoli e coinvolgenti.\\n\\n[traveler.Custom('ITA_il_Char_U_Pi')][traveler.GetTitledFirstName], ad esempio, ha persino provato a imparare alcuni passi di queste danze locali, e sembra cavarsela piuttosto bene!",
+    "errors": [
+      "Suffisso 'ITA_il_Char_U_Pi' incompatibile con [traveler.GetTitledFirstName]: usa 'ITA_il_Char_Pi'"
+    ],
+    "warnings": [
+      "Formatter (|U, |L, |E...) diversi da EN: verificare"
+    ],
+    "file": "gemini-code-1795630105371.yml",
+    "attempts": 2,
+    "ts": "2026-11-25T19:24:46"
+  }
+}
